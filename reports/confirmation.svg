@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="574" viewBox="0 0 1024 574" role="img" aria-labelledby="title" aria-describedby="description" xml:lang="en" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Wheeze detection on ICBHI</title>
+<desc id="description">Research only. 2,873 breathing cycles · 606 with wheeze · 2,267 without. ICBHI ensemble. 799 calls. True positives 373. False positives 426. Missed wheezes 233. Precision 46.7%. Recall 61.6%. Transfer. 874 calls. True positives 430. False positives 444. Missed wheezes 176. Precision 49.2%. Recall 71.0%. Timed model, primary. 834 calls. True positives 424. False positives 410. Missed wheezes 182. Precision 50.8%. Recall 70.0%. Confirmed. 41 calls. True positives 11. False positives 30. Missed wheezes 595. Precision 26.8%. Recall 1.8%. Strict. 38 calls. True positives 10. False positives 28. Missed wheezes 596. Precision 26.3%. Recall 1.7%.</desc>
+<g aria-hidden="true">
+<rect x="1" y="1" width="1022" height="572" rx="16" fill="#ffffff" stroke="#d6e1e5"/>
+<text x="26" y="44" font-size="30" font-weight="700" fill="#102d3d" text-anchor="start">Wheeze detection on ICBHI</text>
+<text x="998" y="42" font-size="16" font-weight="700" fill="#42566a" text-anchor="end">RESEARCH ONLY</text>
+<text x="26" y="76" font-size="19" font-weight="400" fill="#42566a" text-anchor="start">2,873 breathing cycles · 606 with wheeze · 2,267 without</text>
+<rect x="2" y="96" width="1020" height="48" fill="#edf4f5"/>
+<text x="26" y="127" font-size="18" font-weight="700" fill="#102d3d" text-anchor="start">Model</text>
+<text x="310" y="127" font-size="18" font-weight="700" fill="#102d3d" text-anchor="start">Correct calls</text>
+<text x="556" y="127" font-size="18" font-weight="700" fill="#102d3d" text-anchor="middle">False calls</text>
+<text x="680" y="127" font-size="18" font-weight="700" fill="#102d3d" text-anchor="middle">Missed</text>
+<text x="760" y="127" font-size="18" font-weight="700" fill="#102d3d" text-anchor="start">Recall</text>
+<text x="26" y="193" font-size="21" font-weight="700" fill="#102d3d" text-anchor="start">ICBHI ensemble</text>
+<text x="310" y="180" font-size="21" font-weight="700" fill="#102d3d" text-anchor="start">373 of 799</text>
+<text x="310" y="205" font-size="17" font-weight="400" fill="#42566a" text-anchor="start">46.7% precision</text>
+<text x="556" y="193" font-size="22" font-weight="700" fill="#b54c18" text-anchor="middle">426</text>
+<text x="680" y="193" font-size="22" font-weight="700" fill="#102d3d" text-anchor="middle">233</text>
+<text x="760" y="180" font-size="20" font-weight="400" fill="#102d3d" text-anchor="start">373 of 606</text>
+<text x="998" y="180" font-size="20" font-weight="700" fill="#006c68" text-anchor="end">61.6%</text>
+<rect x="760" y="195" height="10" width="238" fill="#dbe5e8"/>
+<rect x="760" y="195" height="10" width="146.4917491749175" fill="#006c68"/>
+<path d="M26 228H998" stroke="#d6e1e5"/>
+<text x="26" y="277" font-size="21" font-weight="700" fill="#102d3d" text-anchor="start">Transfer</text>
+<text x="310" y="264" font-size="21" font-weight="700" fill="#102d3d" text-anchor="start">430 of 874</text>
+<text x="310" y="289" font-size="17" font-weight="400" fill="#42566a" text-anchor="start">49.2% precision</text>
+<text x="556" y="277" font-size="22" font-weight="700" fill="#b54c18" text-anchor="middle">444</text>
+<text x="680" y="277" font-size="22" font-weight="700" fill="#102d3d" text-anchor="middle">176</text>
+<text x="760" y="264" font-size="20" font-weight="400" fill="#102d3d" text-anchor="start">430 of 606</text>
+<text x="998" y="264" font-size="20" font-weight="700" fill="#006c68" text-anchor="end">71.0%</text>
+<rect x="760" y="279" height="10" width="238" fill="#dbe5e8"/>
+<rect x="760" y="279" height="10" width="168.87788778877888" fill="#006c68"/>
+<path d="M26 312H998" stroke="#d6e1e5"/>
+<text x="26" y="361" font-size="21" font-weight="700" fill="#102d3d" text-anchor="start">Timed model, primary</text>
+<text x="310" y="348" font-size="21" font-weight="700" fill="#102d3d" text-anchor="start">424 of 834</text>
+<text x="310" y="373" font-size="17" font-weight="400" fill="#42566a" text-anchor="start">50.8% precision</text>
+<text x="556" y="361" font-size="22" font-weight="700" fill="#b54c18" text-anchor="middle">410</text>
+<text x="680" y="361" font-size="22" font-weight="700" fill="#102d3d" text-anchor="middle">182</text>
+<text x="760" y="348" font-size="20" font-weight="400" fill="#102d3d" text-anchor="start">424 of 606</text>
+<text x="998" y="348" font-size="20" font-weight="700" fill="#006c68" text-anchor="end">70.0%</text>
+<rect x="760" y="363" height="10" width="238" fill="#dbe5e8"/>
+<rect x="760" y="363" height="10" width="166.5214521452145" fill="#006c68"/>
+<path d="M26 396H998" stroke="#d6e1e5"/>
+<text x="26" y="445" font-size="21" font-weight="700" fill="#102d3d" text-anchor="start">Confirmed</text>
+<text x="310" y="432" font-size="21" font-weight="700" fill="#102d3d" text-anchor="start">11 of 41</text>
+<text x="310" y="457" font-size="17" font-weight="400" fill="#42566a" text-anchor="start">26.8% precision</text>
+<text x="556" y="445" font-size="22" font-weight="700" fill="#b54c18" text-anchor="middle">30</text>
+<text x="680" y="445" font-size="22" font-weight="700" fill="#102d3d" text-anchor="middle">595</text>
+<text x="760" y="432" font-size="20" font-weight="400" fill="#102d3d" text-anchor="start">11 of 606</text>
+<text x="998" y="432" font-size="20" font-weight="700" fill="#006c68" text-anchor="end">1.8%</text>
+<rect x="760" y="447" height="10" width="238" fill="#dbe5e8"/>
+<rect x="760" y="447" height="10" width="4.32013201320132" fill="#006c68"/>
+<path d="M26 480H998" stroke="#d6e1e5"/>
+<text x="26" y="529" font-size="21" font-weight="700" fill="#102d3d" text-anchor="start">Strict</text>
+<text x="310" y="516" font-size="21" font-weight="700" fill="#102d3d" text-anchor="start">10 of 38</text>
+<text x="310" y="541" font-size="17" font-weight="400" fill="#42566a" text-anchor="start">26.3% precision</text>
+<text x="556" y="529" font-size="22" font-weight="700" fill="#b54c18" text-anchor="middle">28</text>
+<text x="680" y="529" font-size="22" font-weight="700" fill="#102d3d" text-anchor="middle">596</text>
+<text x="760" y="516" font-size="20" font-weight="400" fill="#102d3d" text-anchor="start">10 of 606</text>
+<text x="998" y="516" font-size="20" font-weight="700" fill="#006c68" text-anchor="end">1.7%</text>
+<rect x="760" y="531" height="10" width="238" fill="#dbe5e8"/>
+<rect x="760" y="531" height="10" width="3.927392739273927" fill="#006c68"/>
+</g>
+</svg>

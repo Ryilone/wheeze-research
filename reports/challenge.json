@@ -1,0 +1,155 @@
+{
+  "base_predictions_sha256": "56712e190fdb4e6905cdfa91a59646430cfe025ad85f6379056670a50e805609",
+  "decisions": {
+    "precision": {
+      "any_false_alarm_per_patient_upper_95": {
+        "all_patients": 0.2516434957746945,
+        "patients_with_calls": 0.9127355660858497
+      },
+      "bootstrap": {
+        "draws": 2000,
+        "draws_with_both_classes": 2000,
+        "draws_with_both_precisions": 2000,
+        "draws_with_precision": 2000,
+        "paired_change_95": {
+          "accuracy": [
+            -0.0871624168774335,
+            0.08167705885618058
+          ],
+          "balanced_accuracy": [
+            -0.3120710259147787,
+            -0.20216690554337505
+          ],
+          "f1": [
+            -0.6633292976611489,
+            -0.4247822078792491
+          ],
+          "precision": [
+            -0.5021613764037097,
+            -0.10639342044962727
+          ],
+          "sensitivity": [
+            -0.8006330027147774,
+            -0.584370782539437
+          ],
+          "specificity": [
+            0.10202347537416606,
+            0.2750012622756304
+          ]
+        },
+        "percentile_95": {
+          "accuracy": [
+            0.6946077494455013,
+            0.8497348380950295
+          ],
+          "balanced_accuracy": [
+            0.48619956232119366,
+            0.5067101136143602
+          ],
+          "f1": [
+            0.004246059591924862,
+            0.04699738903394256
+          ],
+          "precision": [
+            0.028985507246376812,
+            0.42857142857142855
+          ],
+          "sensitivity": [
+            0.002293446770096362,
+            0.025851289260012993
+          ],
+          "specificity": [
+            0.962678410197323,
+            0.9953491742500843
+          ]
+        },
+        "precision_interval_suppressed_at_boundary": false,
+        "seed": 42
+      },
+      "call_fraction": 0.016707274625826662,
+      "calls": 48,
+      "change_from_reference": {
+        "accuracy": -0.006961364427427785,
+        "balanced_accuracy": -0.2601259133412238,
+        "f1": -0.5596743532523348,
+        "precision": -0.3461575133485889,
+        "sensitivity": -0.6980198019801981,
+        "specificity": 0.17776797529775035
+      },
+      "changed_calls": {
+        "lost_detections": 423,
+        "new_detections": 0,
+        "new_false_alarms": 0,
+        "removed_false_alarms": 403
+      },
+      "confusion": {
+        "fn": 599,
+        "fp": 41,
+        "tn": 2226,
+        "tp": 7
+      },
+      "goal_vs_frozen_transfer": {
+        "all_three": false,
+        "all_three_at_99_percent": false,
+        "higher_accuracy": false,
+        "higher_recall": false,
+        "precision_100_percent": false,
+        "precision_at_least_99_percent": false
+      },
+      "goal_vs_transfer": {
+        "all_three": false,
+        "all_three_at_99_percent": false,
+        "higher_accuracy": false,
+        "higher_recall": false,
+        "precision_100_percent": false,
+        "precision_at_least_99_percent": false
+      },
+      "mean_patient_recall": 0.0452670173037765,
+      "metrics": {
+        "accuracy": 0.7772363383223112,
+        "balanced_accuracy": 0.49673278973243595,
+        "f1": 0.021406727828746176,
+        "precision": 0.14583333333333334,
+        "sensitivity": 0.01155115511551155,
+        "specificity": 0.9819144243493604
+      },
+      "most_detections_on_one_patient": 3,
+      "nonempty_zero_false_alarms": false,
+      "observations_per_patient_min_median_max": [
+        7.0,
+        46.0,
+        208.0
+      ],
+      "patient_call_fraction": 0.20408163265306123,
+      "patients_with_calls": 10,
+      "patients_with_detections": 5,
+      "patients_with_false_alarms": 7,
+      "patients_with_wheeze_missed_entirely": 21,
+      "precision_averages": {
+        "macro": 0.4668989675516224,
+        "micro": 0.7772363383223112,
+        "no_wheeze": 0.7879646017699115,
+        "weighted_by_support": 0.6525202757439573,
+        "wheeze": 0.14583333333333334
+      }
+    }
+  },
+  "patient_overlap": 0,
+  "predictions_sha256": "c982850fd409815800e83398f00e84fa0b8978c06e5e469eda62abf78a784899",
+  "test": {
+    "cycles": 2873,
+    "patients": 49,
+    "patients_with_wheeze": 26,
+    "positive_cycles": 606,
+    "positives_from_five_largest_contributors": 309,
+    "prevalence": 0.2109293421510616,
+    "recordings": 394
+  },
+  "training_sha256": "c54aea2a4199a2fd2aa20f7b9aa76f23886be07112a0841633eaf2a72784a3e3",
+  "transfer": {
+    "fn": 176,
+    "fp": 444,
+    "tn": 1823,
+    "tp": 430
+  }
+}

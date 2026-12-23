@@ -1,0 +1,30 @@
+{
+  "patients_with_wheeze": 38,
+  "primary": {
+    "true_positives": 665,
+    "patients_with_true_positives": 32,
+    "patients_with_wheeze_missed_entirely": 6,
+    "most_true_positives_in_one_patient": 108,
+    "true_positives_from_five_largest_contributors": 366,
+    "patients_with_false_positives": 27,
+    "mean_patient_recall": 0.6415179635339501
+  },
+  "strict": {
+    "true_positives": 85,
+    "patients_with_true_positives": 6,
+    "patients_with_wheeze_missed_entirely": 32,
+    "most_true_positives_in_one_patient": 36,
+    "true_positives_from_five_largest_contributors": 82,
+    "patients_with_false_positives": 0,
+    "mean_patient_recall": 0.039058365868099645
+  },
+  "high_precision": {
+    "true_positives": 252,
+    "patients_with_true_positives": 12,
+    "patients_with_wheeze_missed_entirely": 26,
+    "most_true_positives_in_one_patient": 49,
+    "true_positives_from_five_largest_contributors": 184,
+    "patients_with_false_positives": 1,
+    "mean_patient_recall": 0.13201871150326505
+  }
+}

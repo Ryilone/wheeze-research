@@ -1,0 +1,62 @@
+{
+  "groups": {
+    "2023": {
+      "recordings": 824,
+      "unique_patches": 32194,
+      "with_patches": 824
+    },
+    "2024": {
+      "recordings": 1598,
+      "unique_patches": 66622,
+      "with_patches": 1598
+    },
+    "2025": {
+      "recordings": 1072,
+      "unique_patches": 38511,
+      "with_patches": 1072
+    },
+    "hf_fit": {
+      "recordings": 2777,
+      "unique_patches": 137375,
+      "with_patches": 2777
+    },
+    "icbhi_train": {
+      "recordings": 526,
+      "unique_patches": 33900,
+      "with_patches": 524
+    },
+    "spr_2022_inter": {
+      "recordings": 355,
+      "unique_patches": 13765,
+      "with_patches": 355
+    },
+    "spr_2022_train": {
+      "recordings": 1949,
+      "unique_patches": 67327,
+      "with_patches": 1948
+    }
+  },
+  "inputs_sha256": "da416df73940341271ae53af44f7b2648c2267718485a7b29fbbc0278b252bbc",
+  "shared_between_children_within_release": {
+    "2023": 0,
+    "2024": 0,
+    "2025": 0
+  },
+  "shared_between_groups": {
+    "2023_vs_2024": 0,
+    "2023_vs_2025": 0,
+    "2024_vs_2025": 0,
+    "hf_fit_vs_2023": 0,
+    "hf_fit_vs_2024": 0,
+    "hf_fit_vs_2025": 0,
+    "icbhi_train_vs_2023": 0,
+    "icbhi_train_vs_2024": 0,
+    "icbhi_train_vs_2025": 0,
+    "spr_2022_inter_vs_2023": 0,
+    "spr_2022_inter_vs_2024": 0,
+    "spr_2022_inter_vs_2025": 0,
+    "spr_2022_train_vs_2023": 0,
+    "spr_2022_train_vs_2024": 0,
+    "spr_2022_train_vs_2025": 0
+  }
+}

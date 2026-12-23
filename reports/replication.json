@@ -1,0 +1,2245 @@
+{
+  "combined": {
+    "always_negative": {
+      "accuracy": 0.9425694838343732,
+      "balanced_accuracy": 0.5,
+      "f1": 0.0,
+      "precision": null,
+      "sensitivity": 0.0,
+      "specificity": 1.0
+    },
+    "both_lower_endpoints_positive": false,
+    "decisions": {
+      "challenger": {
+        "primary": {
+          "any_false_alarm_per_patient_upper_95": {
+            "all_patients": 0.7270271983129266,
+            "patients_with_calls": 0.9264718813617325
+          },
+          "bootstrap": {
+            "draws": 10000,
+            "draws_with_both_classes": 10000,
+            "draws_with_both_precisions": 10000,
+            "draws_with_precision": 10000,
+            "paired_change_95": {
+              "accuracy": [
+                0.014995416529592376,
+                0.03840160991001141
+              ],
+              "balanced_accuracy": [
+                0.008826344183825035,
+                0.06866015312220335
+              ],
+              "f1": [
+                0.020370800949369317,
+                0.06758529329166339
+              ],
+              "precision": [
+                0.015151443099461665,
+                0.048818533676359986
+              ],
+              "sensitivity": [
+                -0.007016198029440496,
+                0.1116435528137371
+              ],
+              "specificity": [
+                0.013090045255955474,
+                0.03729654248040838
+              ]
+            },
+            "percentile_95": {
+              "accuracy": [
+                0.8031474181159634,
+                0.836994698664955
+              ],
+              "balanced_accuracy": [
+                0.7583964541229402,
+                0.834206280606916
+              ],
+              "f1": [
+                0.2497689328403665,
+                0.4149826216484607
+              ],
+              "precision": [
+                0.14978043351636705,
+                0.2801460004845306
+              ],
+              "sensitivity": [
+                0.6947722447606836,
+                0.8430515255429526
+              ],
+              "specificity": [
+                0.8050431945444144,
+                0.8403426023127364
+              ]
+            },
+            "precision_interval_suppressed_at_boundary": false,
+            "seed": 42
+          },
+          "by_event_type": {
+            "Coarse Crackle": {
+              "calls": 61,
+              "events": 99
+            },
+            "Fine Crackle": {
+              "calls": 577,
+              "events": 2266
+            },
+            "Normal": {
+              "calls": 1595,
+              "events": 10721
+            },
+            "Rhonchi": {
+              "calls": 81,
+              "events": 159
+            },
+            "Stridor": {
+              "calls": 37,
+              "events": 49
+            },
+            "Wheeze": {
+              "calls": 446,
+              "events": 541
+            },
+            "Wheeze+Crackle": {
+              "calls": 182,
+              "events": 269
+            }
+          },
+          "call_fraction": 0.21121667612024958,
+          "calls": 2979,
+          "change_from_reference": {
+            "accuracy": 0.02673000567214967,
+            "balanced_accuracy": 0.03852559494954566,
+            "f1": 0.04437172045384219,
+            "precision": 0.03171364178425834,
+            "sensitivity": 0.05185185185185193,
+            "specificity": 0.025199338047239395
+          },
+          "changed_calls": {
+            "lost_detections": 40,
+            "new_detections": 82,
+            "new_false_alarms": 638,
+            "removed_false_alarms": 973
+          },
+          "confusion": {
+            "fn": 182,
+            "fp": 2351,
+            "tn": 10943,
+            "tp": 628
+          },
+          "goal_vs_reference_primary": {
+            "all_three": false,
+            "all_three_at_99_percent": false,
+            "higher_accuracy": true,
+            "higher_recall": true,
+            "precision_100_percent": false,
+            "precision_at_least_99_percent": false
+          },
+          "mean_patient_recall": 0.8397365095397072,
+          "metrics": {
+            "accuracy": 0.8204055587067498,
+            "balanced_accuracy": 0.7992309721084607,
+            "f1": 0.3314858801794669,
+            "precision": 0.21080899630748573,
+            "sensitivity": 0.7753086419753087,
+            "specificity": 0.8231533022416128
+          },
+          "most_detections_on_one_patient": 87,
+          "most_false_alarms_on_one_patient": 47,
+          "nonempty_zero_false_alarms": false,
+          "patients_with_calls": 439,
+          "patients_with_detections": 85,
+          "patients_with_false_alarms": 397,
+          "patients_with_wheeze_missed_entirely": 2,
+          "precision_averages": {
+            "macro": 0.597224722872844,
+            "micro": 0.8204055587067498,
+            "no_wheeze": 0.9836404494382023,
+            "weighted_by_support": 0.9392563401758739,
+            "wheeze": 0.21080899630748573
+          }
+        },
+        "strict": {
+          "any_false_alarm_per_patient_upper_95": {
+            "all_patients": 0.005232727660984252,
+            "patients_with_calls": 0.3123439780663678
+          },
+          "bootstrap": {
+            "draws": 10000,
+            "draws_with_both_classes": 10000,
+            "draws_with_both_precisions": 9999,
+            "draws_with_precision": 9999,
+            "paired_change_95": {
+              "accuracy": [
+                -0.0011672352308437078,
+                0.0005582693649685028
+              ],
+              "balanced_accuracy": [
+                -0.009297551305371604,
+                0.0037791383199058215
+              ],
+              "f1": [
+                -0.03614532988997924,
+                0.01439002097719146
+              ],
+              "precision": null,
+              "sensitivity": [
+                -0.018732438760806915,
+                0.007374767331744112
+              ],
+              "specificity": [
+                0.0,
+                0.0003834671958350466
+              ]
+            },
+            "percentile_95": {
+              "accuracy": [
+                0.9217044216422114,
+                0.9614225036988083
+              ],
+              "balanced_accuracy": [
+                0.502262443438914,
+                0.511714053830148
+              ],
+              "f1": [
+                0.009009009009009009,
+                0.04578359238480639
+              ],
+              "precision": null,
+              "sensitivity": [
+                0.004524886877828055,
+                0.02342810766029593
+              ],
+              "specificity": [
+                1.0,
+                1.0
+              ]
+            },
+            "precision_interval_suppressed_at_boundary": true,
+            "seed": 42
+          },
+          "by_event_type": {
+            "Coarse Crackle": {
+              "calls": 0,
+              "events": 99
+            },
+            "Fine Crackle": {
+              "calls": 0,
+              "events": 2266
+            },
+            "Normal": {
+              "calls": 0,
+              "events": 10721
+            },
+            "Rhonchi": {
+              "calls": 0,
+              "events": 159
+            },
+            "Stridor": {
+              "calls": 0,
+              "events": 49
+            },
+            "Wheeze": {
+              "calls": 9,
+              "events": 541
+            },
+            "Wheeze+Crackle": {
+              "calls": 1,
+              "events": 269
+            }
+          },
+          "call_fraction": 0.0007090187180941577,
+          "calls": 10,
+          "change_from_reference": {
+            "accuracy": -0.00021270561542829913,
+            "balanced_accuracy": -0.003011197848467817,
+            "f1": -0.011885451381720591,
+            "precision": 0.11764705882352944,
+            "sensitivity": -0.006172839506172839,
+            "specificity": 0.00015044380923723288
+          },
+          "changed_calls": {
+            "lost_detections": 10,
+            "new_detections": 5,
+            "new_false_alarms": 0,
+            "removed_false_alarms": 2
+          },
+          "confusion": {
+            "fn": 800,
+            "fp": 0,
+            "tn": 13294,
+            "tp": 10
+          },
+          "goal_vs_reference_primary": {
+            "all_three": false,
+            "all_three_at_99_percent": false,
+            "higher_accuracy": true,
+            "higher_recall": false,
+            "precision_100_percent": true,
+            "precision_at_least_99_percent": true
+          },
+          "mean_patient_recall": 0.02438116312355663,
+          "metrics": {
+            "accuracy": 0.9432785025524674,
+            "balanced_accuracy": 0.5061728395061729,
+            "f1": 0.024390243902439025,
+            "precision": 1.0,
+            "sensitivity": 0.012345679012345678,
+            "specificity": 1.0
+          },
+          "most_detections_on_one_patient": 2,
+          "most_false_alarms_on_one_patient": 0,
+          "nonempty_zero_false_alarms": true,
+          "patients_with_calls": 8,
+          "patients_with_detections": 8,
+          "patients_with_false_alarms": 0,
+          "patients_with_wheeze_missed_entirely": 79,
+          "precision_averages": {
+            "macro": 0.9716191287072513,
+            "micro": 0.9432785025524674,
+            "no_wheeze": 0.9432382574145026,
+            "weighted_by_support": 0.9464981135896482,
+            "wheeze": 1.0
+          }
+        }
+      },
+      "reference": {
+        "primary": {
+          "any_false_alarm_per_patient_upper_95": {
+            "all_patients": 0.755737095348072,
+            "patients_with_calls": 0.934622016990705
+          },
+          "bootstrap": {
+            "draws": 10000,
+            "draws_with_both_classes": 10000,
+            "draws_with_precision": 10000,
+            "percentile_95": {
+              "accuracy": [
+                0.7763176285840183,
+                0.8105196181279634
+              ],
+              "balanced_accuracy": [
+                0.7142248864124453,
+                0.8010294185818874
+              ],
+              "f1": [
+                0.2106664381427236,
+                0.36692073785766494
+              ],
+              "precision": [
+                0.12464219509885145,
+                0.24214524316608693
+              ],
+              "sensitivity": [
+                0.6315335447636079,
+                0.8041728803859574
+              ],
+              "specificity": [
+                0.7799258701857372,
+                0.8151748253957457
+              ]
+            },
+            "precision_interval_suppressed_at_boundary": false,
+            "seed": 42
+          },
+          "by_event_type": {
+            "Coarse Crackle": {
+              "calls": 23,
+              "events": 99
+            },
+            "Fine Crackle": {
+              "calls": 428,
+              "events": 2266
+            },
+            "Normal": {
+              "calls": 2105,
+              "events": 10721
+            },
+            "Rhonchi": {
+              "calls": 93,
+              "events": 159
+            },
+            "Stridor": {
+              "calls": 37,
+              "events": 49
+            },
+            "Wheeze": {
+              "calls": 422,
+              "events": 541
+            },
+            "Wheeze+Crackle": {
+              "calls": 164,
+              "events": 269
+            }
+          },
+          "call_fraction": 0.2319909245604084,
+          "calls": 3272,
+          "confusion": {
+            "fn": 224,
+            "fp": 2686,
+            "tn": 10608,
+            "tp": 586
+          },
+          "goal_vs_reference_primary": {
+            "all_three": false,
+            "all_three_at_99_percent": false,
+            "higher_accuracy": false,
+            "higher_recall": false,
+            "precision_100_percent": false,
+            "precision_at_least_99_percent": false
+          },
+          "mean_patient_recall": 0.7826182844901347,
+          "metrics": {
+            "accuracy": 0.7936755530346001,
+            "balanced_accuracy": 0.7607053771589151,
+            "f1": 0.2871141597256247,
+            "precision": 0.1790953545232274,
+            "sensitivity": 0.7234567901234568,
+            "specificity": 0.7979539641943734
+          },
+          "most_detections_on_one_patient": 83,
+          "most_false_alarms_on_one_patient": 40,
+          "nonempty_zero_false_alarms": false,
+          "patients_with_calls": 453,
+          "patients_with_detections": 83,
+          "patients_with_false_alarms": 414,
+          "patients_with_wheeze_missed_entirely": 4,
+          "precision_averages": {
+            "macro": 0.5792079431404911,
+            "micro": 0.7936755530346001,
+            "no_wheeze": 0.9793205317577548,
+            "weighted_by_support": 0.9333631867804456,
+            "wheeze": 0.1790953545232274
+          }
+        },
+        "strict": {
+          "any_false_alarm_per_patient_upper_95": {
+            "all_patients": 0.010984505983817264,
+            "patients_with_calls": 0.43810543511531136
+          },
+          "bootstrap": {
+            "draws": 10000,
+            "draws_with_both_classes": 10000,
+            "draws_with_precision": 10000,
+            "percentile_95": {
+              "accuracy": [
+                0.9224637965324394,
+                0.9612961512439326
+              ],
+              "balanced_accuracy": [
+                0.5036579247723447,
+                0.5149069128592351
+              ],
+              "f1": [
+                0.014814814814814815,
+                0.05804832627062177
+              ],
+              "precision": [
+                0.6363636363636364,
+                1.0
+              ],
+              "sensitivity": [
+                0.0074866310160427805,
+                0.029953999224281307
+              ],
+              "specificity": [
+                0.999616532804165,
+                1.0
+              ]
+            },
+            "precision_interval_suppressed_at_boundary": false,
+            "seed": 42
+          },
+          "by_event_type": {
+            "Coarse Crackle": {
+              "calls": 0,
+              "events": 99
+            },
+            "Fine Crackle": {
+              "calls": 2,
+              "events": 2266
+            },
+            "Normal": {
+              "calls": 0,
+              "events": 10721
+            },
+            "Rhonchi": {
+              "calls": 0,
+              "events": 159
+            },
+            "Stridor": {
+              "calls": 0,
+              "events": 49
+            },
+            "Wheeze": {
+              "calls": 10,
+              "events": 541
+            },
+            "Wheeze+Crackle": {
+              "calls": 5,
+              "events": 269
+            }
+          },
+          "call_fraction": 0.001205331820760068,
+          "calls": 17,
+          "confusion": {
+            "fn": 795,
+            "fp": 2,
+            "tn": 13292,
+            "tp": 15
+          },
+          "goal_vs_reference_primary": {
+            "all_three": false,
+            "all_three_at_99_percent": false,
+            "higher_accuracy": true,
+            "higher_recall": false,
+            "precision_100_percent": false,
+            "precision_at_least_99_percent": false
+          },
+          "mean_patient_recall": 0.018620102076651664,
+          "metrics": {
+            "accuracy": 0.9434912081678957,
+            "balanced_accuracy": 0.5091840373546407,
+            "f1": 0.036275695284159616,
+            "precision": 0.8823529411764706,
+            "sensitivity": 0.018518518518518517,
+            "specificity": 0.9998495561907628
+          },
+          "most_detections_on_one_patient": 5,
+          "most_false_alarms_on_one_patient": 1,
+          "nonempty_zero_false_alarms": false,
+          "patients_with_calls": 12,
+          "patients_with_detections": 10,
+          "patients_with_false_alarms": 2,
+          "patients_with_wheeze_missed_entirely": 77,
+          "precision_averages": {
+            "macro": 0.912958965086709,
+            "micro": 0.9434912081678957,
+            "no_wheeze": 0.9435649889969475,
+            "weighted_by_support": 0.9400495494950625,
+            "wheeze": 0.8823529411764706
+          }
+        }
+      }
+    },
+    "predictions_sha256": {
+      "challenger": "1428749e41936b5d9a3757e746459eaddf65b5d3545ac36e2fac8fa4386a61a2",
+      "reference": "65d50d0eaf6c0e63f4bb35f9b806512b8f9b45408420d064118675147eb10eac"
+    },
+    "ranking": {
+      "challenger": {
+        "average_precision": 0.3878459497947213,
+        "percentiles": {
+          "5": -15.768148750758176,
+          "50": -9.342111120142075,
+          "95": 0.5709079673701888,
+          "99": 3.1981223037367514
+        },
+        "roc_auc": 0.8748733764605586,
+        "sha256_float64_le": "2a73708cc6057949dc5661439d42573fad7e9bfd07cf6c734e0be8b820f07ffd"
+      },
+      "reference": {
+        "average_precision": 0.3583297080661625,
+        "percentiles": {
+          "5": -3.8193778382597836,
+          "50": -2.465497927646898,
+          "95": 1.5068850153314677,
+          "99": 3.1738630028246435
+        },
+        "roc_auc": 0.8153164799120368,
+        "sha256_float64_le": "85b660a8f5d628e026472a3c79e114cf8aec405ab25f605208ac7a3b9961f203"
+      }
+    },
+    "strict_more_detections": false,
+    "test": {
+      "events": 14104,
+      "patients_with_events": 571,
+      "patients_with_wheeze": 87,
+      "positive_events": 810,
+      "prevalence": 0.05743051616562677
+    }
+  },
+  "inputs_sha256": "da416df73940341271ae53af44f7b2648c2267718485a7b29fbbc0278b252bbc",
+  "prediction_record_sha256": "148d15177ebf829442bc7da8a21f2466596f504c5539a6c9c5a8bfd19ac9054b",
+  "training_sha256": "16c5f6cf7d90f2c998595206fab80043a5054ee881f4b0950f90ae4126e21857",
+  "years": {
+    "2023": {
+      "always_negative": {
+        "accuracy": 0.9344700768973587,
+        "balanced_accuracy": 0.5,
+        "f1": 0.0,
+        "precision": null,
+        "sensitivity": 0.0,
+        "specificity": 1.0
+      },
+      "both_lower_endpoints_positive": true,
+      "decisions": {
+        "challenger": {
+          "primary": {
+            "any_false_alarm_per_patient_upper_95": {
+              "all_patients": 0.8120811715737248,
+              "patients_with_calls": 0.8880986529125814
+            },
+            "bootstrap": {
+              "draws": 10000,
+              "draws_with_both_classes": 10000,
+              "draws_with_both_precisions": 10000,
+              "draws_with_precision": 10000,
+              "paired_change_95": {
+                "accuracy": [
+                  0.02049125952348398,
+                  0.06195379343653161
+                ],
+                "balanced_accuracy": [
+                  0.03595149140203091,
+                  0.16053569517163724
+                ],
+                "f1": [
+                  0.04793618614713493,
+                  0.1743933279888638
+                ],
+                "precision": [
+                  0.03298548425441097,
+                  0.1300181042193393
+                ],
+                "sensitivity": [
+                  0.039368972839069316,
+                  0.28740403543307086
+                ],
+                "specificity": [
+                  0.012333587712784968,
+                  0.05312981245912698
+                ]
+              },
+              "percentile_95": {
+                "accuracy": [
+                  0.8178795189201229,
+                  0.8865168359089356
+                ],
+                "balanced_accuracy": [
+                  0.8024240559414547,
+                  0.899535853550255
+                ],
+                "f1": [
+                  0.2920959865222213,
+                  0.5489305425332424
+                ],
+                "precision": [
+                  0.17592293906810036,
+                  0.4088555913113434
+                ],
+                "sensitivity": [
+                  0.7533624813153961,
+                  0.9470216195381758
+                ],
+                "specificity": [
+                  0.8155212044214724,
+                  0.8897488565166983
+                ]
+              },
+              "precision_interval_suppressed_at_boundary": false,
+              "seed": 42
+            },
+            "by_event_type": {
+              "Coarse Crackle": {
+                "calls": 18,
+                "events": 34
+              },
+              "Fine Crackle": {
+                "calls": 27,
+                "events": 309
+              },
+              "Normal": {
+                "calls": 301,
+                "events": 2325
+              },
+              "Rhonchi": {
+                "calls": 35,
+                "events": 95
+              },
+              "Stridor": {
+                "calls": 22,
+                "events": 32
+              },
+              "Wheeze": {
+                "calls": 164,
+                "events": 194
+              },
+              "Wheeze+Crackle": {
+                "calls": 1,
+                "events": 2
+              }
+            },
+            "call_fraction": 0.1899030424607155,
+            "calls": 568,
+            "change_from_reference": {
+              "accuracy": 0.04045469742561014,
+              "balanced_accuracy": 0.09518181154393779,
+              "f1": 0.10629926268981443,
+              "precision": 0.07677684929352832,
+              "sensitivity": 0.15816326530612246,
+              "specificity": 0.03220035778175312
+            },
+            "changed_calls": {
+              "lost_detections": 1,
+              "new_detections": 32,
+              "new_false_alarms": 77,
+              "removed_false_alarms": 167
+            },
+            "confusion": {
+              "fn": 31,
+              "fp": 403,
+              "tn": 2392,
+              "tp": 165
+            },
+            "goal_vs_reference_primary": {
+              "all_three": false,
+              "all_three_at_99_percent": false,
+              "higher_accuracy": true,
+              "higher_recall": true,
+              "precision_100_percent": false,
+              "precision_at_least_99_percent": false
+            },
+            "mean_patient_recall": 0.9054545454545455,
+            "metrics": {
+              "accuracy": 0.8548980274155801,
+              "balanced_accuracy": 0.8488253440911249,
+              "f1": 0.4319371727748691,
+              "precision": 0.2904929577464789,
+              "sensitivity": 0.8418367346938775,
+              "specificity": 0.8558139534883721
+            },
+            "most_detections_on_one_patient": 25,
+            "most_false_alarms_on_one_patient": 24,
+            "nonempty_zero_false_alarms": false,
+            "patients_with_calls": 78,
+            "patients_with_detections": 34,
+            "patients_with_false_alarms": 64,
+            "patients_with_wheeze_missed_entirely": 1,
+            "precision_averages": {
+              "macro": 0.6388494503961449,
+              "micro": 0.8548980274155801,
+              "no_wheeze": 0.987205943045811,
+              "weighted_by_support": 0.9415503946945342,
+              "wheeze": 0.2904929577464789
+            }
+          },
+          "strict": {
+            "any_false_alarm_per_patient_upper_95": {
+              "all_patients": 0.033847610681619573,
+              "patients_with_calls": 0.39303776899708265
+            },
+            "bootstrap": {
+              "draws": 10000,
+              "draws_with_both_classes": 10000,
+              "draws_with_both_precisions": 9565,
+              "draws_with_precision": 9983,
+              "paired_change_95": {
+                "accuracy": [
+                  0.0,
+                  0.0032468118524075487
+                ],
+                "balanced_accuracy": [
+                  0.0,
+                  0.024510266370699238
+                ],
+                "f1": [
+                  0.0,
+                  0.09032258064516129
+                ],
+                "precision": null,
+                "sensitivity": [
+                  0.0,
+                  0.049020532741398434
+                ],
+                "specificity": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "percentile_95": {
+                "accuracy": [
+                  0.8999272600176962,
+                  0.9665009233729228
+                ],
+                "balanced_accuracy": [
+                  0.5063021906875957,
+                  0.5405405405405406
+                ],
+                "f1": [
+                  0.024894976933584185,
+                  0.15
+                ],
+                "precision": null,
+                "sensitivity": [
+                  0.012604381375191587,
+                  0.08108108108108109
+                ],
+                "specificity": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "precision_interval_suppressed_at_boundary": true,
+              "seed": 42
+            },
+            "by_event_type": {
+              "Coarse Crackle": {
+                "calls": 0,
+                "events": 34
+              },
+              "Fine Crackle": {
+                "calls": 0,
+                "events": 309
+              },
+              "Normal": {
+                "calls": 0,
+                "events": 2325
+              },
+              "Rhonchi": {
+                "calls": 0,
+                "events": 95
+              },
+              "Stridor": {
+                "calls": 0,
+                "events": 32
+              },
+              "Wheeze": {
+                "calls": 8,
+                "events": 194
+              },
+              "Wheeze+Crackle": {
+                "calls": 0,
+                "events": 2
+              }
+            },
+            "call_fraction": 0.0026746907388833165,
+            "calls": 8,
+            "change_from_reference": {
+              "accuracy": 0.0013373453694417448,
+              "balanced_accuracy": 0.010204081632653073,
+              "f1": 0.038431372549019606,
+              "precision": 0.0,
+              "sensitivity": 0.02040816326530612,
+              "specificity": 0.0
+            },
+            "changed_calls": {
+              "lost_detections": 0,
+              "new_detections": 4,
+              "new_false_alarms": 0,
+              "removed_false_alarms": 0
+            },
+            "confusion": {
+              "fn": 188,
+              "fp": 0,
+              "tn": 2795,
+              "tp": 8
+            },
+            "goal_vs_reference_primary": {
+              "all_three": false,
+              "all_three_at_99_percent": false,
+              "higher_accuracy": true,
+              "higher_recall": false,
+              "precision_100_percent": true,
+              "precision_at_least_99_percent": true
+            },
+            "mean_patient_recall": 0.0563265306122449,
+            "metrics": {
+              "accuracy": 0.9371447676362421,
+              "balanced_accuracy": 0.5204081632653061,
+              "f1": 0.0784313725490196,
+              "precision": 1.0,
+              "sensitivity": 0.04081632653061224,
+              "specificity": 1.0
+            },
+            "most_detections_on_one_patient": 2,
+            "most_false_alarms_on_one_patient": 0,
+            "nonempty_zero_false_alarms": true,
+            "patients_with_calls": 6,
+            "patients_with_detections": 6,
+            "patients_with_false_alarms": 0,
+            "patients_with_wheeze_missed_entirely": 29,
+            "precision_averages": {
+              "macro": 0.9684880992289642,
+              "micro": 0.9371447676362421,
+              "no_wheeze": 0.9369761984579282,
+              "weighted_by_support": 0.9411061433266164,
+              "wheeze": 1.0
+            }
+          }
+        },
+        "reference": {
+          "primary": {
+            "any_false_alarm_per_patient_upper_95": {
+              "all_patients": 0.8221730710712514,
+              "patients_with_calls": 0.8985040944323444
+            },
+            "bootstrap": {
+              "draws": 10000,
+              "draws_with_both_classes": 10000,
+              "draws_with_precision": 10000,
+              "percentile_95": {
+                "accuracy": [
+                  0.7711924039254374,
+                  0.8524261978934876
+                ],
+                "balanced_accuracy": [
+                  0.6514347704203958,
+                  0.8522251121559274
+                ],
+                "f1": [
+                  0.20293716805781792,
+                  0.440324449594438
+                ],
+                "precision": [
+                  0.12333320950965825,
+                  0.3158783783783784
+                ],
+                "sensitivity": [
+                  0.479996336996337,
+                  0.8894752141982863
+                ],
+                "specificity": [
+                  0.7777326715525837,
+                  0.8635968526273132
+                ]
+              },
+              "precision_interval_suppressed_at_boundary": false,
+              "seed": 42
+            },
+            "by_event_type": {
+              "Coarse Crackle": {
+                "calls": 10,
+                "events": 34
+              },
+              "Fine Crackle": {
+                "calls": 23,
+                "events": 309
+              },
+              "Normal": {
+                "calls": 394,
+                "events": 2325
+              },
+              "Rhonchi": {
+                "calls": 43,
+                "events": 95
+              },
+              "Stridor": {
+                "calls": 23,
+                "events": 32
+              },
+              "Wheeze": {
+                "calls": 133,
+                "events": 194
+              },
+              "Wheeze+Crackle": {
+                "calls": 1,
+                "events": 2
+              }
+            },
+            "call_fraction": 0.20962888665997995,
+            "calls": 627,
+            "confusion": {
+              "fn": 62,
+              "fp": 493,
+              "tn": 2302,
+              "tp": 134
+            },
+            "goal_vs_reference_primary": {
+              "all_three": false,
+              "all_three_at_99_percent": false,
+              "higher_accuracy": false,
+              "higher_recall": false,
+              "precision_100_percent": false,
+              "precision_at_least_99_percent": false
+            },
+            "mean_patient_recall": 0.7719985569985569,
+            "metrics": {
+              "accuracy": 0.8144433299899699,
+              "balanced_accuracy": 0.7536435325471871,
+              "f1": 0.32563791008505466,
+              "precision": 0.21371610845295055,
+              "sensitivity": 0.6836734693877551,
+              "specificity": 0.823613595706619
+            },
+            "most_detections_on_one_patient": 21,
+            "most_false_alarms_on_one_patient": 23,
+            "nonempty_zero_false_alarms": false,
+            "patients_with_calls": 78,
+            "patients_with_detections": 31,
+            "patients_with_false_alarms": 65,
+            "patients_with_wheeze_missed_entirely": 4,
+            "precision_averages": {
+              "macro": 0.5937446870521944,
+              "micro": 0.8144433299899699,
+              "no_wheeze": 0.9737732656514383,
+              "weighted_by_support": 0.9239667785866094,
+              "wheeze": 0.21371610845295055
+            }
+          },
+          "strict": {
+            "any_false_alarm_per_patient_upper_95": {
+              "all_patients": 0.033847610681619573,
+              "patients_with_calls": 0.6315968501359612
+            },
+            "bootstrap": {
+              "draws": 10000,
+              "draws_with_both_classes": 10000,
+              "draws_with_precision": 9565,
+              "percentile_95": {
+                "accuracy": [
+                  0.8980013384468291,
+                  0.9655177766596367
+                ],
+                "balanced_accuracy": [
+                  0.5,
+                  0.5264426256613757
+                ],
+                "f1": [
+                  0.0,
+                  0.10045776829352239
+                ],
+                "precision": null,
+                "sensitivity": [
+                  0.0,
+                  0.05288525132275131
+                ],
+                "specificity": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "precision_interval_suppressed_at_boundary": true,
+              "seed": 42
+            },
+            "by_event_type": {
+              "Coarse Crackle": {
+                "calls": 0,
+                "events": 34
+              },
+              "Fine Crackle": {
+                "calls": 0,
+                "events": 309
+              },
+              "Normal": {
+                "calls": 0,
+                "events": 2325
+              },
+              "Rhonchi": {
+                "calls": 0,
+                "events": 95
+              },
+              "Stridor": {
+                "calls": 0,
+                "events": 32
+              },
+              "Wheeze": {
+                "calls": 4,
+                "events": 194
+              },
+              "Wheeze+Crackle": {
+                "calls": 0,
+                "events": 2
+              }
+            },
+            "call_fraction": 0.0013373453694416582,
+            "calls": 4,
+            "confusion": {
+              "fn": 192,
+              "fp": 0,
+              "tn": 2795,
+              "tp": 4
+            },
+            "goal_vs_reference_primary": {
+              "all_three": false,
+              "all_three_at_99_percent": false,
+              "higher_accuracy": true,
+              "higher_recall": false,
+              "precision_100_percent": true,
+              "precision_at_least_99_percent": true
+            },
+            "mean_patient_recall": 0.019319727891156463,
+            "metrics": {
+              "accuracy": 0.9358074222668004,
+              "balanced_accuracy": 0.5102040816326531,
+              "f1": 0.04,
+              "precision": 1.0,
+              "sensitivity": 0.02040816326530612,
+              "specificity": 1.0
+            },
+            "most_detections_on_one_patient": 2,
+            "most_false_alarms_on_one_patient": 0,
+            "nonempty_zero_false_alarms": true,
+            "patients_with_calls": 3,
+            "patients_with_detections": 3,
+            "patients_with_false_alarms": 0,
+            "patients_with_wheeze_missed_entirely": 32,
+            "precision_averages": {
+              "macro": 0.9678607298292601,
+              "micro": 0.9358074222668004,
+              "no_wheeze": 0.9357214596585203,
+              "weighted_by_support": 0.9399336274642476,
+              "wheeze": 1.0
+            }
+          }
+        }
+      },
+      "predictions_sha256": {
+        "challenger": "7727ccff706b9c58a75a5e7da9d27912f280638a83b1b421718834bf6597f38d",
+        "reference": "2703750dc99608cd5fb05511a6411f8eab5ba7569782d159875bd5b95bb0daeb"
+      },
+      "ranking": {
+        "challenger": {
+          "average_precision": 0.5421491201837031,
+          "percentiles": {
+            "5": -18.456149911059978,
+            "50": -10.835779512294419,
+            "95": 1.0482538529413246,
+            "99": 3.8051626151570237
+          },
+          "roc_auc": 0.919031798766018,
+          "sha256_float64_le": "8ae12238383f505922de16ee6775fdcee58dd5a9550d046df8a2278197f6293f"
+        },
+        "reference": {
+          "average_precision": 0.39875500244386414,
+          "percentiles": {
+            "5": -4.227549528465014,
+            "50": -2.8360648691443786,
+            "95": 1.5374120633732242,
+            "99": 3.212538989819392
+          },
+          "roc_auc": 0.8160417655434267,
+          "sha256_float64_le": "5b44630dfdba1e46064324bc083c50187757da58aa41698ceda02710bf3ab8e2"
+        }
+      },
+      "strict_more_detections": true,
+      "test": {
+        "events": 2991,
+        "patients_with_events": 87,
+        "patients_with_wheeze": 35,
+        "positive_events": 196,
+        "prevalence": 0.06552992310264126
+      }
+    },
+    "2024": {
+      "always_negative": {
+        "accuracy": 0.9795918367346939,
+        "balanced_accuracy": 0.5,
+        "f1": 0.0,
+        "precision": null,
+        "sensitivity": 0.0,
+        "specificity": 1.0
+      },
+      "both_lower_endpoints_positive": false,
+      "decisions": {
+        "challenger": {
+          "primary": {
+            "any_false_alarm_per_patient_upper_95": {
+              "all_patients": 0.7387435677175171,
+              "patients_with_calls": 0.9857553009598921
+            },
+            "bootstrap": {
+              "draws": 10000,
+              "draws_with_both_classes": 10000,
+              "draws_with_both_precisions": 10000,
+              "draws_with_precision": 10000,
+              "paired_change_95": {
+                "accuracy": [
+                  0.039327688331154506,
+                  0.0633674854989725
+                ],
+                "balanced_accuracy": [
+                  -0.001420312787601224,
+                  0.05021797787683462
+                ],
+                "f1": [
+                  0.020096747436542474,
+                  0.05839469724432389
+                ],
+                "precision": [
+                  0.011375011045464569,
+                  0.03878449566174234
+                ],
+                "sensitivity": [
+                  -0.05376550868486358,
+                  0.04672897196261683
+                ],
+                "specificity": [
+                  0.040460299049080675,
+                  0.06487046511750848
+                ]
+              },
+              "percentile_95": {
+                "accuracy": [
+                  0.8239002526181751,
+                  0.8611609973819904
+                ],
+                "balanced_accuracy": [
+                  0.844061080426175,
+                  0.9053556930468211
+                ],
+                "f1": [
+                  0.10190786019222428,
+                  0.28286700976996054
+                ],
+                "precision": [
+                  0.05389581750059957,
+                  0.16806027334901313
+                ],
+                "sensitivity": [
+                  0.8507445802660903,
+                  0.9672131147540983
+                ],
+                "specificity": [
+                  0.8222642841767088,
+                  0.8601602407588439
+                ]
+              },
+              "precision_interval_suppressed_at_boundary": false,
+              "seed": 42
+            },
+            "by_event_type": {
+              "Coarse Crackle": {
+                "calls": 5,
+                "events": 12
+              },
+              "Fine Crackle": {
+                "calls": 51,
+                "events": 163
+              },
+              "Normal": {
+                "calls": 1006,
+                "events": 6804
+              },
+              "Rhonchi": {
+                "calls": 43,
+                "events": 60
+              },
+              "Stridor": {
+                "calls": 15,
+                "events": 17
+              },
+              "Wheeze": {
+                "calls": 127,
+                "events": 141
+              },
+              "Wheeze+Crackle": {
+                "calls": 6,
+                "events": 6
+              }
+            },
+            "call_fraction": 0.17395529640427598,
+            "calls": 1253,
+            "change_from_reference": {
+              "accuracy": 0.05164514785506036,
+              "balanced_accuracy": 0.023030045351473905,
+              "f1": 0.038928974069898536,
+              "precision": 0.02378507930076605,
+              "sensitivity": -0.006802721088435382,
+              "specificity": 0.05286281179138319
+            },
+            "changed_calls": {
+              "lost_detections": 8,
+              "new_detections": 7,
+              "new_false_alarms": 222,
+              "removed_false_alarms": 595
+            },
+            "confusion": {
+              "fn": 14,
+              "fp": 1120,
+              "tn": 5936,
+              "tp": 133
+            },
+            "goal_vs_reference_primary": {
+              "all_three": false,
+              "all_three_at_99_percent": false,
+              "higher_accuracy": true,
+              "higher_recall": false,
+              "precision_100_percent": false,
+              "precision_at_least_99_percent": false
+            },
+            "mean_patient_recall": 0.8943644124316394,
+            "metrics": {
+              "accuracy": 0.8425655976676385,
+              "balanced_accuracy": 0.873015873015873,
+              "f1": 0.19,
+              "precision": 0.10614525139664804,
+              "sensitivity": 0.9047619047619048,
+              "specificity": 0.8412698412698413
+            },
+            "most_detections_on_one_patient": 24,
+            "most_false_alarms_on_one_patient": 36,
+            "nonempty_zero_false_alarms": false,
+            "patients_with_calls": 232,
+            "patients_with_detections": 20,
+            "patients_with_false_alarms": 225,
+            "patients_with_wheeze_missed_entirely": 1,
+            "precision_averages": {
+              "macro": 0.5518961551100887,
+              "micro": 0.8425655976676385,
+              "no_wheeze": 0.9976470588235294,
+              "weighted_by_support": 0.9794531443862462,
+              "wheeze": 0.10614525139664804
+            }
+          },
+          "strict": {
+            "any_false_alarm_per_patient_upper_95": {
+              "all_patients": 0.009231835432524078,
+              "patients_with_calls": 0.776393202250021
+            },
+            "bootstrap": {
+              "draws": 10000,
+              "draws_with_both_classes": 10000,
+              "draws_with_both_precisions": 7777,
+              "draws_with_precision": 8656,
+              "paired_change_95": {
+                "accuracy": [
+                  -0.00041339966407542004,
+                  0.0004157485583893366
+                ],
+                "balanced_accuracy": [
+                  -0.01119444816277355,
+                  0.010204081632653073
+                ],
+                "f1": [
+                  -0.04299555867227676,
+                  0.039607058665050134
+                ],
+                "precision": null,
+                "sensitivity": [
+                  -0.02238889632554715,
+                  0.020408163265306124
+                ],
+                "specificity": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "percentile_95": {
+                "accuracy": [
+                  0.9664900525382403,
+                  0.9902975485811479
+                ],
+                "balanced_accuracy": [
+                  0.5,
+                  0.5163412086145934
+                ],
+                "f1": [
+                  0.0,
+                  0.06329616234679519
+                ],
+                "precision": null,
+                "sensitivity": [
+                  0.0,
+                  0.03268241722918672
+                ],
+                "specificity": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "precision_interval_suppressed_at_boundary": true,
+              "seed": 42
+            },
+            "by_event_type": {
+              "Coarse Crackle": {
+                "calls": 0,
+                "events": 12
+              },
+              "Fine Crackle": {
+                "calls": 0,
+                "events": 163
+              },
+              "Normal": {
+                "calls": 0,
+                "events": 6804
+              },
+              "Rhonchi": {
+                "calls": 0,
+                "events": 60
+              },
+              "Stridor": {
+                "calls": 0,
+                "events": 17
+              },
+              "Wheeze": {
+                "calls": 1,
+                "events": 141
+              },
+              "Wheeze+Crackle": {
+                "calls": 1,
+                "events": 6
+              }
+            },
+            "call_fraction": 0.00027766208524226016,
+            "calls": 2,
+            "change_from_reference": {
+              "accuracy": 0.0,
+              "balanced_accuracy": 0.0,
+              "f1": 0.0,
+              "precision": 0.0,
+              "sensitivity": 0.0,
+              "specificity": 0.0
+            },
+            "changed_calls": {
+              "lost_detections": 1,
+              "new_detections": 1,
+              "new_false_alarms": 0,
+              "removed_false_alarms": 0
+            },
+            "confusion": {
+              "fn": 145,
+              "fp": 0,
+              "tn": 7056,
+              "tp": 2
+            },
+            "goal_vs_reference_primary": {
+              "all_three": false,
+              "all_three_at_99_percent": false,
+              "higher_accuracy": true,
+              "higher_recall": false,
+              "precision_100_percent": true,
+              "precision_at_least_99_percent": true
+            },
+            "mean_patient_recall": 0.0071301247771836,
+            "metrics": {
+              "accuracy": 0.9798694988199361,
+              "balanced_accuracy": 0.5068027210884354,
+              "f1": 0.026845637583892617,
+              "precision": 1.0,
+              "sensitivity": 0.013605442176870748,
+              "specificity": 1.0
+            },
+            "most_detections_on_one_patient": 1,
+            "most_false_alarms_on_one_patient": 0,
+            "nonempty_zero_false_alarms": true,
+            "patients_with_calls": 2,
+            "patients_with_detections": 2,
+            "patients_with_false_alarms": 0,
+            "patients_with_wheeze_missed_entirely": 19,
+            "precision_averages": {
+              "macro": 0.9899319538952923,
+              "micro": 0.9798694988199361,
+              "no_wheeze": 0.9798639077905846,
+              "weighted_by_support": 0.9802748484479197,
+              "wheeze": 1.0
+            }
+          }
+        },
+        "reference": {
+          "primary": {
+            "any_false_alarm_per_patient_upper_95": {
+              "all_patients": 0.7973438775935826,
+              "patients_with_calls": 0.9920871496677673
+            },
+            "bootstrap": {
+              "draws": 10000,
+              "draws_with_both_classes": 10000,
+              "draws_with_precision": 10000,
+              "percentile_95": {
+                "accuracy": [
+                  0.770307823406408,
+                  0.8120650649648552
+                ],
+                "balanced_accuracy": [
+                  0.8184016956652347,
+                  0.8836354619197762
+                ],
+                "f1": [
+                  0.07896248798188754,
+                  0.2304444972160737
+                ],
+                "precision": [
+                  0.041205361775658304,
+                  0.13206624976999423
+                ],
+                "sensitivity": [
+                  0.8515273033853603,
+                  0.9753111718275652
+                ],
+                "specificity": [
+                  0.767431961232022,
+                  0.809777677640874
+                ]
+              },
+              "precision_interval_suppressed_at_boundary": false,
+              "seed": 42
+            },
+            "by_event_type": {
+              "Coarse Crackle": {
+                "calls": 4,
+                "events": 12
+              },
+              "Fine Crackle": {
+                "calls": 31,
+                "events": 163
+              },
+              "Normal": {
+                "calls": 1396,
+                "events": 6804
+              },
+              "Rhonchi": {
+                "calls": 48,
+                "events": 60
+              },
+              "Stridor": {
+                "calls": 14,
+                "events": 17
+              },
+              "Wheeze": {
+                "calls": 128,
+                "events": 141
+              },
+              "Wheeze+Crackle": {
+                "calls": 6,
+                "events": 6
+              }
+            },
+            "call_fraction": 0.22587810634457864,
+            "calls": 1627,
+            "confusion": {
+              "fn": 13,
+              "fp": 1493,
+              "tn": 5563,
+              "tp": 134
+            },
+            "goal_vs_reference_primary": {
+              "all_three": false,
+              "all_three_at_99_percent": false,
+              "higher_accuracy": false,
+              "higher_recall": false,
+              "precision_100_percent": false,
+              "precision_at_least_99_percent": false
+            },
+            "mean_patient_recall": 0.938468720821662,
+            "metrics": {
+              "accuracy": 0.7909204498125781,
+              "balanced_accuracy": 0.8499858276643991,
+              "f1": 0.15107102593010147,
+              "precision": 0.08236017209588199,
+              "sensitivity": 0.9115646258503401,
+              "specificity": 0.7884070294784581
+            },
+            "most_detections_on_one_patient": 26,
+            "most_false_alarms_on_one_patient": 38,
+            "nonempty_zero_false_alarms": false,
+            "patients_with_calls": 250,
+            "patients_with_detections": 21,
+            "patients_with_false_alarms": 245,
+            "patients_with_wheeze_missed_entirely": 0,
+            "precision_averages": {
+              "macro": 0.5400143758614274,
+              "micro": 0.7909204498125781,
+              "no_wheeze": 0.9976685796269728,
+              "weighted_by_support": 0.978988816207971,
+              "wheeze": 0.08236017209588199
+            }
+          },
+          "strict": {
+            "any_false_alarm_per_patient_upper_95": {
+              "all_patients": 0.009231835432524078,
+              "patients_with_calls": 0.776393202250021
+            },
+            "bootstrap": {
+              "draws": 10000,
+              "draws_with_both_classes": 10000,
+              "draws_with_precision": 8612,
+              "percentile_95": {
+                "accuracy": [
+                  0.9664384461122333,
+                  0.9903632314954645
+                ],
+                "balanced_accuracy": [
+                  0.5,
+                  0.5174418604651163
+                ],
+                "f1": [
+                  0.0,
+                  0.06741573033707865
+                ],
+                "precision": null,
+                "sensitivity": [
+                  0.0,
+                  0.03488372093023256
+                ],
+                "specificity": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "precision_interval_suppressed_at_boundary": true,
+              "seed": 42
+            },
+            "by_event_type": {
+              "Coarse Crackle": {
+                "calls": 0,
+                "events": 12
+              },
+              "Fine Crackle": {
+                "calls": 0,
+                "events": 163
+              },
+              "Normal": {
+                "calls": 0,
+                "events": 6804
+              },
+              "Rhonchi": {
+                "calls": 0,
+                "events": 60
+              },
+              "Stridor": {
+                "calls": 0,
+                "events": 17
+              },
+              "Wheeze": {
+                "calls": 2,
+                "events": 141
+              },
+              "Wheeze+Crackle": {
+                "calls": 0,
+                "events": 6
+              }
+            },
+            "call_fraction": 0.00027766208524226016,
+            "calls": 2,
+            "confusion": {
+              "fn": 145,
+              "fp": 0,
+              "tn": 7056,
+              "tp": 2
+            },
+            "goal_vs_reference_primary": {
+              "all_three": false,
+              "all_three_at_99_percent": false,
+              "higher_accuracy": true,
+              "higher_recall": false,
+              "precision_100_percent": true,
+              "precision_at_least_99_percent": true
+            },
+            "mean_patient_recall": 0.010737628384687206,
+            "metrics": {
+              "accuracy": 0.9798694988199361,
+              "balanced_accuracy": 0.5068027210884354,
+              "f1": 0.026845637583892617,
+              "precision": 1.0,
+              "sensitivity": 0.013605442176870748,
+              "specificity": 1.0
+            },
+            "most_detections_on_one_patient": 1,
+            "most_false_alarms_on_one_patient": 0,
+            "nonempty_zero_false_alarms": true,
+            "patients_with_calls": 2,
+            "patients_with_detections": 2,
+            "patients_with_false_alarms": 0,
+            "patients_with_wheeze_missed_entirely": 19,
+            "precision_averages": {
+              "macro": 0.9899319538952923,
+              "micro": 0.9798694988199361,
+              "no_wheeze": 0.9798639077905846,
+              "weighted_by_support": 0.9802748484479197,
+              "wheeze": 1.0
+            }
+          }
+        }
+      },
+      "predictions_sha256": {
+        "challenger": "f49f86d9a5ae3e138f13a35a39b10de2781bcadd98089ef25907ec7fc861324a",
+        "reference": "3e657e087779187b1e46447c5352c490cb1cc6c4a5a49a932294f436d96027ca"
+      },
+      "ranking": {
+        "challenger": {
+          "average_precision": 0.28964431201307583,
+          "percentiles": {
+            "5": -15.119228909305365,
+            "50": -9.693871252326495,
+            "95": -0.12619576783331954,
+            "99": 2.5475388051712295
+          },
+          "roc_auc": 0.9389066284110016,
+          "sha256_float64_le": "c5746fcb1841ec81d77ad88eb9a3358ec0fbd1628199d20a6c23fa74b8180464"
+        },
+        "reference": {
+          "average_precision": 0.26049364146969173,
+          "percentiles": {
+            "5": -3.6016949836622314,
+            "50": -2.4251629319229355,
+            "95": 1.2363437754582853,
+            "99": 2.902027212060221
+          },
+          "roc_auc": 0.9126743100868465,
+          "sha256_float64_le": "491d52734c3f3f8367867eb8900587fa4a95cf03f224bbc8b8bf5971fa4ed1d2"
+        }
+      },
+      "strict_more_detections": false,
+      "test": {
+        "events": 7203,
+        "patients_with_events": 323,
+        "patients_with_wheeze": 21,
+        "positive_events": 147,
+        "prevalence": 0.02040816326530612
+      }
+    },
+    "2025": {
+      "always_negative": {
+        "accuracy": 0.8805626598465474,
+        "balanced_accuracy": 0.5,
+        "f1": 0.0,
+        "precision": null,
+        "sensitivity": 0.0,
+        "specificity": 1.0
+      },
+      "both_lower_endpoints_positive": false,
+      "decisions": {
+        "challenger": {
+          "primary": {
+            "any_false_alarm_per_patient_upper_95": {
+              "all_patients": 0.7320711134430017,
+              "patients_with_calls": 0.8882479646045074
+            },
+            "bootstrap": {
+              "draws": 10000,
+              "draws_with_both_classes": 10000,
+              "draws_with_both_precisions": 10000,
+              "draws_with_precision": 10000,
+              "paired_change_95": {
+                "accuracy": [
+                  -0.06241598021247682,
+                  0.0
+                ],
+                "balanced_accuracy": [
+                  -0.052808072494029176,
+                  0.03194381297577891
+                ],
+                "f1": [
+                  -0.06985012941994558,
+                  0.02050818213106935
+                ],
+                "precision": [
+                  -0.06928087267231976,
+                  0.009226904015146408
+                ],
+                "sensitivity": [
+                  -0.06355993435877344,
+                  0.09480273416252663
+                ],
+                "specificity": [
+                  -0.07436078376391954,
+                  -0.004807420271998859
+                ]
+              },
+              "percentile_95": {
+                "accuracy": [
+                  0.7100149463464486,
+                  0.7937087546663392
+                ],
+                "balanced_accuracy": [
+                  0.6586490523368463,
+                  0.7891536456984001
+                ],
+                "f1": [
+                  0.2504542569680971,
+                  0.5440626337694215
+                ],
+                "precision": [
+                  0.15708095636936284,
+                  0.42334281023588183
+                ],
+                "sensitivity": [
+                  0.5593543363086798,
+                  0.8106906522954531
+                ],
+                "specificity": [
+                  0.7136816510965891,
+                  0.8041497134529052
+                ]
+              },
+              "precision_interval_suppressed_at_boundary": false,
+              "seed": 42
+            },
+            "by_event_type": {
+              "Coarse Crackle": {
+                "calls": 38,
+                "events": 53
+              },
+              "Fine Crackle": {
+                "calls": 499,
+                "events": 1794
+              },
+              "Normal": {
+                "calls": 288,
+                "events": 1592
+              },
+              "Rhonchi": {
+                "calls": 3,
+                "events": 4
+              },
+              "Stridor": {
+                "calls": 0,
+                "events": 0
+              },
+              "Wheeze": {
+                "calls": 155,
+                "events": 206
+              },
+              "Wheeze+Crackle": {
+                "calls": 175,
+                "events": 261
+              }
+            },
+            "call_fraction": 0.2961636828644501,
+            "calls": 1158,
+            "change_from_reference": {
+              "accuracy": -0.02966751918158561,
+              "balanced_accuracy": -0.005740474574921994,
+              "f1": -0.022128982128982122,
+              "precision": -0.027403116951861317,
+              "sensitivity": 0.025695931477516032,
+              "specificity": -0.03717688062735991
+            },
+            "changed_calls": {
+              "lost_detections": 31,
+              "new_detections": 43,
+              "new_false_alarms": 339,
+              "removed_false_alarms": 211
+            },
+            "confusion": {
+              "fn": 137,
+              "fp": 828,
+              "tn": 2615,
+              "tp": 330
+            },
+            "goal_vs_reference_primary": {
+              "all_three": false,
+              "all_three_at_99_percent": false,
+              "higher_accuracy": false,
+              "higher_recall": true,
+              "precision_100_percent": false,
+              "precision_at_least_99_percent": false
+            },
+            "mean_patient_recall": 0.7285327283219679,
+            "metrics": {
+              "accuracy": 0.7531969309462916,
+              "balanced_accuracy": 0.7330750845367288,
+              "f1": 0.40615384615384614,
+              "precision": 0.2849740932642487,
+              "sensitivity": 0.7066381156316917,
+              "specificity": 0.7595120534417659
+            },
+            "most_detections_on_one_patient": 87,
+            "most_false_alarms_on_one_patient": 47,
+            "nonempty_zero_false_alarms": false,
+            "patients_with_calls": 129,
+            "patients_with_detections": 31,
+            "patients_with_false_alarms": 108,
+            "patients_with_wheeze_missed_entirely": 0,
+            "precision_averages": {
+              "macro": 0.6175960582600313,
+              "micro": 0.7531969309462916,
+              "no_wheeze": 0.950218023255814,
+              "weighted_by_support": 0.8707630577043918,
+              "wheeze": 0.2849740932642487
+            }
+          },
+          "strict": {
+            "any_false_alarm_per_patient_upper_95": {
+              "all_patients": 0.018434990637976174,
+              "patients_with_calls": null
+            },
+            "bootstrap": {
+              "draws": 10000,
+              "draws_with_both_classes": 10000,
+              "draws_with_both_precisions": 0,
+              "draws_with_precision": 0,
+              "paired_change_95": {
+                "accuracy": [
+                  -0.004977205094276624,
+                  0.0003436223425962822
+                ],
+                "balanced_accuracy": [
+                  -0.016624154877551655,
+                  -0.0015698864642799575
+                ],
+                "f1": [
+                  -0.06517329076027151,
+                  -0.00746199300893304
+                ],
+                "precision": null,
+                "sensitivity": [
+                  -0.03379748201184353,
+                  -0.0037590464926360893
+                ],
+                "specificity": [
+                  0.0,
+                  0.0014890148223562544
+                ]
+              },
+              "percentile_95": {
+                "accuracy": [
+                  0.8104386790048331,
+                  0.9357226914260766
+                ],
+                "balanced_accuracy": [
+                  0.5,
+                  0.5
+                ],
+                "f1": [
+                  0.0,
+                  0.0
+                ],
+                "precision": null,
+                "sensitivity": [
+                  0.0,
+                  0.0
+                ],
+                "specificity": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "precision_interval_suppressed_at_boundary": true,
+              "seed": 42
+            },
+            "by_event_type": {
+              "Coarse Crackle": {
+                "calls": 0,
+                "events": 53
+              },
+              "Fine Crackle": {
+                "calls": 0,
+                "events": 1794
+              },
+              "Normal": {
+                "calls": 0,
+                "events": 1592
+              },
+              "Rhonchi": {
+                "calls": 0,
+                "events": 4
+              },
+              "Stridor": {
+                "calls": 0,
+                "events": 0
+              },
+              "Wheeze": {
+                "calls": 0,
+                "events": 206
+              },
+              "Wheeze+Crackle": {
+                "calls": 0,
+                "events": 261
+              }
+            },
+            "call_fraction": 0.0,
+            "calls": 0,
+            "change_from_reference": {
+              "accuracy": -0.0017902813299232045,
+              "balanced_accuracy": -0.009345529924167262,
+              "f1": -0.03765690376569038,
+              "precision": null,
+              "sensitivity": -0.019271948608137045,
+              "specificity": 0.0005808887598024448
+            },
+            "changed_calls": {
+              "lost_detections": 9,
+              "new_detections": 0,
+              "new_false_alarms": 0,
+              "removed_false_alarms": 2
+            },
+            "confusion": {
+              "fn": 467,
+              "fp": 0,
+              "tn": 3443,
+              "tp": 0
+            },
+            "goal_vs_reference_primary": {
+              "all_three": false,
+              "all_three_at_99_percent": false,
+              "higher_accuracy": true,
+              "higher_recall": false,
+              "precision_100_percent": false,
+              "precision_at_least_99_percent": false
+            },
+            "mean_patient_recall": 0.0,
+            "metrics": {
+              "accuracy": 0.8805626598465474,
+              "balanced_accuracy": 0.5,
+              "f1": 0.0,
+              "precision": null,
+              "sensitivity": 0.0,
+              "specificity": 1.0
+            },
+            "most_detections_on_one_patient": 0,
+            "most_false_alarms_on_one_patient": 0,
+            "nonempty_zero_false_alarms": false,
+            "patients_with_calls": 0,
+            "patients_with_detections": 0,
+            "patients_with_false_alarms": 0,
+            "patients_with_wheeze_missed_entirely": 31,
+            "precision_averages": {
+              "macro": null,
+              "micro": 0.8805626598465474,
+              "no_wheeze": 0.8805626598465474,
+              "weighted_by_support": null,
+              "wheeze": null
+            }
+          }
+        },
+        "reference": {
+          "primary": {
+            "any_false_alarm_per_patient_upper_95": {
+              "all_patients": 0.7086392774197041,
+              "patients_with_calls": 0.884577841861992
+            },
+            "bootstrap": {
+              "draws": 10000,
+              "draws_with_both_classes": 10000,
+              "draws_with_precision": 10000,
+              "percentile_95": {
+                "accuracy": [
+                  0.7457203853244178,
+                  0.816761874318421
+                ],
+                "balanced_accuracy": [
+                  0.6683374946152759,
+                  0.7917419132959934
+                ],
+                "f1": [
+                  0.2690782728941659,
+                  0.5639735099912064
+                ],
+                "precision": [
+                  0.1738671057048321,
+                  0.45859472056308204
+                ],
+                "sensitivity": [
+                  0.5418709398857771,
+                  0.781956684253655
+                ],
+                "specificity": [
+                  0.7578876311034661,
+                  0.8318786687925684
+                ]
+              },
+              "precision_interval_suppressed_at_boundary": false,
+              "seed": 42
+            },
+            "by_event_type": {
+              "Coarse Crackle": {
+                "calls": 9,
+                "events": 53
+              },
+              "Fine Crackle": {
+                "calls": 374,
+                "events": 1794
+              },
+              "Normal": {
+                "calls": 315,
+                "events": 1592
+              },
+              "Rhonchi": {
+                "calls": 2,
+                "events": 4
+              },
+              "Stridor": {
+                "calls": 0,
+                "events": 0
+              },
+              "Wheeze": {
+                "calls": 161,
+                "events": 206
+              },
+              "Wheeze+Crackle": {
+                "calls": 157,
+                "events": 261
+              }
+            },
+            "call_fraction": 0.2603580562659846,
+            "calls": 1018,
+            "confusion": {
+              "fn": 149,
+              "fp": 700,
+              "tn": 2743,
+              "tp": 318
+            },
+            "goal_vs_reference_primary": {
+              "all_three": false,
+              "all_three_at_99_percent": false,
+              "higher_accuracy": false,
+              "higher_recall": false,
+              "precision_100_percent": false,
+              "precision_at_least_99_percent": false
+            },
+            "mean_patient_recall": 0.6890321973689458,
+            "metrics": {
+              "accuracy": 0.7828644501278772,
+              "balanced_accuracy": 0.7388155591116508,
+              "f1": 0.42828282828282827,
+              "precision": 0.31237721021611004,
+              "sensitivity": 0.6809421841541756,
+              "specificity": 0.7966889340691258
+            },
+            "most_detections_on_one_patient": 83,
+            "most_false_alarms_on_one_patient": 40,
+            "nonempty_zero_false_alarms": false,
+            "patients_with_calls": 125,
+            "patients_with_detections": 31,
+            "patients_with_false_alarms": 104,
+            "patients_with_wheeze_missed_entirely": 0,
+            "precision_averages": {
+              "macro": 0.6304278858826055,
+              "micro": 0.7828644501278772,
+              "no_wheeze": 0.9484785615491009,
+              "weighted_by_support": 0.8725043080778716,
+              "wheeze": 0.31237721021611004
+            }
+          },
+          "strict": {
+            "any_false_alarm_per_patient_upper_95": {
+              "all_patients": 0.03858587254831369,
+              "patients_with_calls": 0.658738563844664
+            },
+            "bootstrap": {
+              "draws": 10000,
+              "draws_with_both_classes": 10000,
+              "draws_with_precision": 9990,
+              "percentile_95": {
+                "accuracy": [
+                  0.8148639871301251,
+                  0.9361155057227296
+                ],
+                "balanced_accuracy": [
+                  0.5015698864642799,
+                  0.5166241548775516
+                ],
+                "f1": [
+                  0.007461993008933031,
+                  0.0651732907602715
+                ],
+                "precision": [
+                  0.3333333333333333,
+                  1.0
+                ],
+                "sensitivity": [
+                  0.0037590464926360845,
+                  0.03379748201184353
+                ],
+                "specificity": [
+                  0.9985109851776437,
+                  1.0
+                ]
+              },
+              "precision_interval_suppressed_at_boundary": false,
+              "seed": 42
+            },
+            "by_event_type": {
+              "Coarse Crackle": {
+                "calls": 0,
+                "events": 53
+              },
+              "Fine Crackle": {
+                "calls": 2,
+                "events": 1794
+              },
+              "Normal": {
+                "calls": 0,
+                "events": 1592
+              },
+              "Rhonchi": {
+                "calls": 0,
+                "events": 4
+              },
+              "Stridor": {
+                "calls": 0,
+                "events": 0
+              },
+              "Wheeze": {
+                "calls": 4,
+                "events": 206
+              },
+              "Wheeze+Crackle": {
+                "calls": 5,
+                "events": 261
+              }
+            },
+            "call_fraction": 0.002813299232736573,
+            "calls": 11,
+            "confusion": {
+              "fn": 458,
+              "fp": 2,
+              "tn": 3441,
+              "tp": 9
+            },
+            "goal_vs_reference_primary": {
+              "all_three": false,
+              "all_three_at_99_percent": false,
+              "higher_accuracy": true,
+              "higher_recall": false,
+              "precision_100_percent": false,
+              "precision_at_least_99_percent": false
+            },
+            "mean_patient_recall": 0.023169942206444753,
+            "metrics": {
+              "accuracy": 0.8823529411764706,
+              "balanced_accuracy": 0.5093455299241673,
+              "f1": 0.03765690376569038,
+              "precision": 0.8181818181818182,
+              "sensitivity": 0.019271948608137045,
+              "specificity": 0.9994191112401976
+            },
+            "most_detections_on_one_patient": 5,
+            "most_false_alarms_on_one_patient": 1,
+            "nonempty_zero_false_alarms": false,
+            "patients_with_calls": 7,
+            "patients_with_detections": 5,
+            "patients_with_false_alarms": 2,
+            "patients_with_wheeze_missed_entirely": 26,
+            "precision_averages": {
+              "macro": 0.8503579006272004,
+              "micro": 0.8823529411764706,
+              "no_wheeze": 0.8825339830725827,
+              "weighted_by_support": 0.8748479316649133,
+              "wheeze": 0.8181818181818182
+            }
+          }
+        }
+      },
+      "predictions_sha256": {
+        "challenger": "7ab5db324717d450053af9693fbf8e575f5668cd9a4540b21349af6ac74ab65d",
+        "reference": "d0bbf348764f8145fecb2ecd5cef04bc875f11fd06f43e8016d87793165fe07b"
+      },
+      "ranking": {
+        "challenger": {
+          "average_precision": 0.4393722947822471,
+          "percentiles": {
+            "5": -13.540249022602996,
+            "50": -7.6383044285613115,
+            "95": 1.0779951942529074,
+            "99": 2.96697146731804
+          },
+          "roc_auc": 0.8030756007440849,
+          "sha256_float64_le": "9e368f09237966b016a697b10dddefbff2e49264df9e6452a7c89450d48e27b1"
+        },
+        "reference": {
+          "average_precision": 0.47503762044586806,
+          "percentiles": {
+            "5": -3.5317261110511025,
+            "50": -2.3103949029723063,
+            "95": 1.9199385265343045,
+            "99": 3.678874331975032
+          },
+          "roc_auc": 0.7905205671315227,
+          "sha256_float64_le": "3cf84f7a5dccfa73c1b6d9fe09809537b6c63fff8e86f5629ff82dc32085070b"
+        }
+      },
+      "strict_more_detections": false,
+      "test": {
+        "events": 3910,
+        "patients_with_events": 161,
+        "patients_with_wheeze": 31,
+        "positive_events": 467,
+        "prevalence": 0.11943734015345268
+      }
+    }
+  }
+}

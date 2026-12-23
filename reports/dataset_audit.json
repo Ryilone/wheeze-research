@@ -1,0 +1,95 @@
+{
+  "shared_patients": 0,
+  "shared_pcm_payloads": 0,
+  "shared_resampled_cycles": 0,
+  "test": {
+    "annotations": {
+      "both": 206,
+      "crackles_only": 678,
+      "neither": 1589,
+      "wheezes_only": 400
+    },
+    "by_device": {
+      "AKGC417L": {
+        "median_cycle_seconds": 2.965,
+        "negative_cycles": 1503,
+        "patients": 16,
+        "positive_cycles": 402,
+        "recording_formats": {
+          "44100 Hz, 16 bit": 7,
+          "44100 Hz, 24 bit": 287
+        }
+      },
+      "Litt3200": {
+        "median_cycle_seconds": 1.8078,
+        "negative_cycles": 357,
+        "patients": 10,
+        "positive_cycles": 117,
+        "recording_formats": {
+          "4000 Hz, 16 bit": 57
+        }
+      },
+      "Meditron": {
+        "median_cycle_seconds": 2.314,
+        "negative_cycles": 407,
+        "patients": 24,
+        "positive_cycles": 87,
+        "recording_formats": {
+          "10000 Hz, 16 bit": 6,
+          "4000 Hz, 16 bit": 5,
+          "44100 Hz, 16 bit": 5,
+          "44100 Hz, 24 bit": 27
+        }
+      }
+    }
+  },
+  "train": {
+    "annotations": {
+      "both": 300,
+      "crackles_only": 1186,
+      "neither": 2053,
+      "wheezes_only": 486
+    },
+    "by_device": {
+      "AKGC417L": {
+        "median_cycle_seconds": 2.512,
+        "negative_cycles": 1962,
+        "patients": 16,
+        "positive_cycles": 479,
+        "recording_formats": {
+          "44100 Hz, 16 bit": 4,
+          "44100 Hz, 24 bit": 348
+        }
+      },
+      "Litt3200": {
+        "median_cycle_seconds": 3.0582,
+        "negative_cycles": 8,
+        "patients": 1,
+        "positive_cycles": 20,
+        "recording_formats": {
+          "4000 Hz, 16 bit": 3
+        }
+      },
+      "LittC2SE": {
+        "median_cycle_seconds": 2.7215,
+        "negative_cycles": 424,
+        "patients": 23,
+        "positive_cycles": 170,
+        "recording_formats": {
+          "44100 Hz, 24 bit": 87
+        }
+      },
+      "Meditron": {
+        "median_cycle_seconds": 2.442,
+        "negative_cycles": 845,
+        "patients": 40,
+        "positive_cycles": 117,
+        "recording_formats": {
+          "4000 Hz, 16 bit": 25,
+          "44100 Hz, 16 bit": 16,
+          "44100 Hz, 24 bit": 43
+        }
+      }
+    }
+  }
+}

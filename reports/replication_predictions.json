@@ -1,0 +1,72 @@
+{
+  "cutoffs": {
+    "challenger": {
+      "primary": -5.150812097839667,
+      "strict": 5.193376596043645
+    },
+    "reference": {
+      "primary": -1.18169656016044,
+      "strict": 4.546023897457831
+    }
+  },
+  "inputs_sha256": "da416df73940341271ae53af44f7b2648c2267718485a7b29fbbc0278b252bbc",
+  "parameters_sha256": {
+    "classifiers": [
+      "08918fa85c31ea706317d16c1101d74e17893b979cbeaa27f431814a77ecdaff",
+      "67cc313347aa13d55fc366e97e7c5f3abb0f347c5b23e3a1b6ce7222e8d69ade",
+      "1b16c1f8e115c7e0715f19964ddb3c69c7b4b4776ecafb6b26ad97ef61ea2ff5"
+    ],
+    "margins": "007856af8cba588ffa1974ace68455397bf4d00200b0dff864b2233ed7a10c22",
+    "timed": "f23cb7e2754f5610125982712f003be80d66f102dafa6ebf416e3fce397f2da0"
+  },
+  "repeated_decoded_waves": 0,
+  "shared_patient_ids": 0,
+  "training_sha256": "16c5f6cf7d90f2c998595206fab80043a5054ee881f4b0950f90ae4126e21857",
+  "years": {
+    "2023": {
+      "audit": {
+        "ends_clipped_by_at_most_one_ms": 0,
+        "events": 2991,
+        "events_overlapping_an_earlier_event": 39,
+        "patients": 92,
+        "patients_with_events": 87,
+        "recordings": 824,
+        "recordings_with_events": 784
+      },
+      "predictions_sha256": {
+        "challenger": "7727ccff706b9c58a75a5e7da9d27912f280638a83b1b421718834bf6597f38d",
+        "reference": "2703750dc99608cd5fb05511a6411f8eab5ba7569782d159875bd5b95bb0daeb"
+      }
+    },
+    "2024": {
+      "audit": {
+        "ends_clipped_by_at_most_one_ms": 0,
+        "events": 7203,
+        "events_overlapping_an_earlier_event": 143,
+        "patients": 323,
+        "patients_with_events": 323,
+        "recordings": 1598,
+        "recordings_with_events": 1598
+      },
+      "predictions_sha256": {
+        "challenger": "f49f86d9a5ae3e138f13a35a39b10de2781bcadd98089ef25907ec7fc861324a",
+        "reference": "3e657e087779187b1e46447c5352c490cb1cc6c4a5a49a932294f436d96027ca"
+      }
+    },
+    "2025": {
+      "audit": {
+        "ends_clipped_by_at_most_one_ms": 0,
+        "events": 3910,
+        "events_overlapping_an_earlier_event": 44,
+        "patients": 161,
+        "patients_with_events": 161,
+        "recordings": 1072,
+        "recordings_with_events": 1072
+      },
+      "predictions_sha256": {
+        "challenger": "7ab5db324717d450053af9693fbf8e575f5668cd9a4540b21349af6ac74ab65d",
+        "reference": "d0bbf348764f8145fecb2ecd5cef04bc875f11fd06f43e8016d87793165fe07b"
+      }
+    }
+  }
+}

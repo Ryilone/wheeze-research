@@ -1,0 +1,5026 @@
+{
+  "nested": {
+    "eligible": {
+      "detection": false,
+      "precision": true
+    },
+    "partitions": [
+      {
+        "decision_sha256": "3754953559fc011ea4563788c361bc3cd138fcbd1891277d4b825a6fedc092bc",
+        "detection_checks": {
+          "correct_gain": [
+            1
+          ],
+          "correct_gain_without_best_patient": [
+            -5
+          ],
+          "matched_call_tp_gain": [
+            4
+          ],
+          "patient_recall_change": [
+            0.05149747277893731
+          ],
+          "stricter_check": false,
+          "tp_gain": [
+            13
+          ],
+          "tp_gain_without_best_patient": [
+            7
+          ]
+        },
+        "detection_intervals": {
+          "correct_gain_per_1000": 0.2484472049689441,
+          "one_sided_lower_95": -4.457008574021544,
+          "patient_recall_change": 0.05149747277893731,
+          "patient_recall_interval_95": [
+            -0.0015830651042321503,
+            0.12615673799884325
+          ],
+          "patients_with_net_change": 21
+        },
+        "folds": [
+          {
+            "base_selection_sha256": "2eae5abab7ea9721c8f59ed5b0004ff2884e36f8000d86f0cd75d46500e0b75b",
+            "coverage": {
+              "detection": {
+                "most_detections_on_one_patient": 13,
+                "patients_called": 7,
+                "patients_hit": 5,
+                "patients_with_false_calls": 5
+              },
+              "precision": {
+                "most_detections_on_one_patient": 2,
+                "patients_called": 1,
+                "patients_hit": 1,
+                "patients_with_false_calls": 0
+              },
+              "timed": {
+                "most_detections_on_one_patient": 13,
+                "patients_called": 7,
+                "patients_hit": 5,
+                "patients_with_false_calls": 4
+              },
+              "timed_control": {
+                "most_detections_on_one_patient": 0,
+                "patients_called": 0,
+                "patients_hit": 0,
+                "patients_with_false_calls": 0
+              },
+              "timed_strict": {
+                "most_detections_on_one_patient": 1,
+                "patients_called": 1,
+                "patients_hit": 1,
+                "patients_with_false_calls": 0
+              },
+              "transfer": {
+                "most_detections_on_one_patient": 13,
+                "patients_called": 7,
+                "patients_hit": 5,
+                "patients_with_false_calls": 4
+              },
+              "transfer_control": {
+                "most_detections_on_one_patient": 0,
+                "patients_called": 0,
+                "patients_hit": 0,
+                "patients_with_false_calls": 0
+              },
+              "transfer_strict": {
+                "most_detections_on_one_patient": 2,
+                "patients_called": 1,
+                "patients_hit": 1,
+                "patients_with_false_calls": 0
+              }
+            },
+            "cycles": 866,
+            "outcomes": {
+              "detection": {
+                "fn": 19,
+                "fp": 17,
+                "tn": 797,
+                "tp": 33
+              },
+              "precision": {
+                "fn": 50,
+                "fp": 0,
+                "tn": 814,
+                "tp": 2
+              },
+              "timed": {
+                "fn": 19,
+                "fp": 14,
+                "tn": 800,
+                "tp": 33
+              },
+              "timed_control": {
+                "fn": 52,
+                "fp": 0,
+                "tn": 814,
+                "tp": 0
+              },
+              "timed_strict": {
+                "fn": 51,
+                "fp": 0,
+                "tn": 814,
+                "tp": 1
+              },
+              "transfer": {
+                "fn": 26,
+                "fp": 13,
+                "tn": 801,
+                "tp": 26
+              },
+              "transfer_control": {
+                "fn": 52,
+                "fp": 0,
+                "tn": 814,
+                "tp": 0
+              },
+              "transfer_strict": {
+                "fn": 50,
+                "fp": 0,
+                "tn": 814,
+                "tp": 2
+              }
+            },
+            "patients": 16,
+            "patients_with_wheeze": 8,
+            "positives": 52,
+            "settings": {
+              "base": {
+                "phase": 0.6,
+                "primary": -1.433813992564384,
+                "transfer_high": 4.506732633706139,
+                "transfer_primary": -1.3157089475137118,
+                "transfer_strict": 6.874856015949352
+              },
+              "detection": {
+                "allowance": 1.0,
+                "support": -1.0
+              },
+              "precision": {
+                "threshold": 4.97
+              },
+              "precision_family": "robust",
+              "timed_control": {
+                "threshold": 5.98
+              },
+              "transfer_control": null
+            }
+          },
+          {
+            "base_selection_sha256": "0d037eea3ac8d7143884ce281743bb8eeb6907fe04879b84e5a53c5c566a1ac3",
+            "coverage": {
+              "detection": {
+                "most_detections_on_one_patient": 95,
+                "patients_called": 8,
+                "patients_hit": 6,
+                "patients_with_false_calls": 8
+              },
+              "precision": {
+                "most_detections_on_one_patient": 8,
+                "patients_called": 4,
+                "patients_hit": 4,
+                "patients_with_false_calls": 0
+              },
+              "timed": {
+                "most_detections_on_one_patient": 95,
+                "patients_called": 8,
+                "patients_hit": 6,
+                "patients_with_false_calls": 8
+              },
+              "timed_control": {
+                "most_detections_on_one_patient": 7,
+                "patients_called": 4,
+                "patients_hit": 4,
+                "patients_with_false_calls": 0
+              },
+              "timed_strict": {
+                "most_detections_on_one_patient": 0,
+                "patients_called": 0,
+                "patients_hit": 0,
+                "patients_with_false_calls": 0
+              },
+              "transfer": {
+                "most_detections_on_one_patient": 95,
+                "patients_called": 7,
+                "patients_hit": 6,
+                "patients_with_false_calls": 6
+              },
+              "transfer_control": {
+                "most_detections_on_one_patient": 3,
+                "patients_called": 1,
+                "patients_hit": 1,
+                "patients_with_false_calls": 0
+              },
+              "transfer_strict": {
+                "most_detections_on_one_patient": 0,
+                "patients_called": 0,
+                "patients_hit": 0,
+                "patients_with_false_calls": 0
+              }
+            },
+            "cycles": 1345,
+            "outcomes": {
+              "detection": {
+                "fn": 51,
+                "fp": 54,
+                "tn": 980,
+                "tp": 260
+              },
+              "precision": {
+                "fn": 291,
+                "fp": 0,
+                "tn": 1034,
+                "tp": 20
+              },
+              "timed": {
+                "fn": 51,
+                "fp": 54,
+                "tn": 980,
+                "tp": 260
+              },
+              "timed_control": {
+                "fn": 294,
+                "fp": 0,
+                "tn": 1034,
+                "tp": 17
+              },
+              "timed_strict": {
+                "fn": 311,
+                "fp": 0,
+                "tn": 1034,
+                "tp": 0
+              },
+              "transfer": {
+                "fn": 54,
+                "fp": 42,
+                "tn": 992,
+                "tp": 257
+              },
+              "transfer_control": {
+                "fn": 308,
+                "fp": 0,
+                "tn": 1034,
+                "tp": 3
+              },
+              "transfer_strict": {
+                "fn": 311,
+                "fp": 0,
+                "tn": 1034,
+                "tp": 0
+              }
+            },
+            "patients": 16,
+            "patients_with_wheeze": 8,
+            "positives": 311,
+            "settings": {
+              "base": {
+                "phase": 0.6,
+                "primary": -1.7896713334479861,
+                "transfer_high": 5.91323739398166,
+                "transfer_primary": -1.6308526021506298,
+                "transfer_strict": null
+              },
+              "detection": {
+                "allowance": 0.5,
+                "support": -0.5
+              },
+              "precision": {
+                "threshold": 6.03
+              },
+              "precision_family": "robust",
+              "timed_control": {
+                "threshold": 5.06
+              },
+              "transfer_control": {
+                "threshold": 10.56
+              }
+            }
+          },
+          {
+            "base_selection_sha256": "e22f57e1c50df6af77792218d1ea0b64bbbf58993f1efc61b4d63b7aa2555645",
+            "coverage": {
+              "detection": {
+                "most_detections_on_one_patient": 59,
+                "patients_called": 9,
+                "patients_hit": 8,
+                "patients_with_false_calls": 9
+              },
+              "precision": {
+                "most_detections_on_one_patient": 18,
+                "patients_called": 1,
+                "patients_hit": 1,
+                "patients_with_false_calls": 0
+              },
+              "timed": {
+                "most_detections_on_one_patient": 59,
+                "patients_called": 9,
+                "patients_hit": 8,
+                "patients_with_false_calls": 9
+              },
+              "timed_control": {
+                "most_detections_on_one_patient": 33,
+                "patients_called": 2,
+                "patients_hit": 2,
+                "patients_with_false_calls": 0
+              },
+              "timed_strict": {
+                "most_detections_on_one_patient": 9,
+                "patients_called": 2,
+                "patients_hit": 2,
+                "patients_with_false_calls": 0
+              },
+              "transfer": {
+                "most_detections_on_one_patient": 59,
+                "patients_called": 9,
+                "patients_hit": 8,
+                "patients_with_false_calls": 9
+              },
+              "transfer_control": {
+                "most_detections_on_one_patient": 2,
+                "patients_called": 1,
+                "patients_hit": 1,
+                "patients_with_false_calls": 0
+              },
+              "transfer_strict": {
+                "most_detections_on_one_patient": 48,
+                "patients_called": 3,
+                "patients_hit": 3,
+                "patients_with_false_calls": 0
+              }
+            },
+            "cycles": 676,
+            "outcomes": {
+              "detection": {
+                "fn": 7,
+                "fp": 42,
+                "tn": 496,
+                "tp": 131
+              },
+              "precision": {
+                "fn": 120,
+                "fp": 0,
+                "tn": 538,
+                "tp": 18
+              },
+              "timed": {
+                "fn": 7,
+                "fp": 40,
+                "tn": 498,
+                "tp": 131
+              },
+              "timed_control": {
+                "fn": 99,
+                "fp": 0,
+                "tn": 538,
+                "tp": 39
+              },
+              "timed_strict": {
+                "fn": 124,
+                "fp": 0,
+                "tn": 538,
+                "tp": 14
+              },
+              "transfer": {
+                "fn": 5,
+                "fp": 46,
+                "tn": 492,
+                "tp": 133
+              },
+              "transfer_control": {
+                "fn": 136,
+                "fp": 0,
+                "tn": 538,
+                "tp": 2
+              },
+              "transfer_strict": {
+                "fn": 78,
+                "fp": 0,
+                "tn": 538,
+                "tp": 60
+              }
+            },
+            "patients": 15,
+            "patients_with_wheeze": 8,
+            "positives": 138,
+            "settings": {
+              "base": {
+                "phase": 0.6,
+                "primary": -1.7006240816286367,
+                "transfer_high": 5.482563197282863,
+                "transfer_primary": -1.6906956005397824,
+                "transfer_strict": 6.728069628590385
+              },
+              "detection": {
+                "allowance": 0.5,
+                "support": -1.5
+              },
+              "precision": {
+                "threshold": 5.56
+              },
+              "precision_family": "robust",
+              "timed_control": {
+                "threshold": 5.15
+              },
+              "transfer_control": {
+                "threshold": 10.14
+              }
+            }
+          },
+          {
+            "base_selection_sha256": "f5e51594ecda860573044636af20aae1ff4512d730abf5533172ac545195b3c8",
+            "coverage": {
+              "detection": {
+                "most_detections_on_one_patient": 40,
+                "patients_called": 7,
+                "patients_hit": 7,
+                "patients_with_false_calls": 3
+              },
+              "precision": {
+                "most_detections_on_one_patient": 13,
+                "patients_called": 2,
+                "patients_hit": 2,
+                "patients_with_false_calls": 0
+              },
+              "timed": {
+                "most_detections_on_one_patient": 40,
+                "patients_called": 5,
+                "patients_hit": 5,
+                "patients_with_false_calls": 3
+              },
+              "timed_control": {
+                "most_detections_on_one_patient": 16,
+                "patients_called": 2,
+                "patients_hit": 2,
+                "patients_with_false_calls": 0
+              },
+              "timed_strict": {
+                "most_detections_on_one_patient": 6,
+                "patients_called": 1,
+                "patients_hit": 1,
+                "patients_with_false_calls": 0
+              },
+              "transfer": {
+                "most_detections_on_one_patient": 40,
+                "patients_called": 5,
+                "patients_hit": 5,
+                "patients_with_false_calls": 3
+              },
+              "transfer_control": {
+                "most_detections_on_one_patient": 0,
+                "patients_called": 0,
+                "patients_hit": 0,
+                "patients_with_false_calls": 0
+              },
+              "transfer_strict": {
+                "most_detections_on_one_patient": 14,
+                "patients_called": 2,
+                "patients_hit": 2,
+                "patients_with_false_calls": 0
+              }
+            },
+            "cycles": 527,
+            "outcomes": {
+              "detection": {
+                "fn": 17,
+                "fp": 6,
+                "tn": 422,
+                "tp": 82
+              },
+              "precision": {
+                "fn": 80,
+                "fp": 0,
+                "tn": 428,
+                "tp": 19
+              },
+              "timed": {
+                "fn": 19,
+                "fp": 6,
+                "tn": 422,
+                "tp": 80
+              },
+              "timed_control": {
+                "fn": 76,
+                "fp": 0,
+                "tn": 428,
+                "tp": 23
+              },
+              "timed_strict": {
+                "fn": 93,
+                "fp": 0,
+                "tn": 428,
+                "tp": 6
+              },
+              "transfer": {
+                "fn": 21,
+                "fp": 7,
+                "tn": 421,
+                "tp": 78
+              },
+              "transfer_control": {
+                "fn": 99,
+                "fp": 0,
+                "tn": 428,
+                "tp": 0
+              },
+              "transfer_strict": {
+                "fn": 75,
+                "fp": 0,
+                "tn": 428,
+                "tp": 24
+              }
+            },
+            "patients": 15,
+            "patients_with_wheeze": 7,
+            "positives": 99,
+            "settings": {
+              "base": {
+                "phase": 0.6,
+                "primary": -1.5381085396739747,
+                "transfer_high": 5.481241191176356,
+                "transfer_primary": -1.5032841969469426,
+                "transfer_strict": 7.300320155834768
+              },
+              "detection": {
+                "allowance": 0.5,
+                "support": -1.5
+              },
+              "precision": {
+                "threshold": 5.3
+              },
+              "precision_family": "robust",
+              "timed_control": {
+                "threshold": 5.45
+              },
+              "transfer_control": null
+            }
+          },
+          {
+            "base_selection_sha256": "69ebb435922b9369650756d594e42d23dfbb0acfa0f80b6ab1dcac9b1bf1e7e8",
+            "coverage": {
+              "detection": {
+                "most_detections_on_one_patient": 117,
+                "patients_called": 8,
+                "patients_hit": 7,
+                "patients_with_false_calls": 4
+              },
+              "precision": {
+                "most_detections_on_one_patient": 8,
+                "patients_called": 2,
+                "patients_hit": 2,
+                "patients_with_false_calls": 0
+              },
+              "timed": {
+                "most_detections_on_one_patient": 117,
+                "patients_called": 8,
+                "patients_hit": 7,
+                "patients_with_false_calls": 4
+              },
+              "timed_control": {
+                "most_detections_on_one_patient": 10,
+                "patients_called": 2,
+                "patients_hit": 2,
+                "patients_with_false_calls": 0
+              },
+              "timed_strict": {
+                "most_detections_on_one_patient": 19,
+                "patients_called": 1,
+                "patients_hit": 1,
+                "patients_with_false_calls": 0
+              },
+              "transfer": {
+                "most_detections_on_one_patient": 117,
+                "patients_called": 8,
+                "patients_hit": 7,
+                "patients_with_false_calls": 4
+              },
+              "transfer_control": {
+                "most_detections_on_one_patient": 4,
+                "patients_called": 1,
+                "patients_hit": 1,
+                "patients_with_false_calls": 0
+              },
+              "transfer_strict": {
+                "most_detections_on_one_patient": 25,
+                "patients_called": 3,
+                "patients_hit": 3,
+                "patients_with_false_calls": 0
+              }
+            },
+            "cycles": 611,
+            "outcomes": {
+              "detection": {
+                "fn": 12,
+                "fp": 47,
+                "tn": 378,
+                "tp": 174
+              },
+              "precision": {
+                "fn": 171,
+                "fp": 0,
+                "tn": 425,
+                "tp": 15
+              },
+              "timed": {
+                "fn": 12,
+                "fp": 47,
+                "tn": 378,
+                "tp": 174
+              },
+              "timed_control": {
+                "fn": 171,
+                "fp": 0,
+                "tn": 425,
+                "tp": 15
+              },
+              "timed_strict": {
+                "fn": 167,
+                "fp": 0,
+                "tn": 425,
+                "tp": 19
+              },
+              "transfer": {
+                "fn": 13,
+                "fp": 46,
+                "tn": 379,
+                "tp": 173
+              },
+              "transfer_control": {
+                "fn": 182,
+                "fp": 0,
+                "tn": 425,
+                "tp": 4
+              },
+              "transfer_strict": {
+                "fn": 142,
+                "fp": 0,
+                "tn": 425,
+                "tp": 44
+              }
+            },
+            "patients": 15,
+            "patients_with_wheeze": 7,
+            "positives": 186,
+            "settings": {
+              "base": {
+                "phase": 0.6,
+                "primary": -1.6547857593179764,
+                "transfer_high": 4.091120747772708,
+                "transfer_primary": -1.5966827148747549,
+                "transfer_strict": 6.775116879592996
+              },
+              "detection": {
+                "allowance": 0.5,
+                "support": -1.0
+              },
+              "precision": {
+                "threshold": 6.08
+              },
+              "precision_family": "robust",
+              "timed_control": {
+                "threshold": 5.65
+              },
+              "transfer_control": {
+                "threshold": 10.26
+              }
+            }
+          }
+        ],
+        "metrics": {
+          "detection": {
+            "accuracy": 0.9324223602484472,
+            "bootstrap": {
+              "draws": 2000,
+              "draws_with_both_classes": 2000,
+              "draws_with_both_precisions": 2000,
+              "draws_with_precision": 2000,
+              "paired_change_95": {
+                "accuracy": [
+                  -0.004483599725065815,
+                  0.005858474808502923
+                ],
+                "balanced_accuracy": [
+                  -0.000727948159549488,
+                  0.020002595350940858
+                ],
+                "f1": [
+                  -0.007980207462836198,
+                  0.02056993456717263
+                ],
+                "precision": [
+                  -0.028610799403216713,
+                  0.010658691773648286
+                ],
+                "sensitivity": [
+                  0.0015576323987538387,
+                  0.04299284578696336
+                ],
+                "specificity": [
+                  -0.009067839060759952,
+                  0.002099422709962786
+                ]
+              },
+              "percentile_95": {
+                "accuracy": [
+                  0.9135321360481651,
+                  0.952154771844186
+                ],
+                "balanced_accuracy": [
+                  0.867848586285685,
+                  0.9369413326474109
+                ],
+                "f1": [
+                  0.7639674500728729,
+                  0.8819278822259164
+                ],
+                "precision": [
+                  0.7276711706803239,
+                  0.860127862774332
+                ],
+                "sensitivity": [
+                  0.7762851923240673,
+                  0.9268778610070745
+                ],
+                "specificity": [
+                  0.9230747611017426,
+                  0.9689001445684304
+                ]
+              },
+              "precision_interval_suppressed_at_boundary": false,
+              "seed": 42
+            },
+            "by_alignment": {
+              "aligned": {
+                "fn": 73,
+                "fp": 101,
+                "tn": 1789,
+                "tp": 380
+              },
+              "unpaired": {
+                "fn": 33,
+                "fp": 65,
+                "tn": 1284,
+                "tp": 300
+              }
+            },
+            "fn": 106,
+            "fp": 166,
+            "largest_patient_share": 0.17205882352941176,
+            "mean_patient_recall": 0.6973949382970963,
+            "patient_risk_upper_95": {
+              "all_patients": 0.47638823764965277,
+              "patients_with_calls": 0.8537813696094061
+            },
+            "patients_called": 39,
+            "patients_hit": 33,
+            "patients_with_false_calls": 29,
+            "precision": 0.8037825059101655,
+            "recall": 0.8651399491094147,
+            "tn": 3073,
+            "tp": 680
+          },
+          "precision": {
+            "accuracy": 0.8231055900621118,
+            "bootstrap": {
+              "draws": 2000,
+              "draws_with_both_classes": 2000,
+              "draws_with_both_precisions": 2000,
+              "draws_with_precision": 2000,
+              "paired_change_95": {
+                "accuracy": [
+                  -0.16275279988460328,
+                  -0.05683865264068255
+                ],
+                "balanced_accuracy": [
+                  -0.37996330774545006,
+                  -0.31269895179985935
+                ],
+                "f1": [
+                  -0.7220285987485476,
+                  -0.5655927678133541
+                ],
+                "precision": null,
+                "sensitivity": [
+                  -0.8190372242647058,
+                  -0.662196549012451
+                ],
+                "specificity": [
+                  0.026933663717269362,
+                  0.07397523630695906
+                ]
+              },
+              "percentile_95": {
+                "accuracy": [
+                  0.7601759044970946,
+                  0.8849702502248685
+                ],
+                "balanced_accuracy": [
+                  0.5242505336669635,
+                  0.5750330334833763
+                ],
+                "f1": [
+                  0.0925150552827238,
+                  0.26096945740722555
+                ],
+                "precision": null,
+                "sensitivity": [
+                  0.04850106733392708,
+                  0.1500660669667527
+                ],
+                "specificity": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "precision_interval_suppressed_at_boundary": true,
+              "seed": 42
+            },
+            "by_alignment": {
+              "aligned": {
+                "fn": 429,
+                "fp": 0,
+                "tn": 1890,
+                "tp": 24
+              },
+              "unpaired": {
+                "fn": 283,
+                "fp": 0,
+                "tn": 1349,
+                "tp": 50
+              }
+            },
+            "fn": 712,
+            "fp": 0,
+            "largest_patient_share": 0.24324324324324326,
+            "mean_patient_recall": 0.045178523335003835,
+            "patient_risk_upper_95": {
+              "all_patients": 0.038158510711545454,
+              "patients_with_calls": 0.2588655508930522
+            },
+            "patients_called": 10,
+            "patients_hit": 10,
+            "patients_with_false_calls": 0,
+            "precision": 1.0,
+            "recall": 0.09414758269720101,
+            "tn": 3239,
+            "tp": 74
+          },
+          "timed": {
+            "accuracy": 0.9331677018633541,
+            "bootstrap": {
+              "draws": 2000,
+              "draws_with_both_classes": 2000,
+              "draws_with_both_precisions": 2000,
+              "draws_with_precision": 2000,
+              "paired_change_95": {
+                "accuracy": [
+                  -0.003125941545495445,
+                  0.006590029866057064
+                ],
+                "balanced_accuracy": [
+                  -0.0011720586789189275,
+                  0.018884361103938634
+                ],
+                "f1": [
+                  -0.005850255723386139,
+                  0.02096273232164534
+                ],
+                "precision": [
+                  -0.019503243474227536,
+                  0.01406233743948023
+                ],
+                "sensitivity": [
+                  -2.3764258555132628e-05,
+                  0.039249791200519704
+                ],
+                "specificity": [
+                  -0.006549497372857141,
+                  0.0032943243638208883
+                ]
+              },
+              "percentile_95": {
+                "accuracy": [
+                  0.9141852076942718,
+                  0.9527620482157416
+                ],
+                "balanced_accuracy": [
+                  0.8666180412265426,
+                  0.936544751347866
+                ],
+                "f1": [
+                  0.764736019941549,
+                  0.882738205354571
+                ],
+                "precision": [
+                  0.7339407011361565,
+                  0.8646146089389267
+                ],
+                "sensitivity": [
+                  0.7716224499543592,
+                  0.9249791926758218
+                ],
+                "specificity": [
+                  0.9251244471952433,
+                  0.970753004532226
+                ]
+              },
+              "precision_interval_suppressed_at_boundary": false,
+              "seed": 42
+            },
+            "by_alignment": {
+              "aligned": {
+                "fn": 74,
+                "fp": 99,
+                "tn": 1791,
+                "tp": 379
+              },
+              "unpaired": {
+                "fn": 34,
+                "fp": 62,
+                "tn": 1287,
+                "tp": 299
+              }
+            },
+            "fn": 108,
+            "fp": 161,
+            "largest_patient_share": 0.17256637168141592,
+            "mean_patient_recall": 0.6690548573254363,
+            "patient_risk_upper_95": {
+              "all_patients": 0.4631518408983464,
+              "patients_with_calls": 0.866818900356514
+            },
+            "patients_called": 37,
+            "patients_hit": 31,
+            "patients_with_false_calls": 28,
+            "precision": 0.8081048867699643,
+            "recall": 0.8625954198473282,
+            "tn": 3078,
+            "tp": 678
+          },
+          "timed_control": {
+            "accuracy": 0.8280745341614907,
+            "bootstrap": {
+              "draws": 2000,
+              "draws_with_both_classes": 2000,
+              "draws_with_both_precisions": 2000,
+              "draws_with_precision": 2000,
+              "paired_change_95": {
+                "accuracy": [
+                  -0.15589865563598757,
+                  -0.052265422460008704
+                ],
+                "balanced_accuracy": [
+                  -0.3744898399836273,
+                  -0.2916376297712121
+                ],
+                "f1": [
+                  -0.7097971429664677,
+                  -0.48537748817044224
+                ],
+                "precision": null,
+                "sensitivity": [
+                  -0.8032091097308489,
+                  -0.6221360689990859
+                ],
+                "specificity": [
+                  0.026933663717269362,
+                  0.07397523630695906
+                ]
+              },
+              "percentile_95": {
+                "accuracy": [
+                  0.7689702111808134,
+                  0.8878255634140427
+                ],
+                "balanced_accuracy": [
+                  0.5266930321451597,
+                  0.6058557361036261
+                ],
+                "f1": [
+                  0.10136086896360869,
+                  0.34944203885911923
+                ],
+                "precision": null,
+                "sensitivity": [
+                  0.05338606429031961,
+                  0.2117114722072522
+                ],
+                "specificity": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "precision_interval_suppressed_at_boundary": true,
+              "seed": 42
+            },
+            "by_alignment": {
+              "aligned": {
+                "fn": 429,
+                "fp": 0,
+                "tn": 1890,
+                "tp": 24
+              },
+              "unpaired": {
+                "fn": 263,
+                "fp": 0,
+                "tn": 1349,
+                "tp": 70
+              }
+            },
+            "fn": 692,
+            "fp": 0,
+            "largest_patient_share": 0.35106382978723405,
+            "mean_patient_recall": 0.05246799753895912,
+            "patient_risk_upper_95": {
+              "all_patients": 0.038158510711545454,
+              "patients_with_calls": 0.2588655508930522
+            },
+            "patients_called": 10,
+            "patients_hit": 10,
+            "patients_with_false_calls": 0,
+            "precision": 1.0,
+            "recall": 0.11959287531806616,
+            "tn": 3239,
+            "tp": 94
+          },
+          "timed_strict": {
+            "accuracy": 0.8146583850931677,
+            "bootstrap": {
+              "draws": 2000,
+              "draws_with_both_classes": 2000,
+              "draws_with_both_precisions": 1990,
+              "draws_with_precision": 1990,
+              "paired_change_95": {
+                "accuracy": [
+                  -0.17432408842961788,
+                  -0.061367712491003125
+                ],
+                "balanced_accuracy": [
+                  -0.4065019775087558,
+                  -0.33650761796899586
+                ],
+                "f1": [
+                  -0.814761798954385,
+                  -0.64337575941542
+                ],
+                "precision": null,
+                "sensitivity": [
+                  -0.8586037125574408,
+                  -0.7150515286184967
+                ],
+                "specificity": [
+                  0.026933663717269362,
+                  0.07397523630695906
+                ]
+              },
+              "percentile_95": {
+                "accuracy": [
+                  0.7524043519997395,
+                  0.8773046664330065
+                ],
+                "balanced_accuracy": [
+                  0.5051314029154269,
+                  0.5458328637756942
+                ],
+                "f1": [
+                  0.02031710110153779,
+                  0.16793734558520923
+                ],
+                "precision": null,
+                "sensitivity": [
+                  0.010262805830853865,
+                  0.09166572755138831
+                ],
+                "specificity": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "precision_interval_suppressed_at_boundary": true,
+              "seed": 42
+            },
+            "by_alignment": {
+              "aligned": {
+                "fn": 429,
+                "fp": 0,
+                "tn": 1890,
+                "tp": 24
+              },
+              "unpaired": {
+                "fn": 317,
+                "fp": 0,
+                "tn": 1349,
+                "tp": 16
+              }
+            },
+            "fn": 746,
+            "fp": 0,
+            "largest_patient_share": 0.475,
+            "mean_patient_recall": 0.01960813567610635,
+            "patient_risk_upper_95": {
+              "all_patients": 0.038158510711545454,
+              "patients_with_calls": 0.450719728346941
+            },
+            "patients_called": 5,
+            "patients_hit": 5,
+            "patients_with_false_calls": 0,
+            "precision": 1.0,
+            "recall": 0.05089058524173028,
+            "tn": 3239,
+            "tp": 40
+          },
+          "transfer": {
+            "accuracy": 0.9321739130434783,
+            "bootstrap": {
+              "draws": 2000,
+              "draws_with_both_classes": 2000,
+              "draws_with_both_precisions": 2000,
+              "draws_with_precision": 2000,
+              "paired_change_95": {
+                "accuracy": [
+                  0.0,
+                  0.0
+                ],
+                "balanced_accuracy": [
+                  0.0,
+                  0.0
+                ],
+                "f1": [
+                  0.0,
+                  0.0
+                ],
+                "precision": [
+                  0.0,
+                  0.0
+                ],
+                "sensitivity": [
+                  0.0,
+                  0.0
+                ],
+                "specificity": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "percentile_95": {
+                "accuracy": [
+                  0.9125651375446203,
+                  0.9514638025428667
+                ],
+                "balanced_accuracy": [
+                  0.855914319298116,
+                  0.9300949968347147
+                ],
+                "f1": [
+                  0.7558624944549198,
+                  0.8792483878047133
+                ],
+                "precision": [
+                  0.7336041243133353,
+                  0.8722842342792333
+                ],
+                "sensitivity": [
+                  0.7529759173230575,
+                  0.9145311313591495
+                ],
+                "specificity": [
+                  0.9260247636930409,
+                  0.9730663362827306
+                ]
+              },
+              "precision_interval_suppressed_at_boundary": false,
+              "seed": 42
+            },
+            "by_alignment": {
+              "aligned": {
+                "fn": 79,
+                "fp": 96,
+                "tn": 1794,
+                "tp": 374
+              },
+              "unpaired": {
+                "fn": 40,
+                "fp": 58,
+                "tn": 1291,
+                "tp": 293
+              }
+            },
+            "fn": 119,
+            "fp": 154,
+            "largest_patient_share": 0.17541229385307347,
+            "mean_patient_recall": 0.6458974655181591,
+            "patient_risk_upper_95": {
+              "all_patients": 0.43647234761479325,
+              "patients_with_calls": 0.8408708495320023
+            },
+            "patients_called": 36,
+            "patients_hit": 31,
+            "patients_with_false_calls": 26,
+            "precision": 0.8124238733252132,
+            "recall": 0.8486005089058524,
+            "tn": 3085,
+            "tp": 667
+          },
+          "transfer_control": {
+            "accuracy": 0.8069565217391305,
+            "bootstrap": {
+              "draws": 2000,
+              "draws_with_both_classes": 2000,
+              "draws_with_both_precisions": 1889,
+              "draws_with_precision": 1889,
+              "paired_change_95": {
+                "accuracy": [
+                  -0.18760370069770627,
+                  -0.06500109400052874
+                ],
+                "balanced_accuracy": [
+                  -0.4227263501291858,
+                  -0.3515401368856619
+                ],
+                "f1": [
+                  -0.8504908081634668,
+                  -0.7289825915560771
+                ],
+                "precision": null,
+                "sensitivity": [
+                  -0.8996981408084839,
+                  -0.7419301431318095
+                ],
+                "specificity": [
+                  0.026933663717269362,
+                  0.07397523630695906
+                ]
+              },
+              "percentile_95": {
+                "accuracy": [
+                  0.7372333367178515,
+                  0.8736503123779092
+                ],
+                "balanced_accuracy": [
+                  0.5,
+                  0.5140409532043932
+                ],
+                "f1": [
+                  0.0,
+                  0.05462970646813353
+                ],
+                "precision": null,
+                "sensitivity": [
+                  0.0,
+                  0.02808190640878647
+                ],
+                "specificity": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "precision_interval_suppressed_at_boundary": true,
+              "seed": 42
+            },
+            "by_alignment": {
+              "aligned": {
+                "fn": 450,
+                "fp": 0,
+                "tn": 1890,
+                "tp": 3
+              },
+              "unpaired": {
+                "fn": 327,
+                "fp": 0,
+                "tn": 1349,
+                "tp": 6
+              }
+            },
+            "fn": 777,
+            "fp": 0,
+            "largest_patient_share": 0.4444444444444444,
+            "mean_patient_recall": 0.0068913245541256255,
+            "patient_risk_upper_95": {
+              "all_patients": 0.038158510711545454,
+              "patients_with_calls": 0.6315968501359612
+            },
+            "patients_called": 3,
+            "patients_hit": 3,
+            "patients_with_false_calls": 0,
+            "precision": 1.0,
+            "recall": 0.011450381679389313,
+            "tn": 3239,
+            "tp": 9
+          },
+          "transfer_strict": {
+            "accuracy": 0.8370186335403726,
+            "bootstrap": {
+              "draws": 2000,
+              "draws_with_both_classes": 2000,
+              "draws_with_both_precisions": 1999,
+              "draws_with_precision": 1999,
+              "paired_change_95": {
+                "accuracy": [
+                  -0.14433359669453844,
+                  -0.042446392880406615
+                ],
+                "balanced_accuracy": [
+                  -0.3670349772568134,
+                  -0.24582968713624045
+                ],
+                "f1": [
+                  -0.7070461895069974,
+                  -0.3604279939702697
+                ],
+                "precision": null,
+                "sensitivity": [
+                  -0.7810231462600604,
+                  -0.5370729421814664
+                ],
+                "specificity": [
+                  0.026933663717269362,
+                  0.07397523630695906
+                ]
+              },
+              "percentile_95": {
+                "accuracy": [
+                  0.7823067096318906,
+                  0.8985482941411381
+                ],
+                "balanced_accuracy": [
+                  0.5289079535923958,
+                  0.6574099511599512
+                ],
+                "f1": [
+                  0.10931184712526865,
+                  0.4788791243281415
+                ],
+                "precision": null,
+                "sensitivity": [
+                  0.05781590718479173,
+                  0.3148199023199023
+                ],
+                "specificity": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "precision_interval_suppressed_at_boundary": true,
+              "seed": 42
+            },
+            "by_alignment": {
+              "aligned": {
+                "fn": 418,
+                "fp": 0,
+                "tn": 1890,
+                "tp": 35
+              },
+              "unpaired": {
+                "fn": 238,
+                "fp": 0,
+                "tn": 1349,
+                "tp": 95
+              }
+            },
+            "fn": 656,
+            "fp": 0,
+            "largest_patient_share": 0.36923076923076925,
+            "mean_patient_recall": 0.08821969767205196,
+            "patient_risk_upper_95": {
+              "all_patients": 0.038158510711545454,
+              "patients_with_calls": 0.28312883556311347
+            },
+            "patients_called": 9,
+            "patients_hit": 9,
+            "patients_with_false_calls": 0,
+            "precision": 1.0,
+            "recall": 0.16539440203562342,
+            "tn": 3239,
+            "tp": 130
+          }
+        },
+        "pass": {
+          "detection": true,
+          "precision": true
+        },
+        "precision_checks": {
+          "differs_from_single_cutoff": {
+            "timed": true,
+            "transfer": true
+          },
+          "minimum_patients": 10,
+          "minimum_tp": 74,
+          "stricter_check": false,
+          "tp_over_transfer_ceiling": [
+            -254
+          ]
+        },
+        "seed": 20261221,
+        "sensitivity": {
+          "gain_0.5": {
+            "detection": {
+              "fn": 106,
+              "fp": 166,
+              "tn": 3073,
+              "tp": 680
+            },
+            "precision": {
+              "fn": 712,
+              "fp": 0,
+              "tn": 3239,
+              "tp": 74
+            },
+            "timed": {
+              "fn": 108,
+              "fp": 161,
+              "tn": 3078,
+              "tp": 678
+            },
+            "timed_control": {
+              "fn": 692,
+              "fp": 0,
+              "tn": 3239,
+              "tp": 94
+            },
+            "timed_strict": {
+              "fn": 746,
+              "fp": 0,
+              "tn": 3239,
+              "tp": 40
+            },
+            "transfer": {
+              "fn": 119,
+              "fp": 154,
+              "tn": 3085,
+              "tp": 667
+            },
+            "transfer_control": {
+              "fn": 777,
+              "fp": 0,
+              "tn": 3239,
+              "tp": 9
+            },
+            "transfer_strict": {
+              "fn": 656,
+              "fp": 0,
+              "tn": 3239,
+              "tp": 130
+            }
+          },
+          "gain_2": {
+            "detection": {
+              "fn": 106,
+              "fp": 166,
+              "tn": 3073,
+              "tp": 680
+            },
+            "precision": {
+              "fn": 712,
+              "fp": 0,
+              "tn": 3239,
+              "tp": 74
+            },
+            "timed": {
+              "fn": 108,
+              "fp": 161,
+              "tn": 3078,
+              "tp": 678
+            },
+            "timed_control": {
+              "fn": 692,
+              "fp": 0,
+              "tn": 3239,
+              "tp": 94
+            },
+            "timed_strict": {
+              "fn": 746,
+              "fp": 0,
+              "tn": 3239,
+              "tp": 40
+            },
+            "transfer": {
+              "fn": 119,
+              "fp": 154,
+              "tn": 3085,
+              "tp": 667
+            },
+            "transfer_control": {
+              "fn": 777,
+              "fp": 0,
+              "tn": 3239,
+              "tp": 9
+            },
+            "transfer_strict": {
+              "fn": 656,
+              "fp": 0,
+              "tn": 3239,
+              "tp": 130
+            }
+          },
+          "isolated": {
+            "detection": {
+              "fn": 274,
+              "fp": 61,
+              "tn": 3178,
+              "tp": 512
+            },
+            "precision": {
+              "fn": 734,
+              "fp": 0,
+              "tn": 3239,
+              "tp": 52
+            },
+            "timed": {
+              "fn": 282,
+              "fp": 56,
+              "tn": 3183,
+              "tp": 504
+            },
+            "timed_control": {
+              "fn": 708,
+              "fp": 0,
+              "tn": 3239,
+              "tp": 78
+            },
+            "timed_strict": {
+              "fn": 786,
+              "fp": 0,
+              "tn": 3239,
+              "tp": 0
+            },
+            "transfer": {
+              "fn": 333,
+              "fp": 34,
+              "tn": 3205,
+              "tp": 453
+            },
+            "transfer_control": {
+              "fn": 786,
+              "fp": 0,
+              "tn": 3239,
+              "tp": 0
+            },
+            "transfer_strict": {
+              "fn": 782,
+              "fp": 0,
+              "tn": 3239,
+              "tp": 4
+            }
+          },
+          "pink_20db": {
+            "detection": {
+              "fn": 296,
+              "fp": 75,
+              "tn": 3164,
+              "tp": 490
+            },
+            "precision": {
+              "fn": 758,
+              "fp": 0,
+              "tn": 3239,
+              "tp": 28
+            },
+            "timed": {
+              "fn": 300,
+              "fp": 74,
+              "tn": 3165,
+              "tp": 486
+            },
+            "timed_control": {
+              "fn": 752,
+              "fp": 0,
+              "tn": 3239,
+              "tp": 34
+            },
+            "timed_strict": {
+              "fn": 778,
+              "fp": 0,
+              "tn": 3239,
+              "tp": 8
+            },
+            "transfer": {
+              "fn": 318,
+              "fp": 63,
+              "tn": 3176,
+              "tp": 468
+            },
+            "transfer_control": {
+              "fn": 783,
+              "fp": 0,
+              "tn": 3239,
+              "tp": 3
+            },
+            "transfer_strict": {
+              "fn": 746,
+              "fp": 0,
+              "tn": 3239,
+              "tp": 40
+            }
+          },
+          "tone_150hz_10db": {
+            "detection": {
+              "added_fp": 651,
+              "fp": 784,
+              "removed_fp": 33
+            },
+            "precision": {
+              "added_fp": 0,
+              "fp": 0,
+              "removed_fp": 0
+            },
+            "timed": {
+              "added_fp": 568,
+              "fp": 685,
+              "removed_fp": 44
+            },
+            "timed_control": {
+              "added_fp": 0,
+              "fp": 0,
+              "removed_fp": 0
+            },
+            "timed_strict": {
+              "added_fp": 1,
+              "fp": 1,
+              "removed_fp": 0
+            },
+            "transfer": {
+              "added_fp": 2205,
+              "fp": 2349,
+              "removed_fp": 10
+            },
+            "transfer_control": {
+              "added_fp": 0,
+              "fp": 0,
+              "removed_fp": 0
+            },
+            "transfer_strict": {
+              "added_fp": 2,
+              "fp": 2,
+              "removed_fp": 0
+            }
+          },
+          "tone_150hz_20db": {
+            "detection": {
+              "added_fp": 566,
+              "fp": 710,
+              "removed_fp": 22
+            },
+            "precision": {
+              "added_fp": 0,
+              "fp": 0,
+              "removed_fp": 0
+            },
+            "timed": {
+              "added_fp": 528,
+              "fp": 659,
+              "removed_fp": 30
+            },
+            "timed_control": {
+              "added_fp": 0,
+              "fp": 0,
+              "removed_fp": 0
+            },
+            "timed_strict": {
+              "added_fp": 0,
+              "fp": 0,
+              "removed_fp": 0
+            },
+            "transfer": {
+              "added_fp": 1544,
+              "fp": 1692,
+              "removed_fp": 6
+            },
+            "transfer_control": {
+              "added_fp": 0,
+              "fp": 0,
+              "removed_fp": 0
+            },
+            "transfer_strict": {
+              "added_fp": 0,
+              "fp": 0,
+              "removed_fp": 0
+            }
+          },
+          "tone_250hz_10db": {
+            "detection": {
+              "added_fp": 420,
+              "fp": 526,
+              "removed_fp": 60
+            },
+            "precision": {
+              "added_fp": 0,
+              "fp": 0,
+              "removed_fp": 0
+            },
+            "timed": {
+              "added_fp": 337,
+              "fp": 425,
+              "removed_fp": 73
+            },
+            "timed_control": {
+              "added_fp": 0,
+              "fp": 0,
+              "removed_fp": 0
+            },
+            "timed_strict": {
+              "added_fp": 0,
+              "fp": 0,
+              "removed_fp": 0
+            },
+            "transfer": {
+              "added_fp": 844,
+              "fp": 952,
+              "removed_fp": 46
+            },
+            "transfer_control": {
+              "added_fp": 0,
+              "fp": 0,
+              "removed_fp": 0
+            },
+            "transfer_strict": {
+              "added_fp": 0,
+              "fp": 0,
+              "removed_fp": 0
+            }
+          },
+          "tone_250hz_20db": {
+            "detection": {
+              "added_fp": 604,
+              "fp": 734,
+              "removed_fp": 36
+            },
+            "precision": {
+              "added_fp": 0,
+              "fp": 0,
+              "removed_fp": 0
+            },
+            "timed": {
+              "added_fp": 562,
+              "fp": 678,
+              "removed_fp": 45
+            },
+            "timed_control": {
+              "added_fp": 0,
+              "fp": 0,
+              "removed_fp": 0
+            },
+            "timed_strict": {
+              "added_fp": 0,
+              "fp": 0,
+              "removed_fp": 0
+            },
+            "transfer": {
+              "added_fp": 644,
+              "fp": 754,
+              "removed_fp": 44
+            },
+            "transfer_control": {
+              "added_fp": 0,
+              "fp": 0,
+              "removed_fp": 0
+            },
+            "transfer_strict": {
+              "added_fp": 0,
+              "fp": 0,
+              "removed_fp": 0
+            }
+          },
+          "tone_400hz_10db": {
+            "detection": {
+              "added_fp": 214,
+              "fp": 301,
+              "removed_fp": 79
+            },
+            "precision": {
+              "added_fp": 0,
+              "fp": 0,
+              "removed_fp": 0
+            },
+            "timed": {
+              "added_fp": 173,
+              "fp": 233,
+              "removed_fp": 101
+            },
+            "timed_control": {
+              "added_fp": 0,
+              "fp": 0,
+              "removed_fp": 0
+            },
+            "timed_strict": {
+              "added_fp": 0,
+              "fp": 0,
+              "removed_fp": 0
+            },
+            "transfer": {
+              "added_fp": 465,
+              "fp": 585,
+              "removed_fp": 34
+            },
+            "transfer_control": {
+              "added_fp": 0,
+              "fp": 0,
+              "removed_fp": 0
+            },
+            "transfer_strict": {
+              "added_fp": 0,
+              "fp": 0,
+              "removed_fp": 0
+            }
+          },
+          "tone_400hz_20db": {
+            "detection": {
+              "added_fp": 232,
+              "fp": 344,
+              "removed_fp": 54
+            },
+            "precision": {
+              "added_fp": 0,
+              "fp": 0,
+              "removed_fp": 0
+            },
+            "timed": {
+              "added_fp": 215,
+              "fp": 305,
+              "removed_fp": 71
+            },
+            "timed_control": {
+              "added_fp": 0,
+              "fp": 0,
+              "removed_fp": 0
+            },
+            "timed_strict": {
+              "added_fp": 0,
+              "fp": 0,
+              "removed_fp": 0
+            },
+            "transfer": {
+              "added_fp": 310,
+              "fp": 426,
+              "removed_fp": 38
+            },
+            "transfer_control": {
+              "added_fp": 0,
+              "fp": 0,
+              "removed_fp": 0
+            },
+            "transfer_strict": {
+              "added_fp": 0,
+              "fp": 0,
+              "removed_fp": 0
+            }
+          },
+          "trim_50ms": {
+            "detection": {
+              "fn": 106,
+              "fp": 160,
+              "tn": 3079,
+              "tp": 680
+            },
+            "precision": {
+              "fn": 716,
+              "fp": 0,
+              "tn": 3239,
+              "tp": 70
+            },
+            "timed": {
+              "fn": 108,
+              "fp": 153,
+              "tn": 3086,
+              "tp": 678
+            },
+            "timed_control": {
+              "fn": 690,
+              "fp": 0,
+              "tn": 3239,
+              "tp": 96
+            },
+            "timed_strict": {
+              "fn": 753,
+              "fp": 0,
+              "tn": 3239,
+              "tp": 33
+            },
+            "transfer": {
+              "fn": 129,
+              "fp": 148,
+              "tn": 3091,
+              "tp": 657
+            },
+            "transfer_control": {
+              "fn": 779,
+              "fp": 0,
+              "tn": 3239,
+              "tp": 7
+            },
+            "transfer_strict": {
+              "fn": 663,
+              "fp": 0,
+              "tn": 3239,
+              "tp": 123
+            }
+          }
+        },
+        "with_full_training_settings": {
+          "detection": {
+            "fn": 118,
+            "fp": 144,
+            "tn": 3095,
+            "tp": 668
+          },
+          "precision": {
+            "fn": 693,
+            "fp": 0,
+            "tn": 3239,
+            "tp": 93
+          },
+          "timed": {
+            "fn": 120,
+            "fp": 137,
+            "tn": 3102,
+            "tp": 666
+          },
+          "timed_control": {
+            "fn": 678,
+            "fp": 0,
+            "tn": 3239,
+            "tp": 108
+          },
+          "timed_strict": {
+            "fn": 724,
+            "fp": 0,
+            "tn": 3239,
+            "tp": 62
+          },
+          "transfer": {
+            "fn": 124,
+            "fp": 142,
+            "tn": 3097,
+            "tp": 662
+          },
+          "transfer_control": {
+            "fn": 780,
+            "fp": 0,
+            "tn": 3239,
+            "tp": 6
+          },
+          "transfer_strict": {
+            "fn": 620,
+            "fp": 0,
+            "tn": 3239,
+            "tp": 166
+          }
+        }
+      },
+      {
+        "decision_sha256": "36f421f5b5de64ffb01583115f63c61b647595f29ffce4bbde30b04888cc00e9",
+        "detection_checks": {
+          "correct_gain": [
+            0
+          ],
+          "correct_gain_without_best_patient": [
+            -5
+          ],
+          "matched_call_tp_gain": [
+            6
+          ],
+          "patient_recall_change": [
+            0.03962497678309863
+          ],
+          "stricter_check": false,
+          "tp_gain": [
+            15
+          ],
+          "tp_gain_without_best_patient": [
+            10
+          ]
+        },
+        "detection_intervals": {
+          "correct_gain_per_1000": 0.0,
+          "one_sided_lower_95": -4.8145083064264105,
+          "patient_recall_change": 0.03962497678309863,
+          "patient_recall_interval_95": [
+            -0.004109975087644146,
+            0.10287512124962783
+          ],
+          "patients_with_net_change": 23
+        },
+        "folds": [
+          {
+            "base_selection_sha256": "9ed32bae495a720af598107d33eea0f6d6895444022481a5de0ce6429d5b920c",
+            "coverage": {
+              "detection": {
+                "most_detections_on_one_patient": 97,
+                "patients_called": 8,
+                "patients_hit": 7,
+                "patients_with_false_calls": 8
+              },
+              "precision": {
+                "most_detections_on_one_patient": 7,
+                "patients_called": 3,
+                "patients_hit": 3,
+                "patients_with_false_calls": 0
+              },
+              "timed": {
+                "most_detections_on_one_patient": 97,
+                "patients_called": 8,
+                "patients_hit": 7,
+                "patients_with_false_calls": 7
+              },
+              "timed_control": {
+                "most_detections_on_one_patient": 6,
+                "patients_called": 3,
+                "patients_hit": 3,
+                "patients_with_false_calls": 0
+              },
+              "timed_strict": {
+                "most_detections_on_one_patient": 20,
+                "patients_called": 4,
+                "patients_hit": 4,
+                "patients_with_false_calls": 1
+              },
+              "transfer": {
+                "most_detections_on_one_patient": 96,
+                "patients_called": 8,
+                "patients_hit": 7,
+                "patients_with_false_calls": 7
+              },
+              "transfer_control": {
+                "most_detections_on_one_patient": 0,
+                "patients_called": 0,
+                "patients_hit": 0,
+                "patients_with_false_calls": 0
+              },
+              "transfer_strict": {
+                "most_detections_on_one_patient": 35,
+                "patients_called": 4,
+                "patients_hit": 4,
+                "patients_with_false_calls": 1
+              }
+            },
+            "cycles": 1448,
+            "outcomes": {
+              "detection": {
+                "fn": 37,
+                "fp": 79,
+                "tn": 1122,
+                "tp": 210
+              },
+              "precision": {
+                "fn": 234,
+                "fp": 0,
+                "tn": 1201,
+                "tp": 13
+              },
+              "timed": {
+                "fn": 38,
+                "fp": 76,
+                "tn": 1125,
+                "tp": 209
+              },
+              "timed_control": {
+                "fn": 235,
+                "fp": 0,
+                "tn": 1201,
+                "tp": 12
+              },
+              "timed_strict": {
+                "fn": 210,
+                "fp": 1,
+                "tn": 1200,
+                "tp": 37
+              },
+              "transfer": {
+                "fn": 40,
+                "fp": 66,
+                "tn": 1135,
+                "tp": 207
+              },
+              "transfer_control": {
+                "fn": 247,
+                "fp": 0,
+                "tn": 1201,
+                "tp": 0
+              },
+              "transfer_strict": {
+                "fn": 182,
+                "fp": 1,
+                "tn": 1200,
+                "tp": 65
+              }
+            },
+            "patients": 16,
+            "patients_with_wheeze": 8,
+            "positives": 247,
+            "settings": {
+              "base": {
+                "phase": 0.6,
+                "primary": -1.724892964329419,
+                "transfer_high": 4.7758399122659005,
+                "transfer_primary": -1.6567006695200615,
+                "transfer_strict": 5.80199361223934
+              },
+              "detection": {
+                "allowance": 0.25,
+                "support": -2.0
+              },
+              "precision": {
+                "threshold": 5.73
+              },
+              "precision_family": "robust",
+              "timed_control": {
+                "threshold": 5.87
+              },
+              "transfer_control": null
+            }
+          },
+          {
+            "base_selection_sha256": "e67523d50c5eb338c4c898887608fad4d16ef43caf1e3682799c1245707f5c8f",
+            "coverage": {
+              "detection": {
+                "most_detections_on_one_patient": 105,
+                "patients_called": 8,
+                "patients_hit": 7,
+                "patients_with_false_calls": 5
+              },
+              "precision": {
+                "most_detections_on_one_patient": 16,
+                "patients_called": 2,
+                "patients_hit": 2,
+                "patients_with_false_calls": 0
+              },
+              "timed": {
+                "most_detections_on_one_patient": 105,
+                "patients_called": 8,
+                "patients_hit": 7,
+                "patients_with_false_calls": 4
+              },
+              "timed_control": {
+                "most_detections_on_one_patient": 21,
+                "patients_called": 2,
+                "patients_hit": 2,
+                "patients_with_false_calls": 0
+              },
+              "timed_strict": {
+                "most_detections_on_one_patient": 18,
+                "patients_called": 2,
+                "patients_hit": 2,
+                "patients_with_false_calls": 0
+              },
+              "transfer": {
+                "most_detections_on_one_patient": 103,
+                "patients_called": 8,
+                "patients_hit": 7,
+                "patients_with_false_calls": 4
+              },
+              "transfer_control": {
+                "most_detections_on_one_patient": 0,
+                "patients_called": 0,
+                "patients_hit": 0,
+                "patients_with_false_calls": 0
+              },
+              "transfer_strict": {
+                "most_detections_on_one_patient": 24,
+                "patients_called": 2,
+                "patients_hit": 2,
+                "patients_with_false_calls": 0
+              }
+            },
+            "cycles": 807,
+            "outcomes": {
+              "detection": {
+                "fn": 56,
+                "fp": 37,
+                "tn": 560,
+                "tp": 154
+              },
+              "precision": {
+                "fn": 180,
+                "fp": 0,
+                "tn": 597,
+                "tp": 30
+              },
+              "timed": {
+                "fn": 56,
+                "fp": 34,
+                "tn": 563,
+                "tp": 154
+              },
+              "timed_control": {
+                "fn": 171,
+                "fp": 0,
+                "tn": 597,
+                "tp": 39
+              },
+              "timed_strict": {
+                "fn": 185,
+                "fp": 0,
+                "tn": 597,
+                "tp": 25
+              },
+              "transfer": {
+                "fn": 61,
+                "fp": 34,
+                "tn": 563,
+                "tp": 149
+              },
+              "transfer_control": {
+                "fn": 210,
+                "fp": 0,
+                "tn": 597,
+                "tp": 0
+              },
+              "transfer_strict": {
+                "fn": 169,
+                "fp": 0,
+                "tn": 597,
+                "tp": 41
+              }
+            },
+            "patients": 16,
+            "patients_with_wheeze": 8,
+            "positives": 210,
+            "settings": {
+              "base": {
+                "phase": 0.6,
+                "primary": -1.579861694597414,
+                "transfer_high": 4.155074615332036,
+                "transfer_primary": -1.4668528563498806,
+                "transfer_strict": 6.402245670175413
+              },
+              "detection": {
+                "allowance": 1.0,
+                "support": -1.5
+              },
+              "precision": {
+                "threshold": 5.23
+              },
+              "precision_family": "robust",
+              "timed_control": {
+                "threshold": 4.49
+              },
+              "transfer_control": {
+                "threshold": 9.91
+              }
+            }
+          },
+          {
+            "base_selection_sha256": "4d56200dc4073c855d0361a6479d4af14eca0a26ea761581977cc73ae856c42b",
+            "coverage": {
+              "detection": {
+                "most_detections_on_one_patient": 27,
+                "patients_called": 7,
+                "patients_hit": 5,
+                "patients_with_false_calls": 7
+              },
+              "precision": {
+                "most_detections_on_one_patient": 5,
+                "patients_called": 1,
+                "patients_hit": 1,
+                "patients_with_false_calls": 0
+              },
+              "timed": {
+                "most_detections_on_one_patient": 27,
+                "patients_called": 6,
+                "patients_hit": 5,
+                "patients_with_false_calls": 6
+              },
+              "timed_control": {
+                "most_detections_on_one_patient": 10,
+                "patients_called": 2,
+                "patients_hit": 2,
+                "patients_with_false_calls": 0
+              },
+              "timed_strict": {
+                "most_detections_on_one_patient": 0,
+                "patients_called": 0,
+                "patients_hit": 0,
+                "patients_with_false_calls": 0
+              },
+              "transfer": {
+                "most_detections_on_one_patient": 25,
+                "patients_called": 6,
+                "patients_hit": 5,
+                "patients_with_false_calls": 6
+              },
+              "transfer_control": {
+                "most_detections_on_one_patient": 0,
+                "patients_called": 0,
+                "patients_hit": 0,
+                "patients_with_false_calls": 0
+              },
+              "transfer_strict": {
+                "most_detections_on_one_patient": 13,
+                "patients_called": 2,
+                "patients_hit": 2,
+                "patients_with_false_calls": 0
+              }
+            },
+            "cycles": 609,
+            "outcomes": {
+              "detection": {
+                "fn": 7,
+                "fp": 22,
+                "tn": 496,
+                "tp": 84
+              },
+              "precision": {
+                "fn": 86,
+                "fp": 0,
+                "tn": 518,
+                "tp": 5
+              },
+              "timed": {
+                "fn": 7,
+                "fp": 19,
+                "tn": 499,
+                "tp": 84
+              },
+              "timed_control": {
+                "fn": 75,
+                "fp": 0,
+                "tn": 518,
+                "tp": 16
+              },
+              "timed_strict": {
+                "fn": 91,
+                "fp": 0,
+                "tn": 518,
+                "tp": 0
+              },
+              "transfer": {
+                "fn": 9,
+                "fp": 20,
+                "tn": 498,
+                "tp": 82
+              },
+              "transfer_control": {
+                "fn": 91,
+                "fp": 0,
+                "tn": 518,
+                "tp": 0
+              },
+              "transfer_strict": {
+                "fn": 76,
+                "fp": 0,
+                "tn": 518,
+                "tp": 15
+              }
+            },
+            "patients": 15,
+            "patients_with_wheeze": 8,
+            "positives": 91,
+            "settings": {
+              "base": {
+                "phase": 0.6,
+                "primary": -1.5382479376593858,
+                "transfer_high": 6.6091556858440175,
+                "transfer_primary": -1.441173855160068,
+                "transfer_strict": 7.125275471330825
+              },
+              "detection": {
+                "allowance": 1.0,
+                "support": -1.0
+              },
+              "precision": {
+                "threshold": 5.53
+              },
+              "precision_family": "robust",
+              "timed_control": {
+                "threshold": 5.39
+              },
+              "transfer_control": null
+            }
+          },
+          {
+            "base_selection_sha256": "d6a721f0629b8c645ed6d1e8d4aed31d4f93b68105810ad555c81046ac6cbb5a",
+            "coverage": {
+              "detection": {
+                "most_detections_on_one_patient": 65,
+                "patients_called": 7,
+                "patients_hit": 7,
+                "patients_with_false_calls": 5
+              },
+              "precision": {
+                "most_detections_on_one_patient": 4,
+                "patients_called": 2,
+                "patients_hit": 2,
+                "patients_with_false_calls": 0
+              },
+              "timed": {
+                "most_detections_on_one_patient": 65,
+                "patients_called": 7,
+                "patients_hit": 7,
+                "patients_with_false_calls": 5
+              },
+              "timed_control": {
+                "most_detections_on_one_patient": 26,
+                "patients_called": 4,
+                "patients_hit": 4,
+                "patients_with_false_calls": 0
+              },
+              "timed_strict": {
+                "most_detections_on_one_patient": 0,
+                "patients_called": 0,
+                "patients_hit": 0,
+                "patients_with_false_calls": 0
+              },
+              "transfer": {
+                "most_detections_on_one_patient": 65,
+                "patients_called": 7,
+                "patients_hit": 7,
+                "patients_with_false_calls": 5
+              },
+              "transfer_control": {
+                "most_detections_on_one_patient": 0,
+                "patients_called": 0,
+                "patients_hit": 0,
+                "patients_with_false_calls": 0
+              },
+              "transfer_strict": {
+                "most_detections_on_one_patient": 0,
+                "patients_called": 0,
+                "patients_hit": 0,
+                "patients_with_false_calls": 0
+              }
+            },
+            "cycles": 526,
+            "outcomes": {
+              "detection": {
+                "fn": 10,
+                "fp": 21,
+                "tn": 291,
+                "tp": 204
+              },
+              "precision": {
+                "fn": 209,
+                "fp": 0,
+                "tn": 312,
+                "tp": 5
+              },
+              "timed": {
+                "fn": 10,
+                "fp": 21,
+                "tn": 291,
+                "tp": 204
+              },
+              "timed_control": {
+                "fn": 161,
+                "fp": 0,
+                "tn": 312,
+                "tp": 53
+              },
+              "timed_strict": {
+                "fn": 214,
+                "fp": 0,
+                "tn": 312,
+                "tp": 0
+              },
+              "transfer": {
+                "fn": 14,
+                "fp": 27,
+                "tn": 285,
+                "tp": 200
+              },
+              "transfer_control": {
+                "fn": 214,
+                "fp": 0,
+                "tn": 312,
+                "tp": 0
+              },
+              "transfer_strict": {
+                "fn": 214,
+                "fp": 0,
+                "tn": 312,
+                "tp": 0
+              }
+            },
+            "patients": 15,
+            "patients_with_wheeze": 7,
+            "positives": 214,
+            "settings": {
+              "base": {
+                "phase": 0.6,
+                "primary": -1.7632425718937825,
+                "transfer_high": 6.380660521670434,
+                "transfer_primary": -1.712515450825463,
+                "transfer_strict": null
+              },
+              "detection": {
+                "allowance": 0.5,
+                "support": -1.5
+              },
+              "precision": {
+                "threshold": 6.01
+              },
+              "precision_family": "robust",
+              "timed_control": {
+                "threshold": 4.97
+              },
+              "transfer_control": null
+            }
+          },
+          {
+            "base_selection_sha256": "cc78e4c701cabf8caaa5c67da34a9c677422ae8328416770066749216ccf95be",
+            "coverage": {
+              "detection": {
+                "most_detections_on_one_patient": 7,
+                "patients_called": 9,
+                "patients_hit": 7,
+                "patients_with_false_calls": 7
+              },
+              "precision": {
+                "most_detections_on_one_patient": 0,
+                "patients_called": 0,
+                "patients_hit": 0,
+                "patients_with_false_calls": 0
+              },
+              "timed": {
+                "most_detections_on_one_patient": 7,
+                "patients_called": 9,
+                "patients_hit": 7,
+                "patients_with_false_calls": 7
+              },
+              "timed_control": {
+                "most_detections_on_one_patient": 0,
+                "patients_called": 0,
+                "patients_hit": 0,
+                "patients_with_false_calls": 0
+              },
+              "timed_strict": {
+                "most_detections_on_one_patient": 0,
+                "patients_called": 0,
+                "patients_hit": 0,
+                "patients_with_false_calls": 0
+              },
+              "transfer": {
+                "most_detections_on_one_patient": 7,
+                "patients_called": 8,
+                "patients_hit": 6,
+                "patients_with_false_calls": 7
+              },
+              "transfer_control": {
+                "most_detections_on_one_patient": 0,
+                "patients_called": 0,
+                "patients_hit": 0,
+                "patients_with_false_calls": 0
+              },
+              "transfer_strict": {
+                "most_detections_on_one_patient": 0,
+                "patients_called": 0,
+                "patients_hit": 0,
+                "patients_with_false_calls": 0
+              }
+            },
+            "cycles": 635,
+            "outcomes": {
+              "detection": {
+                "fn": 3,
+                "fp": 34,
+                "tn": 577,
+                "tp": 21
+              },
+              "precision": {
+                "fn": 24,
+                "fp": 0,
+                "tn": 611,
+                "tp": 0
+              },
+              "timed": {
+                "fn": 3,
+                "fp": 32,
+                "tn": 579,
+                "tp": 21
+              },
+              "timed_control": {
+                "fn": 24,
+                "fp": 0,
+                "tn": 611,
+                "tp": 0
+              },
+              "timed_strict": {
+                "fn": 24,
+                "fp": 0,
+                "tn": 611,
+                "tp": 0
+              },
+              "transfer": {
+                "fn": 4,
+                "fp": 31,
+                "tn": 580,
+                "tp": 20
+              },
+              "transfer_control": {
+                "fn": 24,
+                "fp": 0,
+                "tn": 611,
+                "tp": 0
+              },
+              "transfer_strict": {
+                "fn": 24,
+                "fp": 0,
+                "tn": 611,
+                "tp": 0
+              }
+            },
+            "patients": 15,
+            "patients_with_wheeze": 7,
+            "positives": 24,
+            "settings": {
+              "base": {
+                "phase": 0.6,
+                "primary": -1.6930187177542226,
+                "transfer_high": 3.9308661630780835,
+                "transfer_primary": -1.7051633276390326,
+                "transfer_strict": 6.546707471266621
+              },
+              "detection": {
+                "allowance": 0.25,
+                "support": -1.5
+              },
+              "precision": {
+                "threshold": 6.96
+              },
+              "precision_family": "robust",
+              "timed_control": {
+                "threshold": 5.45
+              },
+              "transfer_control": {
+                "threshold": 10.81
+              }
+            }
+          }
+        ],
+        "metrics": {
+          "detection": {
+            "accuracy": 0.9239751552795031,
+            "bootstrap": {
+              "draws": 2000,
+              "draws_with_both_classes": 2000,
+              "draws_with_both_precisions": 2000,
+              "draws_with_precision": 2000,
+              "paired_change_95": {
+                "accuracy": [
+                  -0.0045477564779401545,
+                  0.005893178062833419
+                ],
+                "balanced_accuracy": [
+                  -8.084869190433104e-05,
+                  0.017610949316019045
+                ],
+                "f1": [
+                  -0.008191053885304302,
+                  0.018327523874967076
+                ],
+                "precision": [
+                  -0.025737888566836953,
+                  0.006719314572597546
+                ],
+                "sensitivity": [
+                  0.0049179669547602806,
+                  0.03854181308432509
+                ],
+                "specificity": [
+                  -0.009366408545052368,
+                  0.0009580310106878425
+                ]
+              },
+              "percentile_95": {
+                "accuracy": [
+                  0.9057749892147381,
+                  0.946321852061453
+                ],
+                "balanced_accuracy": [
+                  0.8630885861746481,
+                  0.9292494114790558
+                ],
+                "f1": [
+                  0.7502063928873836,
+                  0.8632447785049353
+                ],
+                "precision": [
+                  0.7072802919875584,
+                  0.8327751285577613
+                ],
+                "sensitivity": [
+                  0.7781513409961687,
+                  0.9168380040890364
+                ],
+                "specificity": [
+                  0.9195986351484452,
+                  0.9616917432585725
+                ]
+              },
+              "precision_interval_suppressed_at_boundary": false,
+              "seed": 42
+            },
+            "by_alignment": {
+              "aligned": {
+                "fn": 80,
+                "fp": 125,
+                "tn": 1765,
+                "tp": 373
+              },
+              "unpaired": {
+                "fn": 33,
+                "fp": 68,
+                "tn": 1281,
+                "tp": 300
+              }
+            },
+            "fn": 113,
+            "fp": 193,
+            "largest_patient_share": 0.15601783060921248,
+            "mean_patient_recall": 0.7009980335188478,
+            "patient_risk_upper_95": {
+              "all_patients": 0.5156999676297465,
+              "patients_with_calls": 0.9125993930287006
+            },
+            "patients_called": 39,
+            "patients_hit": 33,
+            "patients_with_false_calls": 32,
+            "precision": 0.7771362586605081,
+            "recall": 0.8562340966921119,
+            "tn": 3046,
+            "tp": 673
+          },
+          "precision": {
+            "accuracy": 0.817888198757764,
+            "bootstrap": {
+              "draws": 2000,
+              "draws_with_both_classes": 2000,
+              "draws_with_both_precisions": 1999,
+              "draws_with_precision": 1999,
+              "paired_change_95": {
+                "accuracy": [
+                  -0.15867609468269492,
+                  -0.05605329784661973
+                ],
+                "balanced_accuracy": [
+                  -0.3944387537650904,
+                  -0.3200138175025688
+                ],
+                "f1": [
+                  -0.7672629507260897,
+                  -0.5960314232020446
+                ],
+                "precision": null,
+                "sensitivity": [
+                  -0.8407133083749834,
+                  -0.6883310311570277
+                ],
+                "specificity": [
+                  0.035040863380215614,
+                  0.07496423671434936
+                ]
+              },
+              "percentile_95": {
+                "accuracy": [
+                  0.7537955375742365,
+                  0.8802016635993366
+                ],
+                "balanced_accuracy": [
+                  0.5131158691675847,
+                  0.55723964329441
+                ],
+                "f1": [
+                  0.05112244593698052,
+                  0.20543994587996517
+                ],
+                "precision": null,
+                "sensitivity": [
+                  0.02623173833516942,
+                  0.11447928658881999
+                ],
+                "specificity": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "precision_interval_suppressed_at_boundary": true,
+              "seed": 42
+            },
+            "by_alignment": {
+              "aligned": {
+                "fn": 426,
+                "fp": 0,
+                "tn": 1890,
+                "tp": 27
+              },
+              "unpaired": {
+                "fn": 307,
+                "fp": 0,
+                "tn": 1349,
+                "tp": 26
+              }
+            },
+            "fn": 733,
+            "fp": 0,
+            "largest_patient_share": 0.3018867924528302,
+            "mean_patient_recall": 0.029917148177738676,
+            "patient_risk_upper_95": {
+              "all_patients": 0.038158510711545454,
+              "patients_with_calls": 0.3123439780663678
+            },
+            "patients_called": 8,
+            "patients_hit": 8,
+            "patients_with_false_calls": 0,
+            "precision": 1.0,
+            "recall": 0.06743002544529263,
+            "tn": 3239,
+            "tp": 53
+          },
+          "timed": {
+            "accuracy": 0.9264596273291925,
+            "bootstrap": {
+              "draws": 2000,
+              "draws_with_both_classes": 2000,
+              "draws_with_both_precisions": 2000,
+              "draws_with_precision": 2000,
+              "paired_change_95": {
+                "accuracy": [
+                  -0.0013937773424597788,
+                  0.007966918917003931
+                ],
+                "balanced_accuracy": [
+                  0.0014994821677421556,
+                  0.018525052847045274
+                ],
+                "f1": [
+                  -0.0013326769011337114,
+                  0.022902452309927226
+                ],
+                "precision": [
+                  -0.011971565641713816,
+                  0.017243009167318527
+                ],
+                "sensitivity": [
+                  0.004469896760864881,
+                  0.03729009590445751
+                ],
+                "specificity": [
+                  -0.005396478474664746,
+                  0.004279729870784437
+                ]
+              },
+              "percentile_95": {
+                "accuracy": [
+                  0.9080108547539719,
+                  0.9492349196714067
+                ],
+                "balanced_accuracy": [
+                  0.8648082109384879,
+                  0.9307162490099882
+                ],
+                "f1": [
+                  0.7589763194287907,
+                  0.867154945792756
+                ],
+                "precision": [
+                  0.7216700365957589,
+                  0.8423794732929808
+                ],
+                "sensitivity": [
+                  0.7756607185742044,
+                  0.9158156814006266
+                ],
+                "specificity": [
+                  0.9233852561894363,
+                  0.96531398025574
+                ]
+              },
+              "precision_interval_suppressed_at_boundary": false,
+              "seed": 42
+            },
+            "by_alignment": {
+              "aligned": {
+                "fn": 81,
+                "fp": 119,
+                "tn": 1771,
+                "tp": 372
+              },
+              "unpaired": {
+                "fn": 33,
+                "fp": 63,
+                "tn": 1286,
+                "tp": 300
+              }
+            },
+            "fn": 114,
+            "fp": 182,
+            "largest_patient_share": 0.15625,
+            "mean_patient_recall": 0.7004259511389851,
+            "patient_risk_upper_95": {
+              "all_patients": 0.47638823764965277,
+              "patients_with_calls": 0.8705022750993091
+            },
+            "patients_called": 38,
+            "patients_hit": 33,
+            "patients_with_false_calls": 29,
+            "precision": 0.7868852459016393,
+            "recall": 0.8549618320610687,
+            "tn": 3057,
+            "tp": 672
+          },
+          "timed_control": {
+            "accuracy": 0.8345341614906833,
+            "bootstrap": {
+              "draws": 2000,
+              "draws_with_both_classes": 2000,
+              "draws_with_both_precisions": 2000,
+              "draws_with_precision": 2000,
+              "paired_change_95": {
+                "accuracy": [
+                  -0.13205350342726577,
+                  -0.04683456923378433
+                ],
+                "balanced_accuracy": [
+                  -0.34581527078570073,
+                  -0.28082636358651364
+                ],
+                "f1": [
+                  -0.6342736902329011,
+                  -0.4530859574038548
+                ],
+                "precision": null,
+                "sensitivity": [
+                  -0.7447387246265071,
+                  -0.6080506165363868
+                ],
+                "specificity": [
+                  0.035040863380215614,
+                  0.07496423671434936
+                ]
+              },
+              "percentile_95": {
+                "accuracy": [
+                  0.7796904267418235,
+                  0.890591117324092
+                ],
+                "balanced_accuracy": [
+                  0.5385961883717718,
+                  0.6158481039474614
+                ],
+                "f1": [
+                  0.14332142857142857,
+                  0.37622297785662656
+                ],
+                "precision": null,
+                "sensitivity": [
+                  0.0771923767435437,
+                  0.23169620789492265
+                ],
+                "specificity": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "precision_interval_suppressed_at_boundary": true,
+              "seed": 42
+            },
+            "by_alignment": {
+              "aligned": {
+                "fn": 406,
+                "fp": 0,
+                "tn": 1890,
+                "tp": 47
+              },
+              "unpaired": {
+                "fn": 260,
+                "fp": 0,
+                "tn": 1349,
+                "tp": 73
+              }
+            },
+            "fn": 666,
+            "fp": 0,
+            "largest_patient_share": 0.21666666666666667,
+            "mean_patient_recall": 0.06767623526628913,
+            "patient_risk_upper_95": {
+              "all_patients": 0.038158510711545454,
+              "patients_with_calls": 0.2384041903808526
+            },
+            "patients_called": 11,
+            "patients_hit": 11,
+            "patients_with_false_calls": 0,
+            "precision": 1.0,
+            "recall": 0.15267175572519084,
+            "tn": 3239,
+            "tp": 120
+          },
+          "timed_strict": {
+            "accuracy": 0.8198757763975155,
+            "bootstrap": {
+              "draws": 2000,
+              "draws_with_both_classes": 2000,
+              "draws_with_both_precisions": 1991,
+              "draws_with_precision": 1991,
+              "paired_change_95": {
+                "accuracy": [
+                  -0.15855575512946454,
+                  -0.05511909017021439
+                ],
+                "balanced_accuracy": [
+                  -0.39909022932395916,
+                  -0.3139978532504281
+                ],
+                "f1": [
+                  -0.7818294451555527,
+                  -0.5760008181714538
+                ],
+                "precision": [
+                  0.14807820825429974,
+                  0.27001073907738904
+                ],
+                "sensitivity": [
+                  -0.8503682714566972,
+                  -0.6781057178116001
+                ],
+                "specificity": [
+                  0.035040863380215614,
+                  0.07480208076403468
+                ]
+              },
+              "percentile_95": {
+                "accuracy": [
+                  0.7536209825357213,
+                  0.8815207567283104
+                ],
+                "balanced_accuracy": [
+                  0.5116614225693609,
+                  0.5585447810410599
+                ],
+                "f1": [
+                  0.04558255517826826,
+                  0.21020670302324346
+                ],
+                "precision": [
+                  0.9614135864135864,
+                  1.0
+                ],
+                "sensitivity": [
+                  0.023322845138721796,
+                  0.11772350269611624
+                ],
+                "specificity": [
+                  0.9991497087804049,
+                  1.0
+                ]
+              },
+              "precision_interval_suppressed_at_boundary": false,
+              "seed": 42
+            },
+            "by_alignment": {
+              "aligned": {
+                "fn": 402,
+                "fp": 1,
+                "tn": 1889,
+                "tp": 51
+              },
+              "unpaired": {
+                "fn": 322,
+                "fp": 0,
+                "tn": 1349,
+                "tp": 11
+              }
+            },
+            "fn": 724,
+            "fp": 1,
+            "largest_patient_share": 0.3225806451612903,
+            "mean_patient_recall": 0.025753079949513508,
+            "patient_risk_upper_95": {
+              "all_patients": 0.06013094819774175,
+              "patients_with_calls": 0.5818034092520259
+            },
+            "patients_called": 6,
+            "patients_hit": 6,
+            "patients_with_false_calls": 1,
+            "precision": 0.9841269841269841,
+            "recall": 0.07888040712468193,
+            "tn": 3238,
+            "tp": 62
+          },
+          "transfer": {
+            "accuracy": 0.9239751552795031,
+            "bootstrap": {
+              "draws": 2000,
+              "draws_with_both_classes": 2000,
+              "draws_with_both_precisions": 2000,
+              "draws_with_precision": 2000,
+              "paired_change_95": {
+                "accuracy": [
+                  0.0,
+                  0.0
+                ],
+                "balanced_accuracy": [
+                  0.0,
+                  0.0
+                ],
+                "f1": [
+                  0.0,
+                  0.0
+                ],
+                "precision": [
+                  0.0,
+                  0.0
+                ],
+                "sensitivity": [
+                  0.0,
+                  0.0
+                ],
+                "specificity": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "percentile_95": {
+                "accuracy": [
+                  0.903900954710836,
+                  0.9453593123759051
+                ],
+                "balanced_accuracy": [
+                  0.8537677425493971,
+                  0.9226371936688508
+                ],
+                "f1": [
+                  0.747111533714516,
+                  0.8593076647945325
+                ],
+                "precision": [
+                  0.7194099785046487,
+                  0.8381321413457469
+                ],
+                "sensitivity": [
+                  0.755314113386074,
+                  0.9019978037920426
+                ],
+                "specificity": [
+                  0.9250357632856506,
+                  0.9649591366197844
+                ]
+              },
+              "precision_interval_suppressed_at_boundary": false,
+              "seed": 42
+            },
+            "by_alignment": {
+              "aligned": {
+                "fn": 89,
+                "fp": 113,
+                "tn": 1777,
+                "tp": 364
+              },
+              "unpaired": {
+                "fn": 39,
+                "fp": 65,
+                "tn": 1284,
+                "tp": 294
+              }
+            },
+            "fn": 128,
+            "fp": 178,
+            "largest_patient_share": 0.15653495440729484,
+            "mean_patient_recall": 0.6613730567357492,
+            "patient_risk_upper_95": {
+              "all_patients": 0.47638823764965277,
+              "patients_with_calls": 0.887600031444701
+            },
+            "patients_called": 37,
+            "patients_hit": 32,
+            "patients_with_false_calls": 29,
+            "precision": 0.7870813397129187,
+            "recall": 0.8371501272264631,
+            "tn": 3061,
+            "tp": 658
+          },
+          "transfer_control": {
+            "accuracy": 0.8047204968944099,
+            "bootstrap": {
+              "draws": 2000,
+              "draws_with_both_classes": 2000,
+              "draws_with_both_precisions": 0,
+              "draws_with_precision": 0,
+              "paired_change_95": {
+                "accuracy": [
+                  -0.17978382067602128,
+                  -0.06323688732441365
+                ],
+                "balanced_accuracy": [
+                  -0.4226371936688507,
+                  -0.3537677425493972
+                ],
+                "f1": [
+                  -0.8593076647945325,
+                  -0.7471115337145161
+                ],
+                "precision": null,
+                "sensitivity": [
+                  -0.9019978037920426,
+                  -0.7553141133860742
+                ],
+                "specificity": [
+                  0.035040863380215614,
+                  0.07496423671434936
+                ]
+              },
+              "percentile_95": {
+                "accuracy": [
+                  0.7334296702584125,
+                  0.8724706466207212
+                ],
+                "balanced_accuracy": [
+                  0.5,
+                  0.5
+                ],
+                "f1": [
+                  0.0,
+                  0.0
+                ],
+                "precision": null,
+                "sensitivity": [
+                  0.0,
+                  0.0
+                ],
+                "specificity": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "precision_interval_suppressed_at_boundary": true,
+              "seed": 42
+            },
+            "by_alignment": {
+              "aligned": {
+                "fn": 453,
+                "fp": 0,
+                "tn": 1890,
+                "tp": 0
+              },
+              "unpaired": {
+                "fn": 333,
+                "fp": 0,
+                "tn": 1349,
+                "tp": 0
+              }
+            },
+            "fn": 786,
+            "fp": 0,
+            "largest_patient_share": null,
+            "mean_patient_recall": 0.0,
+            "patient_risk_upper_95": {
+              "all_patients": 0.038158510711545454,
+              "patients_with_calls": null
+            },
+            "patients_called": 0,
+            "patients_hit": 0,
+            "patients_with_false_calls": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tn": 3239,
+            "tp": 0
+          },
+          "transfer_strict": {
+            "accuracy": 0.8345341614906833,
+            "bootstrap": {
+              "draws": 2000,
+              "draws_with_both_classes": 2000,
+              "draws_with_both_precisions": 1998,
+              "draws_with_precision": 1998,
+              "paired_change_95": {
+                "accuracy": [
+                  -0.14523915555874117,
+                  -0.04402993712280094
+                ],
+                "balanced_accuracy": [
+                  -0.3719287014792433,
+                  -0.2666242042520669
+                ],
+                "f1": [
+                  -0.70398014999393,
+                  -0.42712093806516654
+                ],
+                "precision": [
+                  0.15489089997412006,
+                  0.2741818859861313
+                ],
+                "sensitivity": [
+                  -0.7983212911332758,
+                  -0.5821041055718476
+                ],
+                "specificity": [
+                  0.035040863380215614,
+                  0.07480208076403468
+                ]
+              },
+              "percentile_95": {
+                "accuracy": [
+                  0.7705120480202297,
+                  0.8908994407103804
+                ],
+                "balanced_accuracy": [
+                  0.5316358107383989,
+                  0.612913519197947
+                ],
+                "f1": [
+                  0.11901309072345391,
+                  0.3684296152528827
+                ],
+                "precision": [
+                  0.9801225165562913,
+                  1.0
+                ],
+                "sensitivity": [
+                  0.06327162147679777,
+                  0.22636649374808818
+                ],
+                "specificity": [
+                  0.9991497087804049,
+                  1.0
+                ]
+              },
+              "precision_interval_suppressed_at_boundary": false,
+              "seed": 42
+            },
+            "by_alignment": {
+              "aligned": {
+                "fn": 372,
+                "fp": 1,
+                "tn": 1889,
+                "tp": 81
+              },
+              "unpaired": {
+                "fn": 293,
+                "fp": 0,
+                "tn": 1349,
+                "tp": 40
+              }
+            },
+            "fn": 665,
+            "fp": 1,
+            "largest_patient_share": 0.2892561983471074,
+            "mean_patient_recall": 0.06435818747059469,
+            "patient_risk_upper_95": {
+              "all_patients": 0.06013094819774175,
+              "patients_with_calls": 0.47067940860113155
+            },
+            "patients_called": 8,
+            "patients_hit": 8,
+            "patients_with_false_calls": 1,
+            "precision": 0.9918032786885246,
+            "recall": 0.15394402035623408,
+            "tn": 3238,
+            "tp": 121
+          }
+        },
+        "pass": {
+          "detection": false,
+          "precision": true
+        },
+        "precision_checks": {
+          "differs_from_single_cutoff": {
+            "timed": true,
+            "transfer": true
+          },
+          "minimum_patients": 8,
+          "minimum_tp": 53,
+          "stricter_check": false,
+          "tp_over_transfer_ceiling": [
+            -284
+          ]
+        },
+        "seed": 20261222,
+        "sensitivity": {},
+        "with_full_training_settings": {
+          "detection": {
+            "fn": 123,
+            "fp": 160,
+            "tn": 3079,
+            "tp": 663
+          },
+          "precision": {
+            "fn": 723,
+            "fp": 0,
+            "tn": 3239,
+            "tp": 63
+          },
+          "timed": {
+            "fn": 125,
+            "fp": 151,
+            "tn": 3088,
+            "tp": 661
+          },
+          "timed_control": {
+            "fn": 653,
+            "fp": 0,
+            "tn": 3239,
+            "tp": 133
+          },
+          "timed_strict": {
+            "fn": 712,
+            "fp": 0,
+            "tn": 3239,
+            "tp": 74
+          },
+          "transfer": {
+            "fn": 132,
+            "fp": 158,
+            "tn": 3081,
+            "tp": 654
+          },
+          "transfer_control": {
+            "fn": 778,
+            "fp": 0,
+            "tn": 3239,
+            "tp": 8
+          },
+          "transfer_strict": {
+            "fn": 602,
+            "fp": 0,
+            "tn": 3239,
+            "tp": 184
+          }
+        }
+      }
+    ]
+  },
+  "provenance": {
+    "architecture": "arm64",
+    "dataset": "ICBHI 2017 Respiratory Sound Database",
+    "device": "mps",
+    "hf_lung": {
+      "commit": "2a77d37230b1673d332645e6c6afeea29900bcf9",
+      "manifest_sha256": "7639e922b7a714c679eeb1f2354167b797db2f131cbdbb75c830c1732a7a6bc5"
+    },
+    "icbhi_event_manifest_sha256": "d960c80ebc4aecd6ffbad9c482477e13548b841f1e302d051561e0147bb7476d",
+    "inputs_sha256": {
+      "icbhi-kaggle-v2.zip": "631ff3c4a6afb3fbe2e00f7f94bfe7ec549f519a32006c83509424b99d150005",
+      "official-split.txt": "5afa11096c3988d8aaefa5164c053c873f718e730fbb286d482f516b01f05c52"
+    },
+    "packages": {
+      "numpy": "2.5.5",
+      "scikit-learn": "1.10.0",
+      "scipy": "1.18.1",
+      "torch": "2.16.0"
+    },
+    "python": "3.13.13",
+    "sprsound": {
+      "commit": "bca1e51422a42a042441010081519610ef3845d0",
+      "file_lists_sha256": {
+        "inter": "d79b4cc3cfd2bfe41cb63bc311bf0e5a5b58f5303f2070309fc620e047e32489",
+        "train": "e6cfba01a1414911ca2e03bf747895db0244dc12154e027a613a60cf117aa4a7"
+      },
+      "training_content_sha256": "b4b7d84bb2a59a18648d2a4f7ee80eec3b617ae2fb911ecb8cdcb87c804b7fb4"
+    },
+    "system": "Darwin",
+    "torch_threads": 4
+  },
+  "screen": {
+    "assignments": [
+      "grouped",
+      "device",
+      "shuffled_42",
+      "shuffled_617",
+      "tone"
+    ],
+    "base_selection_sha256": "73c073cb059d7b36b58ebc42b16242d98b3f77caee5e9675e38401b8b452bb00",
+    "decision_sha256": {
+      "device": "ea3c94ce360537f38c19ff1b2614179105b277ba99b8f91a324a13fe80d4a38b",
+      "grouped": "229b0032bc41a74c765ce6382e902861eceb8cd21a7868171a29b33325e64016",
+      "shuffled_42": "780050f7a1d52a7ecd81d15b98f297e39d03779f8890b3967bc75378a39fe24d",
+      "shuffled_617": "01cfcdc647b089c1e56b141cb165b669c97a99c5ec16f463b81815e859522386",
+      "tone": "8786927fb43a773e51469b9b554f765dff09cbc270f93a6ba0a76133d9ece809"
+    },
+    "detection": {
+      "crossdomain": {
+        "correct_gain": [
+          12,
+          3,
+          2,
+          17,
+          18
+        ],
+        "correct_gain_without_best_patient": [
+          6,
+          0,
+          -1,
+          9,
+          11
+        ],
+        "eligible": true,
+        "intervals": {
+          "adjusted_lower_95": -0.02971555270683046,
+          "correct_gain_per_1000": 2.5838509316770186,
+          "patient_recall_change": 0.039024790328107545,
+          "patient_recall_interval_95": [
+            -0.008348907572074816,
+            0.10604569704792795
+          ],
+          "patients_with_net_change": 34
+        },
+        "matched_call_tp_gain": [
+          7,
+          5,
+          3,
+          8,
+          10
+        ],
+        "patient_recall_change": [
+          0.014858115279281459,
+          0.041601465562647676,
+          0.023723311643279774,
+          0.05427850803728653,
+          0.06066255111804224
+        ],
+        "stricter_check": false,
+        "tp_gain": [
+          8,
+          7,
+          6,
+          11,
+          13
+        ],
+        "tp_gain_without_best_patient": [
+          6,
+          6,
+          4,
+          6,
+          6
+        ]
+      },
+      "peers": {
+        "correct_gain": [
+          9,
+          -5,
+          -3,
+          11,
+          11
+        ],
+        "correct_gain_without_best_patient": [
+          3,
+          -8,
+          -5,
+          1,
+          4
+        ],
+        "eligible": true,
+        "intervals": {
+          "adjusted_lower_95": -2.5401551062479273,
+          "correct_gain_per_1000": 1.142857142857143,
+          "patient_recall_change": 0.044665048972173015,
+          "patient_recall_interval_95": [
+            0.010807772782649945,
+            0.08348754526653943
+          ],
+          "patients_with_net_change": 35
+        },
+        "matched_call_tp_gain": [
+          6,
+          -2,
+          2,
+          5,
+          8
+        ],
+        "patient_recall_change": [
+          0.07107581443000703,
+          0.03164234852296469,
+          -0.0011065254095856884,
+          0.05490478056663995,
+          0.06680882675083906
+        ],
+        "stricter_check": false,
+        "tp_gain": [
+          7,
+          -4,
+          6,
+          8,
+          13
+        ],
+        "tp_gain_without_best_patient": [
+          5,
+          -5,
+          4,
+          3,
+          6
+        ]
+      }
+    },
+    "detection_finalist": "crossdomain",
+    "metrics": {
+      "coincidence": {
+        "device": {
+          "accuracy": 0.8643478260869565,
+          "by_alignment": {
+            "aligned": {
+              "fn": 336,
+              "fp": 0,
+              "tn": 1890,
+              "tp": 117
+            },
+            "unpaired": {
+              "fn": 210,
+              "fp": 0,
+              "tn": 1349,
+              "tp": 123
+            }
+          },
+          "fn": 546,
+          "fp": 0,
+          "largest_patient_share": 0.16666666666666666,
+          "mean_patient_recall": 0.1469006650576763,
+          "patients_called": 15,
+          "patients_hit": 15,
+          "patients_with_false_calls": 0,
+          "precision": 1.0,
+          "recall": 0.3053435114503817,
+          "tn": 3239,
+          "tp": 240
+        },
+        "grouped": {
+          "accuracy": 0.8698136645962733,
+          "by_alignment": {
+            "aligned": {
+              "fn": 314,
+              "fp": 0,
+              "tn": 1890,
+              "tp": 139
+            },
+            "unpaired": {
+              "fn": 210,
+              "fp": 0,
+              "tn": 1349,
+              "tp": 123
+            }
+          },
+          "fn": 524,
+          "fp": 0,
+          "largest_patient_share": 0.183206106870229,
+          "mean_patient_recall": 0.1459911625224259,
+          "patients_called": 14,
+          "patients_hit": 14,
+          "patients_with_false_calls": 0,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "tn": 3239,
+          "tp": 262
+        },
+        "shuffled_42": {
+          "accuracy": 0.8708074534161491,
+          "by_alignment": {
+            "aligned": {
+              "fn": 317,
+              "fp": 0,
+              "tn": 1890,
+              "tp": 136
+            },
+            "unpaired": {
+              "fn": 203,
+              "fp": 0,
+              "tn": 1349,
+              "tp": 130
+            }
+          },
+          "fn": 520,
+          "fp": 0,
+          "largest_patient_share": 0.17669172932330826,
+          "mean_patient_recall": 0.16038676443191424,
+          "patients_called": 15,
+          "patients_hit": 15,
+          "patients_with_false_calls": 0,
+          "precision": 1.0,
+          "recall": 0.3384223918575064,
+          "tn": 3239,
+          "tp": 266
+        },
+        "shuffled_617": {
+          "accuracy": 0.8703105590062111,
+          "by_alignment": {
+            "aligned": {
+              "fn": 303,
+              "fp": 1,
+              "tn": 1889,
+              "tp": 150
+            },
+            "unpaired": {
+              "fn": 218,
+              "fp": 0,
+              "tn": 1349,
+              "tp": 115
+            }
+          },
+          "fn": 521,
+          "fp": 1,
+          "largest_patient_share": 0.2,
+          "mean_patient_recall": 0.148584163904288,
+          "patients_called": 13,
+          "patients_hit": 13,
+          "patients_with_false_calls": 1,
+          "precision": 0.9962406015037594,
+          "recall": 0.3371501272264631,
+          "tn": 3238,
+          "tp": 265
+        },
+        "tone": {
+          "accuracy": 0.866583850931677,
+          "by_alignment": {
+            "aligned": {
+              "fn": 321,
+              "fp": 0,
+              "tn": 1890,
+              "tp": 132
+            },
+            "unpaired": {
+              "fn": 216,
+              "fp": 0,
+              "tn": 1349,
+              "tp": 117
+            }
+          },
+          "fn": 537,
+          "fp": 0,
+          "largest_patient_share": 0.18473895582329317,
+          "mean_patient_recall": 0.15446913860245823,
+          "patients_called": 15,
+          "patients_hit": 15,
+          "patients_with_false_calls": 0,
+          "precision": 1.0,
+          "recall": 0.31679389312977096,
+          "tn": 3239,
+          "tp": 249
+        }
+      },
+      "crossdomain": {
+        "device": {
+          "accuracy": 0.9341614906832298,
+          "auroc": 0.955509231872684,
+          "average_precision": 0.8969201104980935,
+          "by_alignment": {
+            "aligned": {
+              "fn": 94,
+              "fp": 79,
+              "tn": 1811,
+              "tp": 359
+            },
+            "unpaired": {
+              "fn": 41,
+              "fp": 51,
+              "tn": 1298,
+              "tp": 292
+            }
+          },
+          "fn": 135,
+          "fp": 130,
+          "largest_patient_share": 0.15514592933947774,
+          "mean_patient_recall": 0.6466154927374863,
+          "patients_called": 36,
+          "patients_hit": 30,
+          "patients_with_false_calls": 25,
+          "precision": 0.8335467349551856,
+          "recall": 0.8282442748091603,
+          "tn": 3109,
+          "tp": 651
+        },
+        "grouped": {
+          "accuracy": 0.9361490683229814,
+          "auroc": 0.9546706134758709,
+          "average_precision": 0.8989416059355018,
+          "by_alignment": {
+            "aligned": {
+              "fn": 87,
+              "fp": 84,
+              "tn": 1806,
+              "tp": 366
+            },
+            "unpaired": {
+              "fn": 38,
+              "fp": 48,
+              "tn": 1301,
+              "tp": 295
+            }
+          },
+          "fn": 125,
+          "fp": 132,
+          "largest_patient_share": 0.15128593040847202,
+          "mean_patient_recall": 0.6458472943755895,
+          "patients_called": 36,
+          "patients_hit": 31,
+          "patients_with_false_calls": 28,
+          "precision": 0.8335435056746532,
+          "recall": 0.8409669211195929,
+          "tn": 3107,
+          "tp": 661
+        },
+        "shuffled_42": {
+          "accuracy": 0.9351552795031056,
+          "auroc": 0.9519681804219724,
+          "average_precision": 0.8970974632989462,
+          "by_alignment": {
+            "aligned": {
+              "fn": 88,
+              "fp": 86,
+              "tn": 1804,
+              "tp": 365
+            },
+            "unpaired": {
+              "fn": 38,
+              "fp": 49,
+              "tn": 1300,
+              "tp": 295
+            }
+          },
+          "fn": 126,
+          "fp": 135,
+          "largest_patient_share": 0.15757575757575756,
+          "mean_patient_recall": 0.6665889575043952,
+          "patients_called": 38,
+          "patients_hit": 31,
+          "patients_with_false_calls": 28,
+          "precision": 0.8301886792452831,
+          "recall": 0.8396946564885496,
+          "tn": 3104,
+          "tp": 660
+        },
+        "shuffled_617": {
+          "accuracy": 0.9363975155279504,
+          "auroc": 0.9510227216486097,
+          "average_precision": 0.8947508259964702,
+          "by_alignment": {
+            "aligned": {
+              "fn": 79,
+              "fp": 89,
+              "tn": 1801,
+              "tp": 374
+            },
+            "unpaired": {
+              "fn": 41,
+              "fp": 47,
+              "tn": 1302,
+              "tp": 292
+            }
+          },
+          "fn": 120,
+          "fp": 136,
+          "largest_patient_share": 0.16966966966966968,
+          "mean_patient_recall": 0.6915199166981139,
+          "patients_called": 36,
+          "patients_hit": 31,
+          "patients_with_false_calls": 23,
+          "precision": 0.830423940149626,
+          "recall": 0.8473282442748091,
+          "tn": 3103,
+          "tp": 666
+        },
+        "tone": {
+          "accuracy": 0.9351552795031056,
+          "auroc": 0.9460460026380147,
+          "average_precision": 0.891950428933675,
+          "by_alignment": {
+            "aligned": {
+              "fn": 82,
+              "fp": 91,
+              "tn": 1799,
+              "tp": 371
+            },
+            "unpaired": {
+              "fn": 36,
+              "fp": 52,
+              "tn": 1297,
+              "tp": 297
+            }
+          },
+          "fn": 118,
+          "fp": 143,
+          "largest_patient_share": 0.1691616766467066,
+          "mean_patient_recall": 0.673723905796682,
+          "patients_called": 35,
+          "patients_hit": 30,
+          "patients_with_false_calls": 27,
+          "precision": 0.8236744759556104,
+          "recall": 0.8498727735368957,
+          "tn": 3096,
+          "tp": 668
+        }
+      },
+      "peers": {
+        "device": {
+          "accuracy": 0.9321739130434783,
+          "auroc": 0.9544746085203629,
+          "average_precision": 0.8952897421305115,
+          "by_alignment": {
+            "aligned": {
+              "fn": 103,
+              "fp": 71,
+              "tn": 1819,
+              "tp": 350
+            },
+            "unpaired": {
+              "fn": 43,
+              "fp": 56,
+              "tn": 1293,
+              "tp": 290
+            }
+          },
+          "fn": 146,
+          "fp": 127,
+          "largest_patient_share": 0.1453125,
+          "mean_patient_recall": 0.6366563756978033,
+          "patients_called": 35,
+          "patients_hit": 30,
+          "patients_with_false_calls": 24,
+          "precision": 0.834419817470665,
+          "recall": 0.8142493638676844,
+          "tn": 3112,
+          "tp": 640
+        },
+        "grouped": {
+          "accuracy": 0.9354037267080745,
+          "auroc": 0.9536073160519025,
+          "average_precision": 0.8977392468739329,
+          "by_alignment": {
+            "aligned": {
+              "fn": 92,
+              "fp": 78,
+              "tn": 1812,
+              "tp": 361
+            },
+            "unpaired": {
+              "fn": 34,
+              "fp": 56,
+              "tn": 1293,
+              "tp": 299
+            }
+          },
+          "fn": 126,
+          "fp": 134,
+          "largest_patient_share": 0.14545454545454545,
+          "mean_patient_recall": 0.7020649935263151,
+          "patients_called": 39,
+          "patients_hit": 34,
+          "patients_with_false_calls": 28,
+          "precision": 0.8312342569269522,
+          "recall": 0.8396946564885496,
+          "tn": 3105,
+          "tp": 660
+        },
+        "shuffled_42": {
+          "accuracy": 0.9339130434782609,
+          "auroc": 0.9518499489758643,
+          "average_precision": 0.8968480614784833,
+          "by_alignment": {
+            "aligned": {
+              "fn": 87,
+              "fp": 85,
+              "tn": 1805,
+              "tp": 366
+            },
+            "unpaired": {
+              "fn": 39,
+              "fp": 55,
+              "tn": 1294,
+              "tp": 294
+            }
+          },
+          "fn": 126,
+          "fp": 140,
+          "largest_patient_share": 0.15606060606060607,
+          "mean_patient_recall": 0.6417591204515297,
+          "patients_called": 38,
+          "patients_hit": 31,
+          "patients_with_false_calls": 28,
+          "precision": 0.825,
+          "recall": 0.8396946564885496,
+          "tn": 3099,
+          "tp": 660
+        },
+        "shuffled_617": {
+          "accuracy": 0.9349068322981366,
+          "auroc": 0.951164128029337,
+          "average_precision": 0.8952369263939745,
+          "by_alignment": {
+            "aligned": {
+              "fn": 82,
+              "fp": 87,
+              "tn": 1803,
+              "tp": 371
+            },
+            "unpaired": {
+              "fn": 41,
+              "fp": 52,
+              "tn": 1297,
+              "tp": 292
+            }
+          },
+          "fn": 123,
+          "fp": 139,
+          "largest_patient_share": 0.16440422322775264,
+          "mean_patient_recall": 0.6921461892274672,
+          "patients_called": 37,
+          "patients_hit": 32,
+          "patients_with_false_calls": 25,
+          "precision": 0.8266832917705735,
+          "recall": 0.8435114503816794,
+          "tn": 3100,
+          "tp": 663
+        },
+        "tone": {
+          "accuracy": 0.9334161490683229,
+          "auroc": 0.9451119349342109,
+          "average_precision": 0.8913752792595523,
+          "by_alignment": {
+            "aligned": {
+              "fn": 83,
+              "fp": 90,
+              "tn": 1800,
+              "tp": 370
+            },
+            "unpaired": {
+              "fn": 35,
+              "fp": 60,
+              "tn": 1289,
+              "tp": 298
+            }
+          },
+          "fn": 118,
+          "fp": 150,
+          "largest_patient_share": 0.16467065868263472,
+          "mean_patient_recall": 0.6798701814294787,
+          "patients_called": 36,
+          "patients_hit": 31,
+          "patients_with_false_calls": 26,
+          "precision": 0.8166259168704156,
+          "recall": 0.8498727735368957,
+          "tn": 3089,
+          "tp": 668
+        }
+      },
+      "ridge": {
+        "device": {
+          "accuracy": 0.8586335403726708,
+          "by_alignment": {
+            "aligned": {
+              "fn": 361,
+              "fp": 0,
+              "tn": 1890,
+              "tp": 92
+            },
+            "unpaired": {
+              "fn": 208,
+              "fp": 0,
+              "tn": 1349,
+              "tp": 125
+            }
+          },
+          "fn": 569,
+          "fp": 0,
+          "largest_patient_share": 0.18433179723502305,
+          "mean_patient_recall": 0.13192508322566066,
+          "patients_called": 13,
+          "patients_hit": 13,
+          "patients_with_false_calls": 0,
+          "precision": 1.0,
+          "recall": 0.27608142493638677,
+          "tn": 3239,
+          "tp": 217
+        },
+        "grouped": {
+          "accuracy": 0.866832298136646,
+          "by_alignment": {
+            "aligned": {
+              "fn": 334,
+              "fp": 0,
+              "tn": 1890,
+              "tp": 119
+            },
+            "unpaired": {
+              "fn": 202,
+              "fp": 0,
+              "tn": 1349,
+              "tp": 131
+            }
+          },
+          "fn": 536,
+          "fp": 0,
+          "largest_patient_share": 0.172,
+          "mean_patient_recall": 0.14267385729098572,
+          "patients_called": 13,
+          "patients_hit": 13,
+          "patients_with_false_calls": 0,
+          "precision": 1.0,
+          "recall": 0.31806615776081426,
+          "tn": 3239,
+          "tp": 250
+        },
+        "shuffled_42": {
+          "accuracy": 0.8618633540372671,
+          "by_alignment": {
+            "aligned": {
+              "fn": 343,
+              "fp": 0,
+              "tn": 1890,
+              "tp": 110
+            },
+            "unpaired": {
+              "fn": 213,
+              "fp": 0,
+              "tn": 1349,
+              "tp": 120
+            }
+          },
+          "fn": 556,
+          "fp": 0,
+          "largest_patient_share": 0.18695652173913044,
+          "mean_patient_recall": 0.13304857519846006,
+          "patients_called": 14,
+          "patients_hit": 14,
+          "patients_with_false_calls": 0,
+          "precision": 1.0,
+          "recall": 0.2926208651399491,
+          "tn": 3239,
+          "tp": 230
+        },
+        "shuffled_617": {
+          "accuracy": 0.8628571428571429,
+          "by_alignment": {
+            "aligned": {
+              "fn": 336,
+              "fp": 0,
+              "tn": 1890,
+              "tp": 117
+            },
+            "unpaired": {
+              "fn": 216,
+              "fp": 0,
+              "tn": 1349,
+              "tp": 117
+            }
+          },
+          "fn": 552,
+          "fp": 0,
+          "largest_patient_share": 0.16666666666666666,
+          "mean_patient_recall": 0.13722679079026168,
+          "patients_called": 14,
+          "patients_hit": 14,
+          "patients_with_false_calls": 0,
+          "precision": 1.0,
+          "recall": 0.29770992366412213,
+          "tn": 3239,
+          "tp": 234
+        },
+        "tone": {
+          "accuracy": 0.8598757763975156,
+          "by_alignment": {
+            "aligned": {
+              "fn": 339,
+              "fp": 0,
+              "tn": 1890,
+              "tp": 114
+            },
+            "unpaired": {
+              "fn": 225,
+              "fp": 0,
+              "tn": 1349,
+              "tp": 108
+            }
+          },
+          "fn": 564,
+          "fp": 0,
+          "largest_patient_share": 0.16666666666666666,
+          "mean_patient_recall": 0.12849513305135155,
+          "patients_called": 15,
+          "patients_hit": 15,
+          "patients_with_false_calls": 0,
+          "precision": 1.0,
+          "recall": 0.2824427480916031,
+          "tn": 3239,
+          "tp": 222
+        }
+      },
+      "robust": {
+        "device": {
+          "accuracy": 0.8250931677018634,
+          "auroc": 0.9356793437486989,
+          "average_precision": 0.8648495316659957,
+          "by_alignment": {
+            "aligned": {
+              "fn": 414,
+              "fp": 0,
+              "tn": 1890,
+              "tp": 39
+            },
+            "unpaired": {
+              "fn": 290,
+              "fp": 0,
+              "tn": 1349,
+              "tp": 43
+            }
+          },
+          "fn": 704,
+          "fp": 0,
+          "largest_patient_share": 0.18292682926829268,
+          "mean_patient_recall": 0.050615257023948985,
+          "patients_called": 12,
+          "patients_hit": 12,
+          "patients_with_false_calls": 0,
+          "precision": 1.0,
+          "recall": 0.10432569974554708,
+          "tn": 3239,
+          "tp": 82
+        },
+        "grouped": {
+          "accuracy": 0.8238509316770186,
+          "auroc": 0.9395303108505045,
+          "average_precision": 0.8783724869361658,
+          "by_alignment": {
+            "aligned": {
+              "fn": 415,
+              "fp": 0,
+              "tn": 1890,
+              "tp": 38
+            },
+            "unpaired": {
+              "fn": 294,
+              "fp": 0,
+              "tn": 1349,
+              "tp": 39
+            }
+          },
+          "fn": 709,
+          "fp": 0,
+          "largest_patient_share": 0.23376623376623376,
+          "mean_patient_recall": 0.04120079498525355,
+          "patients_called": 9,
+          "patients_hit": 9,
+          "patients_with_false_calls": 0,
+          "precision": 1.0,
+          "recall": 0.09796437659033079,
+          "tn": 3239,
+          "tp": 77
+        },
+        "shuffled_42": {
+          "accuracy": 0.8278260869565217,
+          "auroc": 0.9390141775608499,
+          "average_precision": 0.8754812931172052,
+          "by_alignment": {
+            "aligned": {
+              "fn": 412,
+              "fp": 0,
+              "tn": 1890,
+              "tp": 41
+            },
+            "unpaired": {
+              "fn": 281,
+              "fp": 0,
+              "tn": 1349,
+              "tp": 52
+            }
+          },
+          "fn": 693,
+          "fp": 0,
+          "largest_patient_share": 0.1935483870967742,
+          "mean_patient_recall": 0.05761457335965686,
+          "patients_called": 12,
+          "patients_hit": 12,
+          "patients_with_false_calls": 0,
+          "precision": 1.0,
+          "recall": 0.1183206106870229,
+          "tn": 3239,
+          "tp": 93
+        },
+        "shuffled_617": {
+          "accuracy": 0.8263354037267081,
+          "auroc": 0.9413894119615658,
+          "average_precision": 0.8800719851159271,
+          "by_alignment": {
+            "aligned": {
+              "fn": 407,
+              "fp": 0,
+              "tn": 1890,
+              "tp": 46
+            },
+            "unpaired": {
+              "fn": 292,
+              "fp": 0,
+              "tn": 1349,
+              "tp": 41
+            }
+          },
+          "fn": 699,
+          "fp": 0,
+          "largest_patient_share": 0.22988505747126436,
+          "mean_patient_recall": 0.04685017255397104,
+          "patients_called": 11,
+          "patients_hit": 11,
+          "patients_with_false_calls": 0,
+          "precision": 1.0,
+          "recall": 0.11068702290076336,
+          "tn": 3239,
+          "tp": 87
+        },
+        "tone": {
+          "accuracy": 0.8255900621118012,
+          "auroc": 0.9287739988231847,
+          "average_precision": 0.8666019019508236,
+          "by_alignment": {
+            "aligned": {
+              "fn": 422,
+              "fp": 0,
+              "tn": 1890,
+              "tp": 31
+            },
+            "unpaired": {
+              "fn": 280,
+              "fp": 0,
+              "tn": 1349,
+              "tp": 53
+            }
+          },
+          "fn": 702,
+          "fp": 0,
+          "largest_patient_share": 0.21428571428571427,
+          "mean_patient_recall": 0.05763368157000801,
+          "patients_called": 10,
+          "patients_hit": 10,
+          "patients_with_false_calls": 0,
+          "precision": 1.0,
+          "recall": 0.10687022900763359,
+          "tn": 3239,
+          "tp": 84
+        }
+      },
+      "timed": {
+        "device": {
+          "accuracy": 0.9346583850931677,
+          "auroc": 0.9554086762241669,
+          "average_precision": 0.8968068643482995,
+          "by_alignment": {
+            "aligned": {
+              "fn": 95,
+              "fp": 77,
+              "tn": 1813,
+              "tp": 358
+            },
+            "unpaired": {
+              "fn": 44,
+              "fp": 47,
+              "tn": 1302,
+              "tp": 289
+            }
+          },
+          "fn": 139,
+          "fp": 124,
+          "largest_patient_share": 0.1561051004636785,
+          "mean_patient_recall": 0.6120521822874481,
+          "patients_called": 34,
+          "patients_hit": 29,
+          "patients_with_false_calls": 23,
+          "precision": 0.8391699092088197,
+          "recall": 0.8231552162849872,
+          "tn": 3115,
+          "tp": 647
+        },
+        "grouped": {
+          "accuracy": 0.9368944099378882,
+          "auroc": 0.9544973906594801,
+          "average_precision": 0.8988280982288271,
+          "by_alignment": {
+            "aligned": {
+              "fn": 89,
+              "fp": 81,
+              "tn": 1809,
+              "tp": 364
+            },
+            "unpaired": {
+              "fn": 41,
+              "fp": 43,
+              "tn": 1306,
+              "tp": 292
+            }
+          },
+          "fn": 130,
+          "fp": 124,
+          "largest_patient_share": 0.1524390243902439,
+          "mean_patient_recall": 0.6081632011995056,
+          "patients_called": 33,
+          "patients_hit": 29,
+          "patients_with_false_calls": 25,
+          "precision": 0.841025641025641,
+          "recall": 0.8346055979643766,
+          "tn": 3115,
+          "tp": 656
+        },
+        "shuffled_42": {
+          "accuracy": 0.9359006211180124,
+          "auroc": 0.95215632946744,
+          "average_precision": 0.897598750523532,
+          "by_alignment": {
+            "aligned": {
+              "fn": 89,
+              "fp": 82,
+              "tn": 1808,
+              "tp": 364
+            },
+            "unpaired": {
+              "fn": 40,
+              "fp": 47,
+              "tn": 1302,
+              "tp": 293
+            }
+          },
+          "fn": 129,
+          "fp": 129,
+          "largest_patient_share": 0.1582952815829528,
+          "mean_patient_recall": 0.6364116119666378,
+          "patients_called": 37,
+          "patients_hit": 30,
+          "patients_with_false_calls": 27,
+          "precision": 0.8358778625954199,
+          "recall": 0.8358778625954199,
+          "tn": 3110,
+          "tp": 657
+        },
+        "shuffled_617": {
+          "accuracy": 0.9371428571428572,
+          "auroc": 0.9509331642741493,
+          "average_precision": 0.894607020460324,
+          "by_alignment": {
+            "aligned": {
+              "fn": 80,
+              "fp": 87,
+              "tn": 1803,
+              "tp": 373
+            },
+            "unpaired": {
+              "fn": 45,
+              "fp": 41,
+              "tn": 1308,
+              "tp": 288
+            }
+          },
+          "fn": 125,
+          "fp": 128,
+          "largest_patient_share": 0.17095310136157338,
+          "mean_patient_recall": 0.6547636237919354,
+          "patients_called": 34,
+          "patients_hit": 30,
+          "patients_with_false_calls": 20,
+          "precision": 0.8377693282636248,
+          "recall": 0.8409669211195929,
+          "tn": 3111,
+          "tp": 661
+        },
+        "tone": {
+          "accuracy": 0.9359006211180124,
+          "auroc": 0.9458503904780086,
+          "average_precision": 0.8915285598464433,
+          "by_alignment": {
+            "aligned": {
+              "fn": 82,
+              "fp": 89,
+              "tn": 1801,
+              "tp": 371
+            },
+            "unpaired": {
+              "fn": 40,
+              "fp": 47,
+              "tn": 1302,
+              "tp": 293
+            }
+          },
+          "fn": 122,
+          "fp": 136,
+          "largest_patient_share": 0.17018072289156627,
+          "mean_patient_recall": 0.6375396952703662,
+          "patients_called": 33,
+          "patients_hit": 29,
+          "patients_with_false_calls": 25,
+          "precision": 0.83,
+          "recall": 0.8447837150127226,
+          "tn": 3103,
+          "tp": 664
+        }
+      },
+      "transfer": {
+        "device": {
+          "accuracy": 0.9334161490683229,
+          "auroc": 0.9527628057225591,
+          "average_precision": 0.8926529398972498,
+          "by_alignment": {
+            "aligned": {
+              "fn": 96,
+              "fp": 78,
+              "tn": 1812,
+              "tp": 357
+            },
+            "unpaired": {
+              "fn": 46,
+              "fp": 48,
+              "tn": 1301,
+              "tp": 287
+            }
+          },
+          "fn": 142,
+          "fp": 126,
+          "largest_patient_share": 0.15838509316770186,
+          "mean_patient_recall": 0.6050140271748387,
+          "patients_called": 33,
+          "patients_hit": 29,
+          "patients_with_false_calls": 23,
+          "precision": 0.8363636363636363,
+          "recall": 0.8193384223918575,
+          "tn": 3113,
+          "tp": 644
+        },
+        "grouped": {
+          "accuracy": 0.9331677018633541,
+          "auroc": 0.950047803212596,
+          "average_precision": 0.8928529705755487,
+          "by_alignment": {
+            "aligned": {
+              "fn": 91,
+              "fp": 93,
+              "tn": 1797,
+              "tp": 362
+            },
+            "unpaired": {
+              "fn": 42,
+              "fp": 43,
+              "tn": 1306,
+              "tp": 291
+            }
+          },
+          "fn": 133,
+          "fp": 136,
+          "largest_patient_share": 0.15160796324655437,
+          "mean_patient_recall": 0.6309891790963081,
+          "patients_called": 34,
+          "patients_hit": 31,
+          "patients_with_false_calls": 25,
+          "precision": 0.8276299112801014,
+          "recall": 0.8307888040712468,
+          "tn": 3103,
+          "tp": 653
+        },
+        "shuffled_42": {
+          "accuracy": 0.9346583850931677,
+          "auroc": 0.9490135726557768,
+          "average_precision": 0.8932781912579798,
+          "by_alignment": {
+            "aligned": {
+              "fn": 88,
+              "fp": 83,
+              "tn": 1807,
+              "tp": 365
+            },
+            "unpaired": {
+              "fn": 44,
+              "fp": 48,
+              "tn": 1301,
+              "tp": 289
+            }
+          },
+          "fn": 132,
+          "fp": 131,
+          "largest_patient_share": 0.15749235474006115,
+          "mean_patient_recall": 0.6428656458611153,
+          "patients_called": 37,
+          "patients_hit": 32,
+          "patients_with_false_calls": 27,
+          "precision": 0.8331210191082803,
+          "recall": 0.8320610687022901,
+          "tn": 3108,
+          "tp": 654
+        },
+        "shuffled_617": {
+          "accuracy": 0.9321739130434783,
+          "auroc": 0.9458480337049966,
+          "average_precision": 0.8873149072025817,
+          "by_alignment": {
+            "aligned": {
+              "fn": 81,
+              "fp": 99,
+              "tn": 1791,
+              "tp": 372
+            },
+            "unpaired": {
+              "fn": 50,
+              "fp": 43,
+              "tn": 1306,
+              "tp": 283
+            }
+          },
+          "fn": 131,
+          "fp": 142,
+          "largest_patient_share": 0.17709923664122137,
+          "mean_patient_recall": 0.6372414086608273,
+          "patients_called": 35,
+          "patients_hit": 31,
+          "patients_with_false_calls": 20,
+          "precision": 0.821831869510665,
+          "recall": 0.8333333333333334,
+          "tn": 3097,
+          "tp": 655
+        },
+        "tone": {
+          "accuracy": 0.9306832298136646,
+          "auroc": 0.9373149442191109,
+          "average_precision": 0.8817057197965129,
+          "by_alignment": {
+            "aligned": {
+              "fn": 83,
+              "fp": 99,
+              "tn": 1791,
+              "tp": 370
+            },
+            "unpaired": {
+              "fn": 48,
+              "fp": 49,
+              "tn": 1300,
+              "tp": 285
+            }
+          },
+          "fn": 131,
+          "fp": 148,
+          "largest_patient_share": 0.17099236641221374,
+          "mean_patient_recall": 0.6130613546786398,
+          "patients_called": 34,
+          "patients_hit": 29,
+          "patients_with_false_calls": 26,
+          "precision": 0.8156911581569116,
+          "recall": 0.8333333333333334,
+          "tn": 3091,
+          "tp": 655
+        }
+      },
+      "transfer_strict": {
+        "device": {
+          "accuracy": 0.8397515527950311,
+          "by_alignment": {
+            "aligned": {
+              "fn": 385,
+              "fp": 0,
+              "tn": 1890,
+              "tp": 68
+            },
+            "unpaired": {
+              "fn": 260,
+              "fp": 0,
+              "tn": 1349,
+              "tp": 73
+            }
+          },
+          "fn": 645,
+          "fp": 0,
+          "largest_patient_share": 0.2127659574468085,
+          "mean_patient_recall": 0.08188015527210714,
+          "patients_called": 11,
+          "patients_hit": 11,
+          "patients_with_false_calls": 0,
+          "precision": 1.0,
+          "recall": 0.17938931297709923,
+          "tn": 3239,
+          "tp": 141
+        },
+        "grouped": {
+          "accuracy": 0.8457142857142858,
+          "by_alignment": {
+            "aligned": {
+              "fn": 364,
+              "fp": 0,
+              "tn": 1890,
+              "tp": 89
+            },
+            "unpaired": {
+              "fn": 257,
+              "fp": 0,
+              "tn": 1349,
+              "tp": 76
+            }
+          },
+          "fn": 621,
+          "fp": 0,
+          "largest_patient_share": 0.23030303030303031,
+          "mean_patient_recall": 0.08683728196842104,
+          "patients_called": 11,
+          "patients_hit": 11,
+          "patients_with_false_calls": 0,
+          "precision": 1.0,
+          "recall": 0.2099236641221374,
+          "tn": 3239,
+          "tp": 165
+        },
+        "shuffled_42": {
+          "accuracy": 0.8481987577639751,
+          "by_alignment": {
+            "aligned": {
+              "fn": 363,
+              "fp": 0,
+              "tn": 1890,
+              "tp": 90
+            },
+            "unpaired": {
+              "fn": 248,
+              "fp": 0,
+              "tn": 1349,
+              "tp": 85
+            }
+          },
+          "fn": 611,
+          "fp": 0,
+          "largest_patient_share": 0.22857142857142856,
+          "mean_patient_recall": 0.09202622470207086,
+          "patients_called": 12,
+          "patients_hit": 12,
+          "patients_with_false_calls": 0,
+          "precision": 1.0,
+          "recall": 0.22264631043256997,
+          "tn": 3239,
+          "tp": 175
+        },
+        "shuffled_617": {
+          "accuracy": 0.8501863354037267,
+          "by_alignment": {
+            "aligned": {
+              "fn": 347,
+              "fp": 0,
+              "tn": 1890,
+              "tp": 106
+            },
+            "unpaired": {
+              "fn": 256,
+              "fp": 0,
+              "tn": 1349,
+              "tp": 77
+            }
+          },
+          "fn": 603,
+          "fp": 0,
+          "largest_patient_share": 0.2677595628415301,
+          "mean_patient_recall": 0.09046192422636108,
+          "patients_called": 10,
+          "patients_hit": 10,
+          "patients_with_false_calls": 0,
+          "precision": 1.0,
+          "recall": 0.23282442748091603,
+          "tn": 3239,
+          "tp": 183
+        },
+        "tone": {
+          "accuracy": 0.8454658385093168,
+          "by_alignment": {
+            "aligned": {
+              "fn": 367,
+              "fp": 0,
+              "tn": 1890,
+              "tp": 86
+            },
+            "unpaired": {
+              "fn": 255,
+              "fp": 0,
+              "tn": 1349,
+              "tp": 78
+            }
+          },
+          "fn": 622,
+          "fp": 0,
+          "largest_patient_share": 0.24390243902439024,
+          "mean_patient_recall": 0.08801221112593562,
+          "patients_called": 11,
+          "patients_hit": 11,
+          "patients_with_false_calls": 0,
+          "precision": 1.0,
+          "recall": 0.20865139949109415,
+          "tn": 3239,
+          "tp": 164
+        }
+      }
+    },
+    "precision": {
+      "coincidence": {
+        "differs_from_single_cutoff": {
+          "timed": true,
+          "transfer": true
+        },
+        "eligible": false,
+        "minimum_patients": 13,
+        "minimum_tp": 240,
+        "stricter_check": false,
+        "tp_over_transfer_ceiling": [
+          -4,
+          1,
+          9,
+          71,
+          39
+        ]
+      },
+      "ridge": {
+        "differs_from_single_cutoff": {
+          "timed": true,
+          "transfer": true
+        },
+        "eligible": true,
+        "minimum_patients": 13,
+        "minimum_tp": 217,
+        "stricter_check": true,
+        "tp_over_transfer_ceiling": [
+          -16,
+          -22,
+          -27,
+          40,
+          12
+        ]
+      },
+      "robust": {
+        "differs_from_single_cutoff": {
+          "timed": true,
+          "transfer": true
+        },
+        "eligible": true,
+        "minimum_patients": 9,
+        "minimum_tp": 77,
+        "stricter_check": false,
+        "tp_over_transfer_ceiling": [
+          -189,
+          -157,
+          -164,
+          -107,
+          -126
+        ]
+      }
+    },
+    "precision_finalist": "robust",
+    "settings": {
+      "base": {
+        "phase": 0.6,
+        "primary": -1.5396946646350669,
+        "transfer_high": 4.317373986020458,
+        "transfer_primary": -1.5041120887644424,
+        "transfer_strict": 7.1091381498450925
+      },
+      "detection": {
+        "allowance": 1.0,
+        "support": -1.0
+      },
+      "precision": {
+        "threshold": 5.43
+      },
+      "precision_family": "robust",
+      "timed_control": {
+        "threshold": 5.03
+      },
+      "transfer_control": {
+        "threshold": 10.66
+      }
+    },
+    "stress": {
+      "combined": {
+        "ridge": {
+          "fn": 639,
+          "fp": 0,
+          "tn": 3239,
+          "tp": 147
+        },
+        "robust": {
+          "fn": 754,
+          "fp": 0,
+          "tn": 3239,
+          "tp": 32
+        }
+      },
+      "degraded": {
+        "ridge": {
+          "fn": 673,
+          "fp": 0,
+          "tn": 3239,
+          "tp": 113
+        },
+        "robust": {
+          "fn": 753,
+          "fp": 0,
+          "tn": 3239,
+          "tp": 33
+        }
+      },
+      "hf": {
+        "ridge": {
+          "fn": 493,
+          "fp": 17,
+          "tn": 1662,
+          "tp": 201
+        },
+        "robust": {
+          "fn": 612,
+          "fp": 5,
+          "tn": 1674,
+          "tp": 82
+        }
+      }
+    }
+  },
+  "sources_sha256": {
+    "docs/challenge-plan.md": "0a44e27eb616982e38a64085695c76512aa143ae451946c7c8f6ebd44b4e9a98",
+    "followup/__init__.py": "3b5c340fa29e6ecfb69c6865f7f7b6a81e72f28ef155fdc65a8f1982c3a2e854",
+    "followup/__main__.py": "89fbbb0eafdd953423f98ff538f9066b7560b2dbce8709080ce20b953f7384a5",
+    "followup/acoustics.py": "8c493d9ae51c731db6dd5064e17be6e6cb81db464d6986930136b3b145dc5b57",
+    "followup/channel.py": "cd7e346392cdcb81ca4c9a30ecb4fce8fed8fe89617166ac7308a320750760b8",
+    "followup/development.py": "ac0b442fc91a0546454bcd8379876a130090c4ef7c054e04a8697a1b4a98bc31",
+    "followup/experiment.py": "7b96e12eb875e5f7c8fb2db62b31e2b5a638c01b5e19ed1d819ef7baaebb4f1e",
+    "followup/nested.py": "948823bffaa0e30dbdd1e325fc6a8693676ce5a6a9ced1753616b8fbabef9ffe",
+    "followup/probes.py": "5e53e11eb4280942476497c37f638927832d17ec6c5eb10744b01e4031b02d16",
+    "followup/record.py": "94174cf4e6119c719cab314cb2d804d5e6904e51f6c022013f3f489242d55541",
+    "followup/rules.py": "71cc6080d7a94a271d544c15251591eda1b0831756fd4b3de84a2c1ba0d4f6e9",
+    "followup/selection.py": "7db7326370c4f23a8190d57f8d4d2205b746af12a06cdaa5326d3634bcf7a959",
+    "followup/training.py": "edd0075210530aafe027fac65f2c4abc56ab7e5d430c52d49593a4625d59e537",
+    "requirements.txt": "5257535cdcdeb4e1fead49d4a93231e3b645b5004ffe608bab69e1f5e5242d23",
+    "wheeze/__init__.py": "d3f55cdbf5877b6e9545b48936524e04ed95d98e4e25687ad04ff8f8c8fd1d0f",
+    "wheeze/__main__.py": "c9f870915997b0fed1368b7d414c19ea304e8d0a4eaad22e25a4faa39c7763a4",
+    "wheeze/assessment.py": "8541323ac51da4c385182eda29e7286bce5042ac5ee2c52837704d188a01d0e4",
+    "wheeze/auxiliary.py": "610e7b08fad855a47d2a9243bc3742f9d2f6797a10c673bcd4f2bf9602ad549c",
+    "wheeze/background.py": "0f748191e3f70b75bed9210988c09f524ef265dc156a0b0fbd283bf7258b5317",
+    "wheeze/calibration.py": "c6ee971dc07d926680b3c29df22631c32797b38eb573fdfece859706d46ca7a4",
+    "wheeze/cli.py": "5e7c6a68d76b398070bc91b03a6c2ea9a175f4fc1d4f4d5c70a1182b68dbfd08",
+    "wheeze/confirm.py": "03cd14183c97e9ff3370c347a67a8315955b6855b782e28e8b807186f7ed6e7e",
+    "wheeze/confirm_stress.py": "871ada2834e535e6acd6bf9b1460fbc97b28bfe186bf1755e1d7e33f92b20fa3",
+    "wheeze/confirm_validation.py": "0bc1b3d55824fbabfa933d4b67052d83db33b25e835320a4b00455bfec6a47d9",
+    "wheeze/confirmation.py": "d3264f7773a19507126fba21ab35925ff002ecb712263e8ae3389b040b7fc15c",
+    "wheeze/confirmation_figure.py": "9f436dd3ecbe4dcdb0985c78a1c0806da9bbdfb0bc16a7096885bd0941b320d9",
+    "wheeze/context.py": "149ae701eede01edcf948da3cda5fbfae4968bba7093edc8180106117c6cb758",
+    "wheeze/data.py": "316e6a3f57d6d5c77611f67ec49a1e2f661b64ad1159795b22b7fd5b6d993287",
+    "wheeze/detector.py": "7581cc223af0745286affa01a41c6102ad9a9b7cd559fb06156080e2940bf7d3",
+    "wheeze/development.py": "297b55e4505400acb0f9e521bcbc52dcfee4ec2edc0f38920a939381404b1825",
+    "wheeze/event_images.py": "0ebc20d2bc6a97b8ed8860b4bab167578e455921c7fa3f517b7cb7290eead7c1",
+    "wheeze/events.py": "181fb6f8ac92b690c5b0e1bdc4c1ffbae71c204879e1d8de0ce9c19caab4ca39",
+    "wheeze/evidence.py": "7807f379ac5ea9689842031cfb6bb2fd95c2a9430c721778cf6e85a8dd2914c4",
+    "wheeze/experiment.py": "102cc520c837f91bd21af5ba08d9e12cbba4ea170e24c6816d6572ac45f3b87a",
+    "wheeze/features.py": "bc5294b8dd446b1d7dce7ceae668401f4ff5591e2a0b6d4ec251f8425221f673",
+    "wheeze/fetch.py": "27ad100b11d4a038cd165a824895b9aa9a32fe83d4175bccc1fa3a1bd213b2d0",
+    "wheeze/fetch_hf.py": "bea6f3a7f339956206364bafc3d88b93308b2b901b1fa1837fb6295a269c97cd",
+    "wheeze/fetch_spr.py": "24218c7932557263f2fa7754a5f5bad40941a637ff86904181f4920a7c5d251c",
+    "wheeze/figure.py": "e9d66bb66cbebd72f9ab4d6577c7a9ee02bd5219ba87f09a65944e1d1746ac4b",
+    "wheeze/goal.py": "4819ec58ef2048189fafdf628bf163c10643f4c01598321cb63efabdf209c42a",
+    "wheeze/interference.py": "826ef5b3d1d06dbc4277a069a19a0570d37c2da4be9728ca1a02d6ed31f89e5b",
+    "wheeze/joint.py": "27d9f07c857467d4f2e774a67f7ba0dc5209d6c52d408bff3558c37d8c92ce4e",
+    "wheeze/metrics.py": "076d25ea03c300a7ea5f3dc3a56d49d9a10abb84b2875d883d11786fa3938fb9",
+    "wheeze/model.py": "b153b9228878c72f60ac169cbe38fcf1d4762259cead3023fab3e9a94107bce6",
+    "wheeze/network.py": "4d29eb27f6c1e8345a2bac677aacd13b08c8194af3fe9adbaff9d146924ebad7",
+    "wheeze/operating.py": "aca1378558b664ea0b30b49d94cdf25bd0d90fd102a8db5acc11162044a7158e",
+    "wheeze/ordering.py": "9d909e9cfbfbb6556cdd3381b9eea68418170722c60222d01e8ac972643d8c8e",
+    "wheeze/periodicity.py": "acaac38c1a25f92701514444c55d26b439d2fc113d385e2724c817b1f76b154c",
+    "wheeze/phase.py": "df867f21b5b45cce9a004b010777a8dcdad329d1227a45f6f4fa5fe7eabf9239",
+    "wheeze/protocol.py": "15460c879adc3dcc8dda80c593e3f0bd2b3f29c2fe4b69f0a9271451044d61f2",
+    "wheeze/spectrogram.py": "eb17bd43a486257c3f0e65575900fa58037a6d0f5c036b9c5cf8c7911171ec94",
+    "wheeze/spr.py": "db6ad834290541cd194c1792dd3c3af2db1043e815ab5b7e9dd4091d7ae324b3",
+    "wheeze/temporal.py": "70177123706f4aa1ee25d752647272e07b4889d9585b34f43bac4e830e9236eb",
+    "wheeze/time_validation.py": "709de142dd32d0b066ecb01b4d5097c1c1fbc1f2d345f638ad53e27fbd78217c",
+    "wheeze/timing.py": "b2a4e94d13d529eba664e10da84495b3b2e670a04137645968f51748c572bd9d",
+    "wheeze/transfer.py": "7aedfca0996feb2cc2a8c4dfca526fb4d0b0ed68ef7315f3dd10913415c0ec69",
+    "wheeze/transfer_validation.py": "b4d39bd4b7cc3a5966d1fb198d99203a58baf7bc9c5079c88ba50d6306554bc9",
+    "wheeze/validation.py": "b838aabb1c1802676d39f9685da635edc97356ef92e43e98f0f475d5ee825da4"
+  },
+  "training": {
+    "hf_lung": {
+      "ambiguous_fit_windows_skipped": 80,
+      "fit_date_groups": 95,
+      "fit_recordings": 2777,
+      "positive_windows": 2834,
+      "reserved_date_groups": 23,
+      "reserved_recordings": 477,
+      "training_windows": 16582
+    },
+    "icbhi_train": {
+      "cycles": 4025,
+      "patients": 77,
+      "patients_with_wheeze": 38,
+      "positive_cycles": 786,
+      "positives_from_five_largest_contributors": 410,
+      "prevalence": 0.19527950310559006,
+      "recordings": 526
+    },
+    "split": {
+      "final_shared_patients": 0,
+      "original_shared_patients": 2,
+      "recordings_moved_to_test": 13,
+      "rule": "all recordings of any patient with a test recording go to test",
+      "shared_wav_size_crc32_pairs": 0,
+      "test_recordings": 394,
+      "train_recordings": 526
+    },
+    "sprsound_for_icbhi_reference": {
+      "events": 5595,
+      "patients_with_events": 203,
+      "positive_events": 392
+    },
+    "sprsound_train": {
+      "events": 6656,
+      "patients_with_events": 243,
+      "patients_with_wheeze": 51,
+      "positive_events": 482,
+      "prevalence": 0.07241586538461539,
+      "recordings": 1949,
+      "recordings_with_events": 1772
+    },
+    "timing_disagreements": {
+      "crackle": {
+        "cycles_without_timing": 438,
+        "disagreements": 168,
+        "recordings_without_timing": 56
+      },
+      "wheeze": {
+        "cycles_without_timing": 310,
+        "disagreements": 140,
+        "recordings_without_timing": 41
+      }
+    }
+  }
+}

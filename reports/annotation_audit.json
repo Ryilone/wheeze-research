@@ -1,0 +1,23 @@
+{
+  "crackle": {
+    "disagreements": 168,
+    "disagreements_from_two_largest_contributors": 149,
+    "event_only": 86,
+    "events": 5631,
+    "flag_only": 82,
+    "patients_with_disagreement": 8
+  },
+  "cycles": 4025,
+  "event_files_without_rows": 159,
+  "manifest_sha256": "d960c80ebc4aecd6ffbad9c482477e13548b841f1e302d051561e0147bb7476d",
+  "partition": "training",
+  "recordings": 526,
+  "wheeze": {
+    "disagreements": 140,
+    "disagreements_from_two_largest_contributors": 122,
+    "event_only": 78,
+    "events": 1064,
+    "flag_only": 62,
+    "patients_with_disagreement": 6
+  }
+}

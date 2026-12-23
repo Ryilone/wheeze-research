@@ -1,0 +1,230 @@
+{
+  "folds": [
+    {
+      "cycles": 804,
+      "mixed_cycles": 804,
+      "mixed_recordings": 101,
+      "patients": 15,
+      "recordings": 101,
+      "reflected_recordings": 19,
+      "strict": 6.379199025458254,
+      "threshold": 0.006102448689198514
+    },
+    {
+      "cycles": 806,
+      "mixed_cycles": 806,
+      "mixed_recordings": 113,
+      "patients": 13,
+      "recordings": 113,
+      "reflected_recordings": 35,
+      "strict": 6.761848966608485,
+      "threshold": -0.3642691814923231
+    },
+    {
+      "cycles": 807,
+      "mixed_cycles": 807,
+      "mixed_recordings": 108,
+      "patients": 17,
+      "recordings": 108,
+      "reflected_recordings": 28,
+      "strict": 7.361898131174503,
+      "threshold": 0.1155931166838553
+    },
+    {
+      "cycles": 802,
+      "mixed_cycles": 802,
+      "mixed_recordings": 97,
+      "patients": 16,
+      "recordings": 97,
+      "reflected_recordings": 28,
+      "strict": 7.048007549392618,
+      "threshold": -0.04724378332429402
+    },
+    {
+      "cycles": 806,
+      "mixed_cycles": 806,
+      "mixed_recordings": 107,
+      "patients": 16,
+      "recordings": 107,
+      "reflected_recordings": 27,
+      "strict": 6.570941057788539,
+      "threshold": -0.3800447300027021
+    }
+  ],
+  "mechanism": {
+    "fraction_of_clean_hits_retained": 0.8656195462478184,
+    "more_false_calls_than_both_controls": false,
+    "supports_retraining": false
+  },
+  "primary": {
+    "clean": {
+      "accuracy": 0.9001242236024845,
+      "added_fp": 0,
+      "added_tp": 0,
+      "balanced_accuracy": 0.8353281452903427,
+      "f1": 0.7403100775193798,
+      "fn": 213,
+      "fp": 189,
+      "lost_fp": 0,
+      "lost_tp": 0,
+      "mean_patient_recall": 0.6223947246072544,
+      "patients_hit": 31,
+      "patients_with_false_calls": 30,
+      "precision": 0.7519685039370079,
+      "recordings_with_false_calls": 95,
+      "sensitivity": 0.7290076335877863,
+      "specificity": 0.941648656992899,
+      "tn": 3050,
+      "tp": 573
+    },
+    "paired": {
+      "net_fp_real_minus_placebo": {
+        "draws": 2000,
+        "percentile_95": [
+          14.0,
+          49.0
+        ]
+      },
+      "real_retention": {
+        "draws": 2000,
+        "percentile_95": [
+          0.798229668916747,
+          0.9381155246750158
+        ]
+      }
+    },
+    "placebo": {
+      "accuracy": 0.8842236024844721,
+      "added_fp": 2,
+      "added_tp": 0,
+      "balanced_accuracy": 0.7690822018858898,
+      "f1": 0.6618287373004355,
+      "fn": 330,
+      "fp": 136,
+      "lost_fp": 55,
+      "lost_tp": 117,
+      "mean_patient_recall": 0.45177541607276545,
+      "patients_hit": 25,
+      "patients_with_false_calls": 25,
+      "precision": 0.7702702702702703,
+      "recordings_with_false_calls": 75,
+      "sensitivity": 0.5801526717557252,
+      "specificity": 0.9580117320160544,
+      "tn": 3103,
+      "tp": 456
+    },
+    "real": {
+      "accuracy": 0.8869565217391304,
+      "added_fp": 15,
+      "added_tp": 1,
+      "balanced_accuracy": 0.7905325678534589,
+      "f1": 0.6859903381642513,
+      "fn": 289,
+      "fp": 166,
+      "lost_fp": 38,
+      "lost_tp": 77,
+      "mean_patient_recall": 0.5516492872804825,
+      "patients_hit": 30,
+      "patients_with_false_calls": 32,
+      "precision": 0.7496229260935143,
+      "recordings_with_false_calls": 90,
+      "sensitivity": 0.6323155216284987,
+      "specificity": 0.9487496140784193,
+      "tn": 3073,
+      "tp": 497
+    }
+  },
+  "seed": 20261223,
+  "strict": {
+    "clean": {
+      "accuracy": 0.8283229813664597,
+      "added_fp": 0,
+      "added_tp": 0,
+      "balanced_accuracy": 0.5604325699745547,
+      "f1": 0.21566401816118047,
+      "fn": 691,
+      "fp": 0,
+      "lost_fp": 0,
+      "lost_tp": 0,
+      "mean_patient_recall": 0.06311923438471967,
+      "patients_hit": 14,
+      "patients_with_false_calls": 0,
+      "precision": 1.0,
+      "recordings_with_false_calls": 0,
+      "sensitivity": 0.12086513994910941,
+      "specificity": 1.0,
+      "tn": 3239,
+      "tp": 95
+    },
+    "paired": {
+      "net_fp_real_minus_placebo": {
+        "draws": 2000,
+        "percentile_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "real_retention": {
+        "draws": 2000,
+        "percentile_95": [
+          0.4097875323554789,
+          0.7964188809880238
+        ]
+      }
+    },
+    "placebo": {
+      "accuracy": 0.817639751552795,
+      "added_fp": 0,
+      "added_tp": 2,
+      "balanced_accuracy": 0.5330788804071247,
+      "f1": 0.12410501193317422,
+      "fn": 734,
+      "fp": 0,
+      "lost_fp": 0,
+      "lost_tp": 45,
+      "mean_patient_recall": 0.0363017435432822,
+      "patients_hit": 13,
+      "patients_with_false_calls": 0,
+      "precision": 1.0,
+      "recordings_with_false_calls": 0,
+      "sensitivity": 0.06615776081424936,
+      "specificity": 1.0,
+      "tn": 3239,
+      "tp": 52
+    },
+    "real": {
+      "accuracy": 0.8198757763975155,
+      "added_fp": 0,
+      "added_tp": 2,
+      "balanced_accuracy": 0.5388040712468194,
+      "f1": 0.14403778040141677,
+      "fn": 725,
+      "fp": 0,
+      "lost_fp": 0,
+      "lost_tp": 36,
+      "mean_patient_recall": 0.04212614485869764,
+      "patients_hit": 13,
+      "patients_with_false_calls": 0,
+      "precision": 1.0,
+      "recordings_with_false_calls": 0,
+      "sensitivity": 0.07760814249363868,
+      "specificity": 1.0,
+      "tn": 3239,
+      "tp": 61
+    }
+  },
+  "training": {
+    "cycles": 4025,
+    "patients": 77,
+    "patients_with_wheeze": 38,
+    "positive_cycles": 786,
+    "positives_from_five_largest_contributors": 410,
+    "prevalence": 0.19527950310559006,
+    "recordings": 526
+  },
+  "within_fold_average_precision": {
+    "clean": 0.8130241483375242,
+    "placebo": 0.738800358241724,
+    "real": 0.7572770714247422
+  }
+}

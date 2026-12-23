@@ -1,0 +1,2608 @@
+{
+  "split": {
+    "rule": "all recordings of any patient with a test recording go to test",
+    "original_shared_patients": 2,
+    "recordings_moved_to_test": 13,
+    "final_shared_patients": 0,
+    "shared_wav_size_crc32_pairs": 0,
+    "train_recordings": 526,
+    "test_recordings": 394
+  },
+  "icbhi_train": {
+    "recordings": 526,
+    "patients": 77,
+    "patients_with_wheeze": 38,
+    "cycles": 4025,
+    "positive_cycles": 786,
+    "prevalence": 0.19527950310559006,
+    "positives_from_five_largest_contributors": 410
+  },
+  "timing_disagreements": {
+    "wheeze": {
+      "disagreements": 140,
+      "recordings_without_timing": 41,
+      "cycles_without_timing": 310
+    },
+    "crackle": {
+      "disagreements": 168,
+      "recordings_without_timing": 56,
+      "cycles_without_timing": 438
+    }
+  },
+  "hf_lung": {
+    "fit_recordings": 2777,
+    "fit_date_groups": 95,
+    "reserved_recordings": 477,
+    "reserved_date_groups": 23,
+    "training_windows": 16582,
+    "positive_windows": 2834,
+    "ambiguous_fit_windows_skipped": 80
+  },
+  "sprsound_train": {
+    "recordings": 1949,
+    "recordings_with_events": 1772,
+    "patients_with_events": 243,
+    "patients_with_wheeze": 51,
+    "events": 6656,
+    "positive_events": 482,
+    "prevalence": 0.07241586538461539
+  },
+  "sprsound_for_icbhi_reference": {
+    "events": 5595,
+    "positive_events": 392,
+    "patients_with_events": 203
+  },
+  "validation": {
+    "transfer_selection_sha256": "1416fa5555e0c276f069d8fb47a0d7cac24acdb8c5634e1c099651641f010443",
+    "criteria": {
+      "primary_objective": "maximize the worst gain in detections or correct cycles vs transfer",
+      "minimum_pooled_recall": 0.8,
+      "minimum_pooled_accuracy": 0.78,
+      "minimum_grouped_fold_recall": 0.6,
+      "minimum_grouped_fold_accuracy": 0.75,
+      "minimum_mean_patient_recall": 0.6,
+      "minimum_event_logit": 2.0,
+      "minimum_phase_support": 0.6,
+      "steady_phase_resultant": 0.97
+    },
+    "cutoffs": {
+      "primary": -1.5396946646350669,
+      "phase": 0.6,
+      "transfer_primary": -1.5041120887644424,
+      "transfer_high": 4.317373986020458,
+      "transfer_strict": 7.1091381498450925
+    },
+    "background": {
+      "coefficients": [
+        0.15491339005179994,
+        39.1651980447762,
+        -13.080526798992302,
+        2.3183795471633037,
+        0.4177105597658632
+      ],
+      "intercept": -3.7646176268524947,
+      "log_density_sha256": "0b2090120e23d683c2ff861e1e79e157acfc0530c60355c43bc6ef35191fbd82"
+    },
+    "primary_training_floors_observed": {
+      "threshold": -1.5396946646350669,
+      "minimum_sensitivity_across_splits": 0.8231552162849872,
+      "minimum_precision_across_splits": 0.83,
+      "minimum_accuracy_across_splits": 0.9346583850931677,
+      "minimum_mean_patient_sensitivity": 0.6081632011995042,
+      "minimum_extra_detections": 3,
+      "minimum_extra_correct": 5
+    },
+    "sprsound_cutoffs": {
+      "primary": -1.18169656016044,
+      "strict": 4.546023897457831
+    },
+    "phase": {
+      "harmonic": {
+        "sha256_float64_le": "fc2bbe9a50b0d5b1c3a3bdbc94846eda8024793a817e19e60b11593ea3c203ae",
+        "percentiles": {
+          "5": 0.0027525212480310943,
+          "50": 0.010250205591709399,
+          "95": 0.25912044582098825,
+          "99": 0.8676755930678071
+        }
+      },
+      "simultaneous": {
+        "sha256_float64_le": "812557eeb77cff84cc00be2fad88c534f2d221e521f902954ee791e1cacb2211",
+        "percentiles": {
+          "5": 0.0,
+          "50": 0.026514828765057803,
+          "95": 0.8750534845639291,
+          "99": 0.9971719457362597
+        }
+      },
+      "time_shift_max": 0.3507879145286887,
+      "frequency_shift_max": 0.37606992455416477
+    },
+    "icbhi": {
+      "grouped": {
+        "ranking": {
+          "sha256_float64_le": "369fdef7589c2efb579d7782168ccf7e0abfef4e52dc7d0fa3d12a8bb4ef74f8",
+          "percentiles": {
+            "5": -3.554651875753454,
+            "50": -2.744772474220583,
+            "95": 3.9597640483250927,
+            "99": 6.290588414475252
+          },
+          "average_precision": 0.8988280982288271,
+          "roc_auc": 0.9544973906594801
+        },
+        "event_scores": {
+          "sha256_float64_le": "73516890b50f90f00bb58dd729d26cee9b0e2dffc4f80285c90325097f5f9ab7",
+          "percentiles": {
+            "5": -4.00292206982115,
+            "50": -3.088507369361849,
+            "95": 2.1942365661608565,
+            "99": 3.6507447686655468
+          }
+        },
+        "agreement": {
+          "sha256_float64_le": "6a0c68ca244f38e751b2cd1ad8e242c8614338449e9f6fa0678aea32491837c3",
+          "percentiles": {
+            "5": 0.0,
+            "50": 0.0,
+            "95": 0.7767942439346578,
+            "99": 0.9970147841014781
+          }
+        },
+        "bounded_agreement": {
+          "sha256_float64_le": "cbd7cd14b40c9426c83834592255f9b7bbf0ac48d07d4b4e1aed6a0214109ff3",
+          "percentiles": {
+            "5": 0.0,
+            "50": 0.0,
+            "95": 0.5992987066065381,
+            "99": 0.9907596743045948
+          }
+        },
+        "decisions": {
+          "primary": {
+            "confusion": {
+              "tn": 3115,
+              "fp": 124,
+              "fn": 130,
+              "tp": 656
+            },
+            "metrics": {
+              "precision": 0.841025641025641,
+              "sensitivity": 0.8346055979643766,
+              "specificity": 0.9617165791911083,
+              "f1": 0.8378033205619413,
+              "balanced_accuracy": 0.8981610885777425,
+              "accuracy": 0.9368944099378882
+            },
+            "calls": 780,
+            "call_fraction": 0.1937888198757764,
+            "patients_with_calls": 33,
+            "patients_with_detections": 29,
+            "patients_with_false_alarms": 25,
+            "most_detections_on_one_patient": 100,
+            "nonempty_zero_false_alarms": false
+          },
+          "confirmed": {
+            "confusion": {
+              "tn": 3239,
+              "fp": 0,
+              "fn": 666,
+              "tp": 120
+            },
+            "metrics": {
+              "precision": 1.0,
+              "sensitivity": 0.15267175572519084,
+              "specificity": 1.0,
+              "f1": 0.26490066225165565,
+              "balanced_accuracy": 0.5763358778625954,
+              "accuracy": 0.8345341614906833
+            },
+            "calls": 120,
+            "call_fraction": 0.02981366459627329,
+            "patients_with_calls": 9,
+            "patients_with_detections": 9,
+            "patients_with_false_alarms": 0,
+            "most_detections_on_one_patient": 27,
+            "nonempty_zero_false_alarms": true
+          },
+          "strict": {
+            "confusion": {
+              "tn": 3239,
+              "fp": 0,
+              "fn": 712,
+              "tp": 74
+            },
+            "metrics": {
+              "precision": 1.0,
+              "sensitivity": 0.09414758269720101,
+              "specificity": 1.0,
+              "f1": 0.17209302325581396,
+              "balanced_accuracy": 0.5470737913486005,
+              "accuracy": 0.8231055900621118
+            },
+            "calls": 74,
+            "call_fraction": 0.018385093167701864,
+            "patients_with_calls": 9,
+            "patients_with_detections": 9,
+            "patients_with_false_alarms": 0,
+            "most_detections_on_one_patient": 17,
+            "nonempty_zero_false_alarms": true
+          }
+        },
+        "transfer_primary": {
+          "confusion": {
+            "tn": 3103,
+            "fp": 136,
+            "fn": 133,
+            "tp": 653
+          },
+          "metrics": {
+            "precision": 0.8276299112801014,
+            "sensitivity": 0.8307888040712468,
+            "specificity": 0.9580117320160544,
+            "f1": 0.8292063492063492,
+            "balanced_accuracy": 0.8944002680436506,
+            "accuracy": 0.9331677018633541
+          },
+          "calls": 789,
+          "call_fraction": 0.1960248447204969,
+          "patients_with_calls": 34,
+          "patients_with_detections": 31,
+          "patients_with_false_alarms": 25,
+          "most_detections_on_one_patient": 99,
+          "nonempty_zero_false_alarms": false
+        },
+        "descriptive_evidence_limits": {
+          "views": [
+            "primary",
+            "transfer",
+            "context",
+            "agreement",
+            "bounded_agreement"
+          ],
+          "tp_upper_bound_at_zero_fp": 340,
+          "tp_upper_bound_at_99_percent": 371,
+          "tp_upper_bound_by_fp_budget_from_zero": [
+            340,
+            350,
+            361,
+            371,
+            382,
+            393,
+            403,
+            414
+          ],
+          "minimum_total_errors_lower_bound": 234,
+          "minimum_fp_for_higher_recall_lower_bound": 106,
+          "precision_upper_bound_with_both_improvements": 0.8605263157894737
+        }
+      },
+      "device": {
+        "ranking": {
+          "sha256_float64_le": "0db02e6dea165b81d26735484e75c59dadaeef79fb22bb0dc2165ce1fac2ce22",
+          "percentiles": {
+            "5": -3.4472390810044007,
+            "50": -2.744894824845507,
+            "95": 3.708016421426359,
+            "99": 6.2236671982023095
+          },
+          "average_precision": 0.8968068643482995,
+          "roc_auc": 0.9554086762241669
+        },
+        "event_scores": {
+          "sha256_float64_le": "5998213cb6c624e99a57cb0e4fdb1ed0ca64d8d5615e5f1954bf7729c2cfc6da",
+          "percentiles": {
+            "5": -3.565758312054593,
+            "50": -2.9875594180087672,
+            "95": 1.997423155269068,
+            "99": 3.524750751393637
+          }
+        },
+        "agreement": {
+          "sha256_float64_le": "8b0ce98d258b58452275ef7cad6ee1dee0a161b7089fe6d457a09944c045f219",
+          "percentiles": {
+            "5": 0.0,
+            "50": 0.0,
+            "95": 0.694100758123966,
+            "99": 0.9970147841014781
+          }
+        },
+        "bounded_agreement": {
+          "sha256_float64_le": "b2de494a17ad2d9ce7940015c86d5084811bc7a28f88df8b29706d857f4b8c68",
+          "percentiles": {
+            "5": 0.0,
+            "50": 0.0,
+            "95": 0.23593767459639267,
+            "99": 0.9689311531800288
+          }
+        },
+        "decisions": {
+          "primary": {
+            "confusion": {
+              "tn": 3115,
+              "fp": 124,
+              "fn": 139,
+              "tp": 647
+            },
+            "metrics": {
+              "precision": 0.8391699092088197,
+              "sensitivity": 0.8231552162849872,
+              "specificity": 0.9617165791911083,
+              "f1": 0.8310854206807964,
+              "balanced_accuracy": 0.8924358977380478,
+              "accuracy": 0.9346583850931677
+            },
+            "calls": 771,
+            "call_fraction": 0.1915527950310559,
+            "patients_with_calls": 34,
+            "patients_with_detections": 29,
+            "patients_with_false_alarms": 23,
+            "most_detections_on_one_patient": 101,
+            "nonempty_zero_false_alarms": false
+          },
+          "confirmed": {
+            "confusion": {
+              "tn": 3239,
+              "fp": 0,
+              "fn": 681,
+              "tp": 105
+            },
+            "metrics": {
+              "precision": 1.0,
+              "sensitivity": 0.13358778625954199,
+              "specificity": 1.0,
+              "f1": 0.2356902356902357,
+              "balanced_accuracy": 0.566793893129771,
+              "accuracy": 0.830807453416149
+            },
+            "calls": 105,
+            "call_fraction": 0.02608695652173913,
+            "patients_with_calls": 9,
+            "patients_with_detections": 9,
+            "patients_with_false_alarms": 0,
+            "most_detections_on_one_patient": 18,
+            "nonempty_zero_false_alarms": true
+          },
+          "strict": {
+            "confusion": {
+              "tn": 3239,
+              "fp": 0,
+              "fn": 742,
+              "tp": 44
+            },
+            "metrics": {
+              "precision": 1.0,
+              "sensitivity": 0.05597964376590331,
+              "specificity": 1.0,
+              "f1": 0.10602409638554217,
+              "balanced_accuracy": 0.5279898218829516,
+              "accuracy": 0.8156521739130435
+            },
+            "calls": 44,
+            "call_fraction": 0.01093167701863354,
+            "patients_with_calls": 9,
+            "patients_with_detections": 9,
+            "patients_with_false_alarms": 0,
+            "most_detections_on_one_patient": 8,
+            "nonempty_zero_false_alarms": true
+          }
+        },
+        "transfer_primary": {
+          "confusion": {
+            "tn": 3113,
+            "fp": 126,
+            "fn": 142,
+            "tp": 644
+          },
+          "metrics": {
+            "precision": 0.8363636363636363,
+            "sensitivity": 0.8193384223918575,
+            "specificity": 0.9610991046619327,
+            "f1": 0.8277634961439588,
+            "balanced_accuracy": 0.8902187635268951,
+            "accuracy": 0.9334161490683229
+          },
+          "calls": 770,
+          "call_fraction": 0.19130434782608696,
+          "patients_with_calls": 33,
+          "patients_with_detections": 29,
+          "patients_with_false_alarms": 23,
+          "most_detections_on_one_patient": 102,
+          "nonempty_zero_false_alarms": false
+        },
+        "descriptive_evidence_limits": {
+          "views": [
+            "primary",
+            "transfer",
+            "context",
+            "agreement",
+            "bounded_agreement"
+          ],
+          "tp_upper_bound_at_zero_fp": 359,
+          "tp_upper_bound_at_99_percent": 408,
+          "tp_upper_bound_by_fp_budget_from_zero": [
+            359,
+            380,
+            396,
+            402,
+            408,
+            413,
+            418,
+            423
+          ],
+          "minimum_total_errors_lower_bound": 244,
+          "minimum_fp_for_higher_recall_lower_bound": 104,
+          "precision_upper_bound_with_both_improvements": 0.8611481975967957
+        }
+      },
+      "shuffled_42": {
+        "ranking": {
+          "sha256_float64_le": "b595a843b2bd42cee451e469caeae05fbbdd08907ee36edbbd58a2d5db2bb42c",
+          "percentiles": {
+            "5": -3.5681154662330754,
+            "50": -2.771402627847952,
+            "95": 3.807844747116072,
+            "99": 6.396251616506767
+          },
+          "average_precision": 0.897598750523532,
+          "roc_auc": 0.95215632946744
+        },
+        "event_scores": {
+          "sha256_float64_le": "750f4c75d6b0ebfb50e851556263ce7daa7a0f93b9ffc89dc3fe74409151f437",
+          "percentiles": {
+            "5": -3.868040273580669,
+            "50": -2.978500863326423,
+            "95": 2.2761849708631456,
+            "99": 3.7233548733121715
+          }
+        },
+        "agreement": {
+          "sha256_float64_le": "2dd317ebe3968c419f744282a13dd5d08a42a0db688cb01a3223b02a409fd250",
+          "percentiles": {
+            "5": 0.0,
+            "50": 0.0,
+            "95": 0.7818573446166447,
+            "99": 0.9970643543576256
+          }
+        },
+        "bounded_agreement": {
+          "sha256_float64_le": "0315e2c0c74aa07f30012c57f3e8a9bfd1c8b5d8f322c9092d13102260662571",
+          "percentiles": {
+            "5": 0.0,
+            "50": 0.0,
+            "95": 0.6304840715544113,
+            "99": 0.9899726657566913
+          }
+        },
+        "decisions": {
+          "primary": {
+            "confusion": {
+              "tn": 3110,
+              "fp": 129,
+              "fn": 129,
+              "tp": 657
+            },
+            "metrics": {
+              "precision": 0.8358778625954199,
+              "sensitivity": 0.8358778625954199,
+              "specificity": 0.9601728928681692,
+              "f1": 0.8358778625954199,
+              "balanced_accuracy": 0.8980253777317946,
+              "accuracy": 0.9359006211180124
+            },
+            "calls": 786,
+            "call_fraction": 0.19527950310559006,
+            "patients_with_calls": 37,
+            "patients_with_detections": 30,
+            "patients_with_false_alarms": 27,
+            "most_detections_on_one_patient": 104,
+            "nonempty_zero_false_alarms": false
+          },
+          "confirmed": {
+            "confusion": {
+              "tn": 3239,
+              "fp": 0,
+              "fn": 667,
+              "tp": 119
+            },
+            "metrics": {
+              "precision": 1.0,
+              "sensitivity": 0.15139949109414758,
+              "specificity": 1.0,
+              "f1": 0.26298342541436465,
+              "balanced_accuracy": 0.5756997455470738,
+              "accuracy": 0.8342857142857143
+            },
+            "calls": 119,
+            "call_fraction": 0.029565217391304348,
+            "patients_with_calls": 10,
+            "patients_with_detections": 10,
+            "patients_with_false_alarms": 0,
+            "most_detections_on_one_patient": 28,
+            "nonempty_zero_false_alarms": true
+          },
+          "strict": {
+            "confusion": {
+              "tn": 3239,
+              "fp": 0,
+              "fn": 711,
+              "tp": 75
+            },
+            "metrics": {
+              "precision": 1.0,
+              "sensitivity": 0.09541984732824428,
+              "specificity": 1.0,
+              "f1": 0.17421602787456447,
+              "balanced_accuracy": 0.5477099236641222,
+              "accuracy": 0.8233540372670808
+            },
+            "calls": 75,
+            "call_fraction": 0.018633540372670808,
+            "patients_with_calls": 9,
+            "patients_with_detections": 9,
+            "patients_with_false_alarms": 0,
+            "most_detections_on_one_patient": 21,
+            "nonempty_zero_false_alarms": true
+          }
+        },
+        "transfer_primary": {
+          "confusion": {
+            "tn": 3108,
+            "fp": 131,
+            "fn": 132,
+            "tp": 654
+          },
+          "metrics": {
+            "precision": 0.8331210191082803,
+            "sensitivity": 0.8320610687022901,
+            "specificity": 0.9595554183389935,
+            "f1": 0.8325907065563335,
+            "balanced_accuracy": 0.8958082435206418,
+            "accuracy": 0.9346583850931677
+          },
+          "calls": 785,
+          "call_fraction": 0.19503105590062111,
+          "patients_with_calls": 37,
+          "patients_with_detections": 32,
+          "patients_with_false_alarms": 27,
+          "most_detections_on_one_patient": 103,
+          "nonempty_zero_false_alarms": false
+        },
+        "descriptive_evidence_limits": {
+          "views": [
+            "primary",
+            "transfer",
+            "context",
+            "agreement",
+            "bounded_agreement"
+          ],
+          "tp_upper_bound_at_zero_fp": 332,
+          "tp_upper_bound_at_99_percent": 368,
+          "tp_upper_bound_by_fp_budget_from_zero": [
+            332,
+            344,
+            354,
+            368,
+            380,
+            390,
+            401,
+            411
+          ],
+          "minimum_total_errors_lower_bound": 235,
+          "minimum_fp_for_higher_recall_lower_bound": 105,
+          "precision_upper_bound_with_both_improvements": 0.8618421052631579
+        }
+      },
+      "shuffled_617": {
+        "ranking": {
+          "sha256_float64_le": "5e5f2e1be1d255490654da15e822470cb05bd093ae66efff37a2ca3ab6e0bd80",
+          "percentiles": {
+            "5": -3.5714407759858613,
+            "50": -2.7383163009671123,
+            "95": 3.9245616418608114,
+            "99": 6.40238280477977
+          },
+          "average_precision": 0.894607020460324,
+          "roc_auc": 0.9509331642741493
+        },
+        "event_scores": {
+          "sha256_float64_le": "91b88e543246fd68b24347ed1b39b0f6c11ee6487652e7e49d91f97ce113dab1",
+          "percentiles": {
+            "5": -3.9500292120551075,
+            "50": -3.014248068234803,
+            "95": 2.3711604429982014,
+            "99": 3.8225518822374385
+          }
+        },
+        "agreement": {
+          "sha256_float64_le": "c9c3522ff2116a55844915896d901327043bd5bed12c917305e1eed8807a7100",
+          "percentiles": {
+            "5": 0.0,
+            "50": 0.0,
+            "95": 0.7830991280474106,
+            "99": 0.9971476454231383
+          }
+        },
+        "bounded_agreement": {
+          "sha256_float64_le": "d02a86515fafa2cf102b08b21116d58735d07ed6a51cba5c9db493bc27cc9ee5",
+          "percentiles": {
+            "5": 0.0,
+            "50": 0.0,
+            "95": 0.6173957056291085,
+            "99": 0.9938259487209982
+          }
+        },
+        "decisions": {
+          "primary": {
+            "confusion": {
+              "tn": 3111,
+              "fp": 128,
+              "fn": 125,
+              "tp": 661
+            },
+            "metrics": {
+              "precision": 0.8377693282636248,
+              "sensitivity": 0.8409669211195929,
+              "specificity": 0.960481630132757,
+              "f1": 0.8393650793650793,
+              "balanced_accuracy": 0.900724275626175,
+              "accuracy": 0.9371428571428572
+            },
+            "calls": 789,
+            "call_fraction": 0.1960248447204969,
+            "patients_with_calls": 34,
+            "patients_with_detections": 30,
+            "patients_with_false_alarms": 20,
+            "most_detections_on_one_patient": 113,
+            "nonempty_zero_false_alarms": false
+          },
+          "confirmed": {
+            "confusion": {
+              "tn": 3239,
+              "fp": 0,
+              "fn": 652,
+              "tp": 134
+            },
+            "metrics": {
+              "precision": 1.0,
+              "sensitivity": 0.17048346055979643,
+              "specificity": 1.0,
+              "f1": 0.29130434782608694,
+              "balanced_accuracy": 0.5852417302798982,
+              "accuracy": 0.8380124223602484
+            },
+            "calls": 134,
+            "call_fraction": 0.03329192546583851,
+            "patients_with_calls": 9,
+            "patients_with_detections": 9,
+            "patients_with_false_alarms": 0,
+            "most_detections_on_one_patient": 31,
+            "nonempty_zero_false_alarms": true
+          },
+          "strict": {
+            "confusion": {
+              "tn": 3239,
+              "fp": 0,
+              "fn": 702,
+              "tp": 84
+            },
+            "metrics": {
+              "precision": 1.0,
+              "sensitivity": 0.10687022900763359,
+              "specificity": 1.0,
+              "f1": 0.19310344827586207,
+              "balanced_accuracy": 0.5534351145038168,
+              "accuracy": 0.8255900621118012
+            },
+            "calls": 84,
+            "call_fraction": 0.020869565217391306,
+            "patients_with_calls": 8,
+            "patients_with_detections": 8,
+            "patients_with_false_alarms": 0,
+            "most_detections_on_one_patient": 23,
+            "nonempty_zero_false_alarms": true
+          }
+        },
+        "transfer_primary": {
+          "confusion": {
+            "tn": 3097,
+            "fp": 142,
+            "fn": 131,
+            "tp": 655
+          },
+          "metrics": {
+            "precision": 0.821831869510665,
+            "sensitivity": 0.8333333333333334,
+            "specificity": 0.9561593084285274,
+            "f1": 0.8275426405559065,
+            "balanced_accuracy": 0.8947463208809303,
+            "accuracy": 0.9321739130434783
+          },
+          "calls": 797,
+          "call_fraction": 0.19801242236024844,
+          "patients_with_calls": 35,
+          "patients_with_detections": 31,
+          "patients_with_false_alarms": 20,
+          "most_detections_on_one_patient": 116,
+          "nonempty_zero_false_alarms": false
+        },
+        "descriptive_evidence_limits": {
+          "views": [
+            "primary",
+            "transfer",
+            "context",
+            "agreement",
+            "bounded_agreement"
+          ],
+          "tp_upper_bound_at_zero_fp": 307,
+          "tp_upper_bound_at_99_percent": 344,
+          "tp_upper_bound_by_fp_budget_from_zero": [
+            307,
+            319,
+            331,
+            344,
+            356,
+            369,
+            381,
+            393
+          ],
+          "minimum_total_errors_lower_bound": 232,
+          "minimum_fp_for_higher_recall_lower_bound": 104,
+          "precision_upper_bound_with_both_improvements": 0.8631578947368421
+        }
+      },
+      "tone": {
+        "ranking": {
+          "sha256_float64_le": "843e5851106568286dedb429663fc5de9784a05b6cddba5f7362a8bb6d0ee216",
+          "percentiles": {
+            "5": -3.555974178925185,
+            "50": -2.740793138292873,
+            "95": 3.6219781854137114,
+            "99": 6.2951406845296125
+          },
+          "average_precision": 0.8915285598464433,
+          "roc_auc": 0.9458503904780086
+        },
+        "event_scores": {
+          "sha256_float64_le": "d1e16a48060fe653a4396331e5e06f50c749517a276e57673a7a9bbd17962361",
+          "percentiles": {
+            "5": -3.923413896647373,
+            "50": -2.9925843532171306,
+            "95": 1.841854431242254,
+            "99": 3.465621183559282
+          }
+        },
+        "agreement": {
+          "sha256_float64_le": "bf48aa2b58af10393748fee6900c1ce35b66ce0574f691db547ca6b153531f02",
+          "percentiles": {
+            "5": 0.0,
+            "50": 0.0,
+            "95": 0.7573452574949098,
+            "99": 0.9971476454231383
+          }
+        },
+        "bounded_agreement": {
+          "sha256_float64_le": "f895518bf7ce1ad27da2c14fa00025ae1bd6ead9b66165ba7870d081f0a4824a",
+          "percentiles": {
+            "5": 0.0,
+            "50": 0.0,
+            "95": 0.503227355706911,
+            "99": 0.9899726657566913
+          }
+        },
+        "decisions": {
+          "primary": {
+            "confusion": {
+              "tn": 3103,
+              "fp": 136,
+              "fn": 122,
+              "tp": 664
+            },
+            "metrics": {
+              "precision": 0.83,
+              "sensitivity": 0.8447837150127226,
+              "specificity": 0.9580117320160544,
+              "f1": 0.8373266078184111,
+              "balanced_accuracy": 0.9013977235143885,
+              "accuracy": 0.9359006211180124
+            },
+            "calls": 800,
+            "call_fraction": 0.19875776397515527,
+            "patients_with_calls": 33,
+            "patients_with_detections": 29,
+            "patients_with_false_alarms": 25,
+            "most_detections_on_one_patient": 113,
+            "nonempty_zero_false_alarms": false
+          },
+          "confirmed": {
+            "confusion": {
+              "tn": 3239,
+              "fp": 0,
+              "fn": 670,
+              "tp": 116
+            },
+            "metrics": {
+              "precision": 1.0,
+              "sensitivity": 0.1475826972010178,
+              "specificity": 1.0,
+              "f1": 0.2572062084257206,
+              "balanced_accuracy": 0.5737913486005088,
+              "accuracy": 0.8335403726708075
+            },
+            "calls": 116,
+            "call_fraction": 0.028819875776397514,
+            "patients_with_calls": 9,
+            "patients_with_detections": 9,
+            "patients_with_false_alarms": 0,
+            "most_detections_on_one_patient": 23,
+            "nonempty_zero_false_alarms": true
+          },
+          "strict": {
+            "confusion": {
+              "tn": 3239,
+              "fp": 0,
+              "fn": 722,
+              "tp": 64
+            },
+            "metrics": {
+              "precision": 1.0,
+              "sensitivity": 0.08142493638676845,
+              "specificity": 1.0,
+              "f1": 0.15058823529411763,
+              "balanced_accuracy": 0.5407124681933843,
+              "accuracy": 0.8206211180124223
+            },
+            "calls": 64,
+            "call_fraction": 0.015900621118012423,
+            "patients_with_calls": 8,
+            "patients_with_detections": 8,
+            "patients_with_false_alarms": 0,
+            "most_detections_on_one_patient": 14,
+            "nonempty_zero_false_alarms": true
+          }
+        },
+        "transfer_primary": {
+          "confusion": {
+            "tn": 3091,
+            "fp": 148,
+            "fn": 131,
+            "tp": 655
+          },
+          "metrics": {
+            "precision": 0.8156911581569116,
+            "sensitivity": 0.8333333333333334,
+            "specificity": 0.9543068848410003,
+            "f1": 0.8244178728760226,
+            "balanced_accuracy": 0.8938201090871669,
+            "accuracy": 0.9306832298136646
+          },
+          "calls": 803,
+          "call_fraction": 0.19950310559006212,
+          "patients_with_calls": 34,
+          "patients_with_detections": 29,
+          "patients_with_false_alarms": 26,
+          "most_detections_on_one_patient": 112,
+          "nonempty_zero_false_alarms": false
+        },
+        "descriptive_evidence_limits": {
+          "views": [
+            "primary",
+            "transfer",
+            "context",
+            "agreement",
+            "bounded_agreement"
+          ],
+          "tp_upper_bound_at_zero_fp": 303,
+          "tp_upper_bound_at_99_percent": 351,
+          "tp_upper_bound_by_fp_budget_from_zero": [
+            303,
+            323,
+            337,
+            351,
+            365,
+            379,
+            393,
+            407
+          ],
+          "minimum_total_errors_lower_bound": 235,
+          "minimum_fp_for_higher_recall_lower_bound": 106,
+          "precision_upper_bound_with_both_improvements": 0.8608923884514436
+        }
+      }
+    },
+    "sprsound": {
+      "grouped": {
+        "ranking": {
+          "sha256_float64_le": "7705278f088cfc385fe3d9708ed46f0bb8e4dca5600009ab12fdafa2f11dc1ea",
+          "percentiles": {
+            "5": -4.303288561067124,
+            "50": -3.738505237148292,
+            "95": 0.3412974325719283,
+            "99": 2.9832406759602255
+          },
+          "average_precision": 0.8192518288423681,
+          "roc_auc": 0.963062541752524
+        },
+        "decisions": {
+          "primary": {
+            "confusion": {
+              "tn": 6098,
+              "fp": 76,
+              "fn": 106,
+              "tp": 376
+            },
+            "metrics": {
+              "precision": 0.831858407079646,
+              "sensitivity": 0.7800829875518672,
+              "specificity": 0.9876903142209265,
+              "f1": 0.8051391862955032,
+              "balanced_accuracy": 0.8838866508863968,
+              "accuracy": 0.97265625
+            },
+            "calls": 452,
+            "call_fraction": 0.06790865384615384,
+            "patients_with_calls": 71,
+            "patients_with_detections": 46,
+            "patients_with_false_alarms": 41,
+            "most_detections_on_one_patient": 46,
+            "nonempty_zero_false_alarms": false
+          },
+          "strict": {
+            "confusion": {
+              "tn": 6174,
+              "fp": 0,
+              "fn": 470,
+              "tp": 12
+            },
+            "metrics": {
+              "precision": 1.0,
+              "sensitivity": 0.024896265560165973,
+              "specificity": 1.0,
+              "f1": 0.048582995951417005,
+              "balanced_accuracy": 0.5124481327800829,
+              "accuracy": 0.9293870192307693
+            },
+            "calls": 12,
+            "call_fraction": 0.0018028846153846155,
+            "patients_with_calls": 7,
+            "patients_with_detections": 7,
+            "patients_with_false_alarms": 0,
+            "most_detections_on_one_patient": 5,
+            "nonempty_zero_false_alarms": true
+          }
+        }
+      },
+      "device": {
+        "ranking": {
+          "sha256_float64_le": "34a8939b7f6064de6a5034ffbc560e8405e837a7f62cf1e49a168707f81a16f1",
+          "percentiles": {
+            "5": -4.382871293278647,
+            "50": -3.6141101477889355,
+            "95": 0.21106305195789754,
+            "99": 2.885320737931635
+          },
+          "average_precision": 0.8151605871397357,
+          "roc_auc": 0.962093748781868
+        },
+        "decisions": {
+          "primary": {
+            "confusion": {
+              "tn": 6094,
+              "fp": 80,
+              "fn": 118,
+              "tp": 364
+            },
+            "metrics": {
+              "precision": 0.8198198198198198,
+              "sensitivity": 0.7551867219917012,
+              "specificity": 0.9870424360220279,
+              "f1": 0.7861771058315334,
+              "balanced_accuracy": 0.8711145790068646,
+              "accuracy": 0.9702524038461539
+            },
+            "calls": 444,
+            "call_fraction": 0.06670673076923077,
+            "patients_with_calls": 68,
+            "patients_with_detections": 46,
+            "patients_with_false_alarms": 37,
+            "most_detections_on_one_patient": 42,
+            "nonempty_zero_false_alarms": false
+          },
+          "strict": {
+            "confusion": {
+              "tn": 6174,
+              "fp": 0,
+              "fn": 471,
+              "tp": 11
+            },
+            "metrics": {
+              "precision": 1.0,
+              "sensitivity": 0.022821576763485476,
+              "specificity": 1.0,
+              "f1": 0.04462474645030426,
+              "balanced_accuracy": 0.5114107883817427,
+              "accuracy": 0.9292367788461539
+            },
+            "calls": 11,
+            "call_fraction": 0.0016526442307692308,
+            "patients_with_calls": 5,
+            "patients_with_detections": 5,
+            "patients_with_false_alarms": 0,
+            "most_detections_on_one_patient": 6,
+            "nonempty_zero_false_alarms": true
+          }
+        }
+      },
+      "shuffled_42": {
+        "ranking": {
+          "sha256_float64_le": "04af79fe236ea87df18814ac46f28b7ac6f87e90234cd86fd43b1b60c0a70ce7",
+          "percentiles": {
+            "5": -4.322551773965412,
+            "50": -3.6894174613145045,
+            "95": 0.3234449869272119,
+            "99": 3.0124915644515453
+          },
+          "average_precision": 0.8171672673761882,
+          "roc_auc": 0.9585075682120309
+        },
+        "decisions": {
+          "primary": {
+            "confusion": {
+              "tn": 6081,
+              "fp": 93,
+              "fn": 111,
+              "tp": 371
+            },
+            "metrics": {
+              "precision": 0.7995689655172413,
+              "sensitivity": 0.7697095435684648,
+              "specificity": 0.9849368318756074,
+              "f1": 0.7843551797040169,
+              "balanced_accuracy": 0.8773231877220361,
+              "accuracy": 0.9693509615384616
+            },
+            "calls": 464,
+            "call_fraction": 0.06971153846153846,
+            "patients_with_calls": 76,
+            "patients_with_detections": 47,
+            "patients_with_false_alarms": 48,
+            "most_detections_on_one_patient": 44,
+            "nonempty_zero_false_alarms": false
+          },
+          "strict": {
+            "confusion": {
+              "tn": 6174,
+              "fp": 0,
+              "fn": 469,
+              "tp": 13
+            },
+            "metrics": {
+              "precision": 1.0,
+              "sensitivity": 0.026970954356846474,
+              "specificity": 1.0,
+              "f1": 0.052525252525252523,
+              "balanced_accuracy": 0.5134854771784232,
+              "accuracy": 0.9295372596153846
+            },
+            "calls": 13,
+            "call_fraction": 0.001953125,
+            "patients_with_calls": 7,
+            "patients_with_detections": 7,
+            "patients_with_false_alarms": 0,
+            "most_detections_on_one_patient": 6,
+            "nonempty_zero_false_alarms": true
+          }
+        }
+      },
+      "shuffled_617": {
+        "ranking": {
+          "sha256_float64_le": "ac8e85555a3ac554438d298c6b559766870207b64b272f4c61efa34487b05007",
+          "percentiles": {
+            "5": -4.3603662132245065,
+            "50": -3.715398720434683,
+            "95": 0.4178128202690055,
+            "99": 3.0449998664577502
+          },
+          "average_precision": 0.8003992935486508,
+          "roc_auc": 0.9563928910825346
+        },
+        "decisions": {
+          "primary": {
+            "confusion": {
+              "tn": 6077,
+              "fp": 97,
+              "fn": 109,
+              "tp": 373
+            },
+            "metrics": {
+              "precision": 0.7936170212765957,
+              "sensitivity": 0.7738589211618258,
+              "specificity": 0.9842889536767088,
+              "f1": 0.7836134453781513,
+              "balanced_accuracy": 0.8790739374192673,
+              "accuracy": 0.9690504807692307
+            },
+            "calls": 470,
+            "call_fraction": 0.07061298076923077,
+            "patients_with_calls": 77,
+            "patients_with_detections": 45,
+            "patients_with_false_alarms": 50,
+            "most_detections_on_one_patient": 47,
+            "nonempty_zero_false_alarms": false
+          },
+          "strict": {
+            "confusion": {
+              "tn": 6174,
+              "fp": 0,
+              "fn": 471,
+              "tp": 11
+            },
+            "metrics": {
+              "precision": 1.0,
+              "sensitivity": 0.022821576763485476,
+              "specificity": 1.0,
+              "f1": 0.04462474645030426,
+              "balanced_accuracy": 0.5114107883817427,
+              "accuracy": 0.9292367788461539
+            },
+            "calls": 11,
+            "call_fraction": 0.0016526442307692308,
+            "patients_with_calls": 5,
+            "patients_with_detections": 5,
+            "patients_with_false_alarms": 0,
+            "most_detections_on_one_patient": 7,
+            "nonempty_zero_false_alarms": true
+          }
+        }
+      },
+      "tone": {
+        "ranking": {
+          "sha256_float64_le": "305e658127849cbdece6738573ba29d366ea8fe1b468c850ba63f1daab69a500",
+          "percentiles": {
+            "5": -4.194189536107926,
+            "50": -3.6878414488440114,
+            "95": 0.27930629773583304,
+            "99": 2.9818403906553663
+          },
+          "average_precision": 0.8287482656427745,
+          "roc_auc": 0.9676081062735308
+        },
+        "decisions": {
+          "primary": {
+            "confusion": {
+              "tn": 6100,
+              "fp": 74,
+              "fn": 108,
+              "tp": 374
+            },
+            "metrics": {
+              "precision": 0.8348214285714286,
+              "sensitivity": 0.7759336099585062,
+              "specificity": 0.9880142533203757,
+              "f1": 0.8043010752688172,
+              "balanced_accuracy": 0.881973931639441,
+              "accuracy": 0.97265625
+            },
+            "calls": 448,
+            "call_fraction": 0.0673076923076923,
+            "patients_with_calls": 62,
+            "patients_with_detections": 46,
+            "patients_with_false_alarms": 38,
+            "most_detections_on_one_patient": 43,
+            "nonempty_zero_false_alarms": false
+          },
+          "strict": {
+            "confusion": {
+              "tn": 6174,
+              "fp": 0,
+              "fn": 467,
+              "tp": 15
+            },
+            "metrics": {
+              "precision": 1.0,
+              "sensitivity": 0.03112033195020747,
+              "specificity": 1.0,
+              "f1": 0.060362173038229376,
+              "balanced_accuracy": 0.5155601659751037,
+              "accuracy": 0.9298377403846154
+            },
+            "calls": 15,
+            "call_fraction": 0.002253605769230769,
+            "patients_with_calls": 8,
+            "patients_with_detections": 8,
+            "patients_with_false_alarms": 0,
+            "most_detections_on_one_patient": 8,
+            "nonempty_zero_false_alarms": true
+          }
+        }
+      }
+    },
+    "selection_sha256": "73c073cb059d7b36b58ebc42b16242d98b3f77caee5e9675e38401b8b452bb00"
+  },
+  "provenance": {
+    "dataset": "ICBHI 2017 Respiratory Sound Database",
+    "inputs_sha256": {
+      "icbhi-kaggle-v2.zip": "631ff3c4a6afb3fbe2e00f7f94bfe7ec549f519a32006c83509424b99d150005",
+      "official-split.txt": "5afa11096c3988d8aaefa5164c053c873f718e730fbb286d482f516b01f05c52"
+    },
+    "python": "3.13.13",
+    "system": "Darwin",
+    "architecture": "arm64",
+    "packages": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.10.0",
+      "torch": "2.16.0"
+    },
+    "device": "mps",
+    "torch_threads": 4,
+    "icbhi_event_manifest_sha256": "d960c80ebc4aecd6ffbad9c482477e13548b841f1e302d051561e0147bb7476d",
+    "hf_lung": {
+      "commit": "2a77d37230b1673d332645e6c6afeea29900bcf9",
+      "manifest_sha256": "7639e922b7a714c679eeb1f2354167b797db2f131cbdbb75c830c1732a7a6bc5"
+    },
+    "sprsound": {
+      "commit": "bca1e51422a42a042441010081519610ef3845d0",
+      "file_lists_sha256": {
+        "train": "e6cfba01a1414911ca2e03bf747895db0244dc12154e027a613a60cf117aa4a7",
+        "inter": "d79b4cc3cfd2bfe41cb63bc311bf0e5a5b58f5303f2070309fc620e047e32489"
+      },
+      "training_content_sha256": "b4b7d84bb2a59a18648d2a4f7ee80eec3b617ae2fb911ecb8cdcb87c804b7fb4"
+    }
+  },
+  "icbhi": {
+    "test": {
+      "recordings": 394,
+      "patients": 49,
+      "patients_with_wheeze": 26,
+      "cycles": 2873,
+      "positive_cycles": 606,
+      "prevalence": 0.2109293421510616,
+      "positives_from_five_largest_contributors": 309
+    },
+    "patient_overlap": 0,
+    "ranking": {
+      "sha256_float64_le": "b60e35fe33b7bfb80f73dbd0ab7a3022ffce7def7d8d2b83d0469ae142e95a97",
+      "percentiles": {
+        "5": -3.5089115095463357,
+        "50": -2.4901460867621896,
+        "95": 2.586319512404141,
+        "99": 4.682664294588681
+      },
+      "average_precision": 0.5089560643153851,
+      "roc_auc": 0.8272604057935569
+    },
+    "predictions_sha256": "56712e190fdb4e6905cdfa91a59646430cfe025ad85f6379056670a50e805609",
+    "previous_ranking": {
+      "sha256_float64_le": "dd8cc156c0242f8af1ca85f00d2f4a32b5d1bf5a81757dad59629b3c1a1df8d6",
+      "percentiles": {
+        "5": -3.4882620563608664,
+        "50": -2.333218684869099,
+        "95": 6.854778720208558,
+        "99": 9.359656659546928
+      },
+      "average_precision": 0.4395750203709694,
+      "roc_auc": 0.806001155916209
+    },
+    "always_negative": {
+      "precision": null,
+      "sensitivity": 0.0,
+      "specificity": 1.0,
+      "f1": 0.0,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.7890706578489384
+    },
+    "previous": {
+      "confusion": {
+        "tn": 1823,
+        "fp": 444,
+        "fn": 176,
+        "tp": 430
+      },
+      "metrics": {
+        "precision": 0.4919908466819222,
+        "sensitivity": 0.7095709570957096,
+        "specificity": 0.80414644905161,
+        "f1": 0.581081081081081,
+        "balanced_accuracy": 0.7568587030736598,
+        "accuracy": 0.784197702749739
+      },
+      "calls": 874,
+      "call_fraction": 0.3042116254785938,
+      "patients_with_calls": 26,
+      "patients_with_detections": 22,
+      "patients_with_false_alarms": 24,
+      "most_detections_on_one_patient": 64,
+      "nonempty_zero_false_alarms": false,
+      "precision_averages": {
+        "wheeze": 0.4919908466819222,
+        "no_wheeze": 0.9119559779889945,
+        "micro": 0.784197702749739,
+        "macro": 0.7019734123354584,
+        "weighted_by_support": 0.8233730091160095
+      },
+      "patients_with_wheeze_missed_entirely": 4,
+      "mean_patient_recall": 0.6364024820914244,
+      "patient_call_fraction": 0.5306122448979592,
+      "observations_per_patient_min_median_max": [
+        7.0,
+        46.0,
+        208.0
+      ],
+      "any_false_alarm_per_patient_upper_95": {
+        "all_patients": 0.6153099658152612,
+        "patients_with_calls": 0.9861579517873854
+      },
+      "bootstrap": {
+        "seed": 42,
+        "draws": 2000,
+        "draws_with_both_classes": 2000,
+        "draws_with_precision": 2000,
+        "percentile_95": {
+          "precision": [
+            0.3419455207530328,
+            0.6360308171433711
+          ],
+          "sensitivity": [
+            0.5966289923124275,
+            0.8111153289949385
+          ],
+          "specificity": [
+            0.6952263183326409,
+            0.8875969669711841
+          ],
+          "f1": [
+            0.44790951847275307,
+            0.6797474496444609
+          ],
+          "balanced_accuracy": [
+            0.6953061435722009,
+            0.8111058429089046
+          ],
+          "accuracy": [
+            0.7039812354930329,
+            0.8506408302825464
+          ]
+        },
+        "precision_interval_suppressed_at_boundary": false
+      }
+    },
+    "transfer_strict_gate": {
+      "confusion": {
+        "tn": 2175,
+        "fp": 92,
+        "fn": 562,
+        "tp": 44
+      },
+      "metrics": {
+        "precision": 0.3235294117647059,
+        "sensitivity": 0.07260726072607261,
+        "specificity": 0.9594177326863697,
+        "f1": 0.11859838274932614,
+        "balanced_accuracy": 0.5160124967062212,
+        "accuracy": 0.7723633832231117
+      },
+      "calls": 136,
+      "call_fraction": 0.047337278106508875,
+      "patients_with_calls": 12,
+      "patients_with_detections": 8,
+      "patients_with_false_alarms": 8,
+      "most_detections_on_one_patient": 18,
+      "nonempty_zero_false_alarms": false
+    },
+    "frozen_transfer_reference": {
+      "tp": 430,
+      "fp": 444,
+      "fn": 176,
+      "tn": 1823
+    },
+    "decisions": {
+      "primary": {
+        "confusion": {
+          "tn": 1857,
+          "fp": 410,
+          "fn": 182,
+          "tp": 424
+        },
+        "metrics": {
+          "precision": 0.5083932853717026,
+          "sensitivity": 0.6996699669966997,
+          "specificity": 0.8191442434936039,
+          "f1": 0.5888888888888889,
+          "balanced_accuracy": 0.7594071052451519,
+          "accuracy": 0.7939436129481379
+        },
+        "calls": 834,
+        "call_fraction": 0.29028889662373825,
+        "patients_with_calls": 26,
+        "patients_with_detections": 21,
+        "patients_with_false_alarms": 24,
+        "most_detections_on_one_patient": 62,
+        "nonempty_zero_false_alarms": false,
+        "precision_averages": {
+          "wheeze": 0.5083932853717026,
+          "no_wheeze": 0.9107405590975969,
+          "micro": 0.7939436129481379,
+          "macro": 0.7095669222346497,
+          "weighted_by_support": 0.8258737133343209
+        },
+        "patients_with_wheeze_missed_entirely": 5,
+        "mean_patient_recall": 0.5841674063943703,
+        "patient_call_fraction": 0.5306122448979592,
+        "observations_per_patient_min_median_max": [
+          7.0,
+          46.0,
+          208.0
+        ],
+        "any_false_alarm_per_patient_upper_95": {
+          "all_patients": 0.6153099658152612,
+          "patients_with_calls": 0.9861579517873854
+        },
+        "bootstrap": {
+          "seed": 42,
+          "draws": 2000,
+          "draws_with_both_classes": 2000,
+          "draws_with_precision": 2000,
+          "percentile_95": {
+            "precision": [
+              0.35665118905001947,
+              0.6466722589544918
+            ],
+            "sensitivity": [
+              0.5861166277444919,
+              0.8039635496001524
+            ],
+            "specificity": [
+              0.7211334050799802,
+              0.8953696304172426
+            ],
+            "f1": [
+              0.45516825845215675,
+              0.6845235760719293
+            ],
+            "balanced_accuracy": [
+              0.7008545384428366,
+              0.812427413148655
+            ],
+            "accuracy": [
+              0.720677639182332,
+              0.8552499720203147
+            ]
+          },
+          "precision_interval_suppressed_at_boundary": false,
+          "paired_change_95": {
+            "precision": [
+              0.004045946044041004,
+              0.02821487587286432
+            ],
+            "sensitivity": [
+              -0.021056180914714596,
+              0.0
+            ],
+            "specificity": [
+              0.003842537449172964,
+              0.03170954525957874
+            ],
+            "f1": [
+              -0.00236598943974438,
+              0.01898402508173157
+            ],
+            "balanced_accuracy": [
+              -0.004330489550745176,
+              0.010479156376601262
+            ],
+            "accuracy": [
+              0.0011916311081104469,
+              0.023232791440382792
+            ]
+          },
+          "draws_with_both_precisions": 2000
+        },
+        "changed_calls": {
+          "new_detections": 4,
+          "lost_detections": 10,
+          "new_false_alarms": 5,
+          "removed_false_alarms": 39
+        },
+        "change_from_reference": {
+          "precision": 0.016402438689780363,
+          "sensitivity": -0.00990099009900991,
+          "specificity": 0.014997794441993895,
+          "f1": 0.007807807807807876,
+          "balanced_accuracy": 0.0025484021714921035,
+          "accuracy": 0.009745910198398877
+        },
+        "by_device": {
+          "AKGC417L": {
+            "patients": 16,
+            "cycles": 1905,
+            "positive_cycles": 402,
+            "confusion": {
+              "tn": 1389,
+              "fp": 114,
+              "fn": 136,
+              "tp": 266
+            }
+          },
+          "Litt3200": {
+            "patients": 10,
+            "cycles": 474,
+            "positive_cycles": 117,
+            "confusion": {
+              "tn": 85,
+              "fp": 272,
+              "fn": 9,
+              "tp": 108
+            }
+          },
+          "Meditron": {
+            "patients": 24,
+            "cycles": 494,
+            "positive_cycles": 87,
+            "confusion": {
+              "tn": 383,
+              "fp": 24,
+              "fn": 37,
+              "tp": 50
+            }
+          }
+        },
+        "by_crackle": {
+          "absent": {
+            "patients": 49,
+            "cycles": 1989,
+            "positive_cycles": 400,
+            "confusion": {
+              "tn": 1223,
+              "fp": 366,
+              "fn": 119,
+              "tp": 281
+            }
+          },
+          "present": {
+            "patients": 31,
+            "cycles": 884,
+            "positive_cycles": 206,
+            "confusion": {
+              "tn": 634,
+              "fp": 44,
+              "fn": 63,
+              "tp": 143
+            }
+          }
+        },
+        "goal_vs_transfer": {
+          "precision_at_least_99_percent": false,
+          "higher_recall": false,
+          "higher_accuracy": true,
+          "all_three": false,
+          "precision_100_percent": false,
+          "all_three_at_99_percent": false
+        },
+        "goal_vs_transfer_rerun": {
+          "precision_at_least_99_percent": false,
+          "higher_recall": false,
+          "higher_accuracy": true,
+          "all_three": false,
+          "precision_100_percent": false,
+          "all_three_at_99_percent": false
+        },
+        "goal_vs_icbhi_only": {
+          "precision_at_least_99_percent": false,
+          "higher_recall": true,
+          "higher_accuracy": true,
+          "all_three": false,
+          "precision_100_percent": false,
+          "all_three_at_99_percent": false
+        }
+      },
+      "confirmed": {
+        "confusion": {
+          "tn": 2237,
+          "fp": 30,
+          "fn": 595,
+          "tp": 11
+        },
+        "metrics": {
+          "precision": 0.2682926829268293,
+          "sensitivity": 0.018151815181518153,
+          "specificity": 0.9867666519629467,
+          "f1": 0.03400309119010819,
+          "balanced_accuracy": 0.5024592335722324,
+          "accuracy": 0.782457361642882
+        },
+        "calls": 41,
+        "call_fraction": 0.01427079707622694,
+        "patients_with_calls": 10,
+        "patients_with_detections": 4,
+        "patients_with_false_alarms": 6,
+        "most_detections_on_one_patient": 7,
+        "nonempty_zero_false_alarms": false,
+        "precision_averages": {
+          "wheeze": 0.2682926829268293,
+          "no_wheeze": 0.7899011299435028,
+          "micro": 0.782457361642882,
+          "macro": 0.529096906435166,
+          "weighted_by_support": 0.6798786033538389
+        },
+        "patients_with_wheeze_missed_entirely": 22,
+        "mean_patient_recall": 0.008470420321921706,
+        "patient_call_fraction": 0.20408163265306123,
+        "observations_per_patient_min_median_max": [
+          7.0,
+          46.0,
+          208.0
+        ],
+        "any_false_alarm_per_patient_upper_95": {
+          "all_patients": 0.22744277094562745,
+          "patients_with_calls": 0.84997175919332
+        },
+        "bootstrap": {
+          "seed": 42,
+          "draws": 2000,
+          "draws_with_both_classes": 2000,
+          "draws_with_precision": 2000,
+          "percentile_95": {
+            "precision": [
+              0.023782467532467533,
+              0.6858128078817729
+            ],
+            "sensitivity": [
+              0.0019336812245969726,
+              0.03725103900748575
+            ],
+            "specificity": [
+              0.9711400432443835,
+              0.9971958204527323
+            ],
+            "f1": [
+              0.003590664272890485,
+              0.06961460520983014
+            ],
+            "balanced_accuracy": [
+              0.4912525399653092,
+              0.513544531995718
+            ],
+            "accuracy": [
+              0.704980543463923,
+              0.8527042883668299
+            ]
+          },
+          "precision_interval_suppressed_at_boundary": false,
+          "paired_change_95": {
+            "precision": [
+              -0.4458776205297854,
+              0.1253700858774563
+            ],
+            "sensitivity": [
+              -0.7981757962422931,
+              -0.5828318183776333
+            ],
+            "specificity": [
+              0.10542004278729997,
+              0.28098069691010613
+            ],
+            "f1": [
+              -0.6486496941449384,
+              -0.42269934172108087
+            ],
+            "balanced_accuracy": [
+              -0.30923929508525977,
+              -0.19642059350415744
+            ],
+            "accuracy": [
+              -0.08135448236579725,
+              0.08685559805962714
+            ]
+          },
+          "draws_with_both_precisions": 2000
+        },
+        "changed_calls": {
+          "new_detections": 0,
+          "lost_detections": 419,
+          "new_false_alarms": 0,
+          "removed_false_alarms": 414
+        },
+        "change_from_reference": {
+          "precision": -0.22369816375509294,
+          "sensitivity": -0.6914191419141914,
+          "specificity": 0.18262020291133663,
+          "f1": -0.5470779898909728,
+          "balanced_accuracy": -0.25439946950142733,
+          "accuracy": -0.0017403411068569463
+        },
+        "by_device": {
+          "AKGC417L": {
+            "patients": 16,
+            "cycles": 1905,
+            "positive_cycles": 402,
+            "confusion": {
+              "tn": 1503,
+              "fp": 0,
+              "fn": 393,
+              "tp": 9
+            }
+          },
+          "Litt3200": {
+            "patients": 10,
+            "cycles": 474,
+            "positive_cycles": 117,
+            "confusion": {
+              "tn": 327,
+              "fp": 30,
+              "fn": 115,
+              "tp": 2
+            }
+          },
+          "Meditron": {
+            "patients": 24,
+            "cycles": 494,
+            "positive_cycles": 87,
+            "confusion": {
+              "tn": 407,
+              "fp": 0,
+              "fn": 87,
+              "tp": 0
+            }
+          }
+        },
+        "by_crackle": {
+          "absent": {
+            "patients": 49,
+            "cycles": 1989,
+            "positive_cycles": 400,
+            "confusion": {
+              "tn": 1562,
+              "fp": 27,
+              "fn": 394,
+              "tp": 6
+            }
+          },
+          "present": {
+            "patients": 31,
+            "cycles": 884,
+            "positive_cycles": 206,
+            "confusion": {
+              "tn": 675,
+              "fp": 3,
+              "fn": 201,
+              "tp": 5
+            }
+          }
+        },
+        "goal_vs_transfer": {
+          "precision_at_least_99_percent": false,
+          "higher_recall": false,
+          "higher_accuracy": false,
+          "all_three": false,
+          "precision_100_percent": false,
+          "all_three_at_99_percent": false
+        },
+        "goal_vs_transfer_rerun": {
+          "precision_at_least_99_percent": false,
+          "higher_recall": false,
+          "higher_accuracy": false,
+          "all_three": false,
+          "precision_100_percent": false,
+          "all_three_at_99_percent": false
+        },
+        "goal_vs_icbhi_only": {
+          "precision_at_least_99_percent": false,
+          "higher_recall": false,
+          "higher_accuracy": true,
+          "all_three": false,
+          "precision_100_percent": false,
+          "all_three_at_99_percent": false
+        }
+      },
+      "strict": {
+        "confusion": {
+          "tn": 2239,
+          "fp": 28,
+          "fn": 596,
+          "tp": 10
+        },
+        "metrics": {
+          "precision": 0.2631578947368421,
+          "sensitivity": 0.0165016501650165,
+          "specificity": 0.9876488751654169,
+          "f1": 0.031055900621118012,
+          "balanced_accuracy": 0.5020752626652167,
+          "accuracy": 0.7828054298642534
+        },
+        "calls": 38,
+        "call_fraction": 0.013226592412112773,
+        "patients_with_calls": 10,
+        "patients_with_detections": 4,
+        "patients_with_false_alarms": 6,
+        "most_detections_on_one_patient": 7,
+        "nonempty_zero_false_alarms": false,
+        "precision_averages": {
+          "wheeze": 0.2631578947368421,
+          "no_wheeze": 0.7897707231040564,
+          "micro": 0.7828054298642534,
+          "macro": 0.5264643089204493,
+          "weighted_by_support": 0.67869262564825
+        },
+        "patients_with_wheeze_missed_entirely": 22,
+        "mean_patient_recall": 0.006446128823945996,
+        "patient_call_fraction": 0.20408163265306123,
+        "observations_per_patient_min_median_max": [
+          7.0,
+          46.0,
+          208.0
+        ],
+        "any_false_alarm_per_patient_upper_95": {
+          "all_patients": 0.22744277094562745,
+          "patients_with_calls": 0.84997175919332
+        },
+        "bootstrap": {
+          "seed": 42,
+          "draws": 2000,
+          "draws_with_both_classes": 2000,
+          "draws_with_precision": 2000,
+          "percentile_95": {
+            "precision": [
+              0.024375725900116146,
+              0.6947916666666647
+            ],
+            "sensitivity": [
+              0.0018012407425218814,
+              0.03503144862288134
+            ],
+            "specificity": [
+              0.9726371783944766,
+              0.9977680433616717
+            ],
+            "f1": [
+              0.003453934167461853,
+              0.06602881656160625
+            ],
+            "balanced_accuracy": [
+              0.4912502327809139,
+              0.5128397942890038
+            ],
+            "accuracy": [
+              0.7052110179902354,
+              0.8525246159768235
+            ]
+          },
+          "precision_interval_suppressed_at_boundary": false,
+          "paired_change_95": {
+            "precision": [
+              -0.44963097587441875,
+              0.1378902948455237
+            ],
+            "sensitivity": [
+              -0.8003377571069494,
+              -0.584092679127726
+            ],
+            "specificity": [
+              0.10602332094989969,
+              0.2819996872196593
+            ],
+            "f1": [
+              -0.6514436360281353,
+              -0.42632041430058387
+            ],
+            "balanced_accuracy": [
+              -0.3090103656641237,
+              -0.1968812320572852
+            ],
+            "accuracy": [
+              -0.07992275311353628,
+              0.0872896716148809
+            ]
+          },
+          "draws_with_both_precisions": 2000
+        },
+        "changed_calls": {
+          "new_detections": 0,
+          "lost_detections": 420,
+          "new_false_alarms": 0,
+          "removed_false_alarms": 416
+        },
+        "change_from_reference": {
+          "precision": -0.22883295194508013,
+          "sensitivity": -0.6930693069306931,
+          "specificity": 0.18350242611380685,
+          "f1": -0.5500251804599631,
+          "balanced_accuracy": -0.25478344040844303,
+          "accuracy": -0.0013922728854856015
+        },
+        "by_device": {
+          "AKGC417L": {
+            "patients": 16,
+            "cycles": 1905,
+            "positive_cycles": 402,
+            "confusion": {
+              "tn": 1503,
+              "fp": 0,
+              "fn": 393,
+              "tp": 9
+            }
+          },
+          "Litt3200": {
+            "patients": 10,
+            "cycles": 474,
+            "positive_cycles": 117,
+            "confusion": {
+              "tn": 329,
+              "fp": 28,
+              "fn": 116,
+              "tp": 1
+            }
+          },
+          "Meditron": {
+            "patients": 24,
+            "cycles": 494,
+            "positive_cycles": 87,
+            "confusion": {
+              "tn": 407,
+              "fp": 0,
+              "fn": 87,
+              "tp": 0
+            }
+          }
+        },
+        "by_crackle": {
+          "absent": {
+            "patients": 49,
+            "cycles": 1989,
+            "positive_cycles": 400,
+            "confusion": {
+              "tn": 1564,
+              "fp": 25,
+              "fn": 395,
+              "tp": 5
+            }
+          },
+          "present": {
+            "patients": 31,
+            "cycles": 884,
+            "positive_cycles": 206,
+            "confusion": {
+              "tn": 675,
+              "fp": 3,
+              "fn": 201,
+              "tp": 5
+            }
+          }
+        },
+        "goal_vs_transfer": {
+          "precision_at_least_99_percent": false,
+          "higher_recall": false,
+          "higher_accuracy": false,
+          "all_three": false,
+          "precision_100_percent": false,
+          "all_three_at_99_percent": false
+        },
+        "goal_vs_transfer_rerun": {
+          "precision_at_least_99_percent": false,
+          "higher_recall": false,
+          "higher_accuracy": false,
+          "all_three": false,
+          "precision_100_percent": false,
+          "all_three_at_99_percent": false
+        },
+        "goal_vs_icbhi_only": {
+          "precision_at_least_99_percent": false,
+          "higher_recall": false,
+          "higher_accuracy": true,
+          "all_three": false,
+          "precision_100_percent": false,
+          "all_three_at_99_percent": false
+        }
+      }
+    },
+    "previous_reproduced": true,
+    "precision_target": {
+      "deciding_rule": "strict",
+      "met": false
+    },
+    "goal": {
+      "deciding_rule": "primary",
+      "precision_at_least_99_percent": false,
+      "higher_recall": false,
+      "higher_accuracy": true,
+      "all_three": false,
+      "precision_100_percent": false,
+      "all_three_at_99_percent": false
+    },
+    "descriptive_ranking_limits": {
+      "most_true_positives_at_zero_fp": 1,
+      "max_recall_at_zero_fp": 0.0016501650165016502,
+      "most_true_positives_at_99_percent": 1,
+      "max_recall_at_99_percent": 0.0016501650165016502,
+      "highest_precision_with_both_improvements": 0.5070588235294118,
+      "counts_at_highest_precision": {
+        "tp": 431,
+        "fp": 419,
+        "tn": 1848,
+        "fn": 175
+      },
+      "any_point_meets_all_three": false,
+      "any_point_meets_all_three_at_99_percent": false
+    },
+    "descriptive_evidence_limits": {
+      "views": [
+        "primary",
+        "transfer",
+        "context",
+        "agreement",
+        "bounded_agreement"
+      ],
+      "tp_upper_bound_at_zero_fp": 13,
+      "tp_upper_bound_at_99_percent": 13,
+      "tp_upper_bound_by_fp_budget_from_zero": [
+        13,
+        16,
+        20,
+        24,
+        28,
+        31,
+        34
+      ],
+      "minimum_total_errors_lower_bound": 498,
+      "minimum_fp_for_higher_recall_lower_bound": 379,
+      "precision_upper_bound_with_both_improvements": 0.5320987654320988
+    },
+    "microphones": {
+      "primary": {
+        "unpaired": {
+          "groups": 1255,
+          "patients": 42,
+          "cycles": 1255,
+          "positive_cycles": 237,
+          "confusion": {
+            "calls": {
+              "tn": 700,
+              "fp": 318,
+              "fn": 71,
+              "tp": 166
+            }
+          }
+        },
+        "aligned_uniform": {
+          "groups": 201,
+          "patients": 15,
+          "cycles": 1053,
+          "positive_cycles": 110,
+          "confusion": {
+            "calls": {
+              "tn": 931,
+              "fp": 12,
+              "fn": 25,
+              "tp": 85
+            }
+          }
+        },
+        "aligned_mixed": {
+          "groups": 100,
+          "patients": 12,
+          "cycles": 565,
+          "positive_cycles": 259,
+          "confusion": {
+            "calls": {
+              "tn": 226,
+              "fp": 80,
+              "fn": 86,
+              "tp": 173
+            }
+          }
+        }
+      },
+      "confirmed": {
+        "unpaired": {
+          "groups": 1255,
+          "patients": 42,
+          "cycles": 1255,
+          "positive_cycles": 237,
+          "confusion": {
+            "calls": {
+              "tn": 988,
+              "fp": 30,
+              "fn": 235,
+              "tp": 2
+            }
+          }
+        },
+        "aligned_uniform": {
+          "groups": 201,
+          "patients": 15,
+          "cycles": 1053,
+          "positive_cycles": 110,
+          "confusion": {
+            "calls": {
+              "tn": 943,
+              "fp": 0,
+              "fn": 107,
+              "tp": 3
+            }
+          }
+        },
+        "aligned_mixed": {
+          "groups": 100,
+          "patients": 12,
+          "cycles": 565,
+          "positive_cycles": 259,
+          "confusion": {
+            "calls": {
+              "tn": 306,
+              "fp": 0,
+              "fn": 253,
+              "tp": 6
+            }
+          }
+        }
+      },
+      "strict": {
+        "unpaired": {
+          "groups": 1255,
+          "patients": 42,
+          "cycles": 1255,
+          "positive_cycles": 237,
+          "confusion": {
+            "calls": {
+              "tn": 990,
+              "fp": 28,
+              "fn": 236,
+              "tp": 1
+            }
+          }
+        },
+        "aligned_uniform": {
+          "groups": 201,
+          "patients": 15,
+          "cycles": 1053,
+          "positive_cycles": 110,
+          "confusion": {
+            "calls": {
+              "tn": 943,
+              "fp": 0,
+              "fn": 107,
+              "tp": 3
+            }
+          }
+        },
+        "aligned_mixed": {
+          "groups": 100,
+          "patients": 12,
+          "cycles": 565,
+          "positive_cycles": 259,
+          "confusion": {
+            "calls": {
+              "tn": 306,
+              "fp": 0,
+              "fn": 253,
+              "tp": 6
+            }
+          }
+        }
+      }
+    }
+  },
+  "sprsound": {
+    "test": {
+      "recordings": 355,
+      "recordings_with_events": 347,
+      "patients_with_events": 41,
+      "patients_with_wheeze": 13,
+      "events": 1429,
+      "positive_events": 306,
+      "prevalence": 0.21413575927221834
+    },
+    "content_sha256": "2daa9c3937bce642ae9ba4d750db52394ae8626fb2e5ff355472296322b7419d",
+    "patient_overlap": 0,
+    "ranking": {
+      "sha256_float64_le": "6b13cca3ac5d0c1de0dc6e30f129a5f4c5064870d472860c8f93747ac3ef7277",
+      "percentiles": {
+        "5": -4.33764544942013,
+        "50": -3.7816248905927745,
+        "95": 2.1220593984813205,
+        "99": 3.4472266469541224
+      },
+      "average_precision": 0.8088796373335471,
+      "roc_auc": 0.9094250344839627
+    },
+    "predictions_sha256": "889c1e06659c42e8953e5b798fc6c913c3ffdc46774269c318182655c609425f",
+    "decisions": {
+      "primary": {
+        "confusion": {
+          "tn": 1086,
+          "fp": 37,
+          "fn": 83,
+          "tp": 223
+        },
+        "metrics": {
+          "precision": 0.8576923076923076,
+          "sensitivity": 0.7287581699346405,
+          "specificity": 0.9670525378450578,
+          "f1": 0.7879858657243817,
+          "balanced_accuracy": 0.8479053538898491,
+          "accuracy": 0.9160251924422673
+        },
+        "calls": 260,
+        "call_fraction": 0.1819454163750875,
+        "patients_with_calls": 23,
+        "patients_with_detections": 13,
+        "patients_with_false_alarms": 19,
+        "most_detections_on_one_patient": 78,
+        "nonempty_zero_false_alarms": false,
+        "precision_averages": {
+          "wheeze": 0.8576923076923076,
+          "no_wheeze": 0.9289991445680068,
+          "micro": 0.9160251924422673,
+          "macro": 0.8933457261301572,
+          "weighted_by_support": 0.9137298009123287
+        },
+        "patients_with_wheeze_missed_entirely": 0,
+        "mean_patient_recall": 0.8389151774165765,
+        "patient_call_fraction": 0.5609756097560976,
+        "observations_per_patient_min_median_max": [
+          1.0,
+          26.0,
+          196.0
+        ],
+        "any_false_alarm_per_patient_upper_95": {
+          "all_patients": 0.6023017079074977,
+          "patients_with_calls": 0.9383244825789047
+        },
+        "bootstrap": {
+          "seed": 42,
+          "draws": 2000,
+          "draws_with_both_classes": 2000,
+          "draws_with_precision": 2000,
+          "percentile_95": {
+            "precision": [
+              0.6593087557603686,
+              0.9259284627092846
+            ],
+            "sensitivity": [
+              0.4528565747613998,
+              0.9000165562913907
+            ],
+            "specificity": [
+              0.9527659033870534,
+              0.9784616104868914
+            ],
+            "f1": [
+              0.5528552203837767,
+              0.8881422690353447
+            ],
+            "balanced_accuracy": [
+              0.7094957589001095,
+              0.9347625129734783
+            ],
+            "accuracy": [
+              0.8470636343017628,
+              0.9623514542096524
+            ]
+          },
+          "precision_interval_suppressed_at_boundary": false
+        },
+        "by_event_type": {
+          "Coarse Crackle": {
+            "events": 3,
+            "calls": 0
+          },
+          "Fine Crackle": {
+            "events": 80,
+            "calls": 6
+          },
+          "Normal": {
+            "events": 1040,
+            "calls": 31
+          },
+          "Wheeze": {
+            "events": 305,
+            "calls": 222
+          },
+          "Wheeze+Crackle": {
+            "events": 1,
+            "calls": 1
+          }
+        }
+      },
+      "strict": {
+        "confusion": {
+          "tn": 1123,
+          "fp": 0,
+          "fn": 304,
+          "tp": 2
+        },
+        "metrics": {
+          "precision": 1.0,
+          "sensitivity": 0.006535947712418301,
+          "specificity": 1.0,
+          "f1": 0.012987012987012988,
+          "balanced_accuracy": 0.5032679738562091,
+          "accuracy": 0.7872638208537439
+        },
+        "calls": 2,
+        "call_fraction": 0.0013995801259622112,
+        "patients_with_calls": 2,
+        "patients_with_detections": 2,
+        "patients_with_false_alarms": 0,
+        "most_detections_on_one_patient": 1,
+        "nonempty_zero_false_alarms": true,
+        "precision_averages": {
+          "wheeze": 1.0,
+          "no_wheeze": 0.7869656622284513,
+          "micro": 0.7872638208537439,
+          "macro": 0.8934828311142257,
+          "weighted_by_support": 0.8325839318982162
+        },
+        "patients_with_wheeze_missed_entirely": 11,
+        "mean_patient_recall": 0.013714967203339295,
+        "patient_call_fraction": 0.04878048780487805,
+        "observations_per_patient_min_median_max": [
+          1.0,
+          26.0,
+          196.0
+        ],
+        "any_false_alarm_per_patient_upper_95": {
+          "all_patients": 0.07046111727016405,
+          "patients_with_calls": 0.776393202250021
+        },
+        "bootstrap": {
+          "seed": 42,
+          "draws": 2000,
+          "draws_with_both_classes": 2000,
+          "draws_with_precision": 1730,
+          "percentile_95": {
+            "precision": null,
+            "sensitivity": [
+              0.0,
+              0.019111342479176858
+            ],
+            "specificity": [
+              1.0,
+              1.0
+            ],
+            "f1": [
+              0.0,
+              0.037505896226415064
+            ],
+            "balanced_accuracy": [
+              0.5,
+              0.5095556712395884
+            ],
+            "accuracy": [
+              0.6766091092341779,
+              0.9157279983943434
+            ]
+          },
+          "precision_interval_suppressed_at_boundary": true
+        },
+        "by_event_type": {
+          "Coarse Crackle": {
+            "events": 3,
+            "calls": 0
+          },
+          "Fine Crackle": {
+            "events": 80,
+            "calls": 0
+          },
+          "Normal": {
+            "events": 1040,
+            "calls": 0
+          },
+          "Wheeze": {
+            "events": 305,
+            "calls": 2
+          },
+          "Wheeze+Crackle": {
+            "events": 1,
+            "calls": 0
+          }
+        }
+      }
+    }
+  },
+  "synthetic_interference": {
+    "seed": 21122026,
+    "sessions": 6,
+    "cycles_per_session": 5,
+    "conditions": [
+      {
+        "condition": "clean",
+        "level_db": null,
+        "single": {
+          "inputs": 30,
+          "calls": {
+            "transfer": 0,
+            "primary": 0,
+            "confirmed": 0,
+            "strict": 0
+          }
+        },
+        "paired": {
+          "inputs": 60,
+          "calls": {
+            "transfer": 0,
+            "primary": 0,
+            "confirmed": 0,
+            "strict": 0
+          }
+        }
+      },
+      {
+        "condition": "breath",
+        "level_db": -6,
+        "single": {
+          "inputs": 30,
+          "calls": {
+            "transfer": 0,
+            "primary": 0,
+            "confirmed": 0,
+            "strict": 0
+          }
+        },
+        "paired": {
+          "inputs": 60,
+          "calls": {
+            "transfer": 0,
+            "primary": 0,
+            "confirmed": 0,
+            "strict": 0
+          }
+        }
+      },
+      {
+        "condition": "breath",
+        "level_db": 0,
+        "single": {
+          "inputs": 30,
+          "calls": {
+            "transfer": 0,
+            "primary": 0,
+            "confirmed": 0,
+            "strict": 0
+          }
+        },
+        "paired": {
+          "inputs": 60,
+          "calls": {
+            "transfer": 0,
+            "primary": 0,
+            "confirmed": 0,
+            "strict": 0
+          }
+        }
+      },
+      {
+        "condition": "fan",
+        "level_db": -6,
+        "single": {
+          "inputs": 30,
+          "calls": {
+            "transfer": 0,
+            "primary": 14,
+            "confirmed": 0,
+            "strict": 0
+          }
+        },
+        "paired": {
+          "inputs": 60,
+          "calls": {
+            "transfer": 8,
+            "primary": 27,
+            "confirmed": 0,
+            "strict": 0
+          }
+        }
+      },
+      {
+        "condition": "fan",
+        "level_db": 0,
+        "single": {
+          "inputs": 30,
+          "calls": {
+            "transfer": 7,
+            "primary": 30,
+            "confirmed": 0,
+            "strict": 0
+          }
+        },
+        "paired": {
+          "inputs": 60,
+          "calls": {
+            "transfer": 15,
+            "primary": 60,
+            "confirmed": 0,
+            "strict": 0
+          }
+        }
+      },
+      {
+        "condition": "voice",
+        "level_db": -6,
+        "single": {
+          "inputs": 30,
+          "calls": {
+            "transfer": 5,
+            "primary": 5,
+            "confirmed": 0,
+            "strict": 0
+          }
+        },
+        "paired": {
+          "inputs": 60,
+          "calls": {
+            "transfer": 21,
+            "primary": 20,
+            "confirmed": 0,
+            "strict": 0
+          }
+        }
+      },
+      {
+        "condition": "voice",
+        "level_db": 0,
+        "single": {
+          "inputs": 30,
+          "calls": {
+            "transfer": 22,
+            "primary": 27,
+            "confirmed": 0,
+            "strict": 0
+          }
+        },
+        "paired": {
+          "inputs": 60,
+          "calls": {
+            "transfer": 37,
+            "primary": 45,
+            "confirmed": 0,
+            "strict": 0
+          }
+        }
+      },
+      {
+        "condition": "drift",
+        "level_db": -6,
+        "single": {
+          "inputs": 30,
+          "calls": {
+            "transfer": 12,
+            "primary": 22,
+            "confirmed": 0,
+            "strict": 0
+          }
+        },
+        "paired": {
+          "inputs": 60,
+          "calls": {
+            "transfer": 30,
+            "primary": 39,
+            "confirmed": 0,
+            "strict": 0
+          }
+        }
+      },
+      {
+        "condition": "drift",
+        "level_db": 0,
+        "single": {
+          "inputs": 30,
+          "calls": {
+            "transfer": 30,
+            "primary": 30,
+            "confirmed": 0,
+            "strict": 0
+          }
+        },
+        "paired": {
+          "inputs": 60,
+          "calls": {
+            "transfer": 60,
+            "primary": 60,
+            "confirmed": 22,
+            "strict": 1
+          }
+        }
+      }
+    ]
+  }
+}

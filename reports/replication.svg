@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 638" role="img" aria-labelledby="title description" font-family="Arial, Helvetica, sans-serif">
+<title id="title">SPRSound 2023–2025</title>
+<desc id="description">SPRSound 2023–2025. 14,104 events · 571 children · 810 annotated wheezes. Ordinary rule changes are challenger minus reference in percentage points, with paired 95% intervals from resampling children within years. Combined, 810 wheezes. Recall +5.2  [−0.7, +11.2]. Accuracy +2.7  [+1.5, +3.8]. New strict rule. 10 of 10 calls correct, 800 missed. 2023, 196 wheezes. Recall +15.8  [+3.9, +28.7]. Accuracy +4.0  [+2.0, +6.2]. New strict rule. 8 of 8 calls correct, 188 missed. 2024, 147 wheezes. Recall −0.7  [−5.4, +4.7]. Accuracy +5.2  [+3.9, +6.3]. New strict rule. 2 of 2 calls correct, 145 missed. 2025, 467 wheezes. Recall +2.6  [−6.4, +9.5]. Accuracy −3.0  [−6.2, 0]. New strict rule. No calls, precision undefined, 467 missed.</desc>
+<rect x="1" y="1" width="1038" height="636" rx="16" fill="white" stroke="#d6e1e5"/>
+<text x="28" y="44" font-size="30" font-weight="700" fill="#102d3d" text-anchor="start">SPRSound 2023–2025</text>
+<text x="1012" y="42" font-size="16" font-weight="700" fill="#42566a" text-anchor="end">RESEARCH ONLY</text>
+<text x="28" y="74" font-size="19" font-weight="400" fill="#42566a" text-anchor="start">14,104 events · 571 children · 810 annotated wheezes</text>
+<rect x="2" y="94" width="1036" height="57" fill="#edf4f5"/>
+<text x="28" y="119" font-size="18" font-weight="700" fill="#102d3d" text-anchor="start">Release</text>
+<text x="28" y="141" font-size="16" font-weight="400" fill="#42566a" text-anchor="start">Wheezes</text>
+<text x="920" y="119" font-size="18" font-weight="700" fill="#102d3d" text-anchor="middle">New strict rule</text>
+<text x="920" y="141" font-size="16" font-weight="400" fill="#42566a" text-anchor="middle">Correct / calls</text>
+<text x="332" y="119" font-size="18" font-weight="700" fill="#102d3d" text-anchor="middle">Recall change</text>
+<text x="208" y="141" font-size="15" font-weight="400" fill="#42566a" text-anchor="middle">−30</text>
+<text x="332" y="141" font-size="15" font-weight="400" fill="#42566a" text-anchor="middle">0</text>
+<text x="456" y="141" font-size="15" font-weight="400" fill="#42566a" text-anchor="middle">+30</text>
+<text x="649" y="119" font-size="18" font-weight="700" fill="#102d3d" text-anchor="middle">Accuracy change</text>
+<text x="525" y="141" font-size="15" font-weight="400" fill="#42566a" text-anchor="middle">−10</text>
+<text x="649" y="141" font-size="15" font-weight="400" fill="#42566a" text-anchor="middle">0</text>
+<text x="773" y="141" font-size="15" font-weight="400" fill="#42566a" text-anchor="middle">+10</text>
+<rect x="2" y="151" width="1036" height="92" fill="#f3f9fa"/>
+<text x="28" y="191" font-size="21" font-weight="700" fill="#102d3d" text-anchor="start">Combined</text>
+<text x="28" y="218" font-size="18" font-weight="400" fill="#42566a" text-anchor="start">810</text>
+<path d="M28 243H1012" stroke="#d6e1e5"/>
+<path d="M208 183h248" stroke="#d6e1e5" stroke-width="2"/>
+<path d="M332 160v46" stroke="#839aa7" stroke-dasharray="4 3"/>
+<path d="M329.10 183H378.15" stroke="#006c68" stroke-width="4"/>
+<path d="M329.10 176v14M378.15 176v14" stroke="#006c68" stroke-width="2"/>
+<circle cx="353.43" cy="183" r="7" fill="#006c68" stroke="white" stroke-width="1.5"/>
+<text x="332" y="225" font-size="18" font-weight="700" fill="#102d3d" text-anchor="middle">+5.2  [−0.7, +11.2]</text>
+<path d="M525 183h248" stroke="#d6e1e5" stroke-width="2"/>
+<path d="M649 160v46" stroke="#839aa7" stroke-dasharray="4 3"/>
+<path d="M667.59 183H696.62" stroke="#006c68" stroke-width="4"/>
+<path d="M667.59 176v14M696.62 176v14" stroke="#006c68" stroke-width="2"/>
+<circle cx="682.15" cy="183" r="7" fill="#006c68" stroke="white" stroke-width="1.5"/>
+<text x="649" y="225" font-size="18" font-weight="700" fill="#102d3d" text-anchor="middle">+2.7  [+1.5, +3.8]</text>
+<text x="920" y="191" font-size="21" font-weight="700" fill="#102d3d" text-anchor="middle">10 / 10</text>
+<text x="920" y="218" font-size="17" font-weight="400" fill="#42566a" text-anchor="middle">800 missed</text>
+<text x="28" y="283" font-size="21" font-weight="700" fill="#102d3d" text-anchor="start">2023</text>
+<text x="28" y="310" font-size="18" font-weight="400" fill="#42566a" text-anchor="start">196</text>
+<path d="M28 335H1012" stroke="#d6e1e5"/>
+<path d="M208 275h248" stroke="#d6e1e5" stroke-width="2"/>
+<path d="M332 252v46" stroke="#839aa7" stroke-dasharray="4 3"/>
+<path d="M348.27 275H450.79" stroke="#006c68" stroke-width="4"/>
+<path d="M348.27 268v14M450.79 268v14" stroke="#006c68" stroke-width="2"/>
+<circle cx="397.37" cy="275" r="7" fill="#006c68" stroke="white" stroke-width="1.5"/>
+<text x="332" y="317" font-size="18" font-weight="400" fill="#102d3d" text-anchor="middle">+15.8  [+3.9, +28.7]</text>
+<path d="M525 275h248" stroke="#d6e1e5" stroke-width="2"/>
+<path d="M649 252v46" stroke="#839aa7" stroke-dasharray="4 3"/>
+<path d="M674.41 275H725.82" stroke="#006c68" stroke-width="4"/>
+<path d="M674.41 268v14M725.82 268v14" stroke="#006c68" stroke-width="2"/>
+<circle cx="699.16" cy="275" r="7" fill="#006c68" stroke="white" stroke-width="1.5"/>
+<text x="649" y="317" font-size="18" font-weight="400" fill="#102d3d" text-anchor="middle">+4.0  [+2.0, +6.2]</text>
+<text x="920" y="283" font-size="21" font-weight="700" fill="#102d3d" text-anchor="middle">8 / 8</text>
+<text x="920" y="310" font-size="17" font-weight="400" fill="#42566a" text-anchor="middle">188 missed</text>
+<text x="28" y="375" font-size="21" font-weight="700" fill="#102d3d" text-anchor="start">2024</text>
+<text x="28" y="402" font-size="18" font-weight="400" fill="#42566a" text-anchor="start">147</text>
+<path d="M28 427H1012" stroke="#d6e1e5"/>
+<path d="M208 367h248" stroke="#d6e1e5" stroke-width="2"/>
+<path d="M332 344v46" stroke="#839aa7" stroke-dasharray="4 3"/>
+<path d="M309.78 367H351.31" stroke="#b54c18" stroke-width="4"/>
+<path d="M309.78 360v14M351.31 360v14" stroke="#b54c18" stroke-width="2"/>
+<circle cx="329.19" cy="367" r="7" fill="#b54c18" stroke="white" stroke-width="1.5"/>
+<text x="332" y="409" font-size="18" font-weight="400" fill="#102d3d" text-anchor="middle">−0.7  [−5.4, +4.7]</text>
+<path d="M525 367h248" stroke="#d6e1e5" stroke-width="2"/>
+<path d="M649 344v46" stroke="#839aa7" stroke-dasharray="4 3"/>
+<path d="M697.77 367H727.58" stroke="#006c68" stroke-width="4"/>
+<path d="M697.77 360v14M727.58 360v14" stroke="#006c68" stroke-width="2"/>
+<circle cx="713.04" cy="367" r="7" fill="#006c68" stroke="white" stroke-width="1.5"/>
+<text x="649" y="409" font-size="18" font-weight="400" fill="#102d3d" text-anchor="middle">+5.2  [+3.9, +6.3]</text>
+<text x="920" y="375" font-size="21" font-weight="700" fill="#102d3d" text-anchor="middle">2 / 2</text>
+<text x="920" y="402" font-size="17" font-weight="400" fill="#42566a" text-anchor="middle">145 missed</text>
+<text x="28" y="467" font-size="21" font-weight="700" fill="#102d3d" text-anchor="start">2025</text>
+<text x="28" y="494" font-size="18" font-weight="400" fill="#42566a" text-anchor="start">467</text>
+<path d="M28 519H1012" stroke="#d6e1e5"/>
+<path d="M208 459h248" stroke="#d6e1e5" stroke-width="2"/>
+<path d="M332 436v46" stroke="#839aa7" stroke-dasharray="4 3"/>
+<path d="M305.73 459H371.19" stroke="#006c68" stroke-width="4"/>
+<path d="M305.73 452v14M371.19 452v14" stroke="#006c68" stroke-width="2"/>
+<circle cx="342.62" cy="459" r="7" fill="#006c68" stroke="white" stroke-width="1.5"/>
+<text x="332" y="501" font-size="18" font-weight="400" fill="#102d3d" text-anchor="middle">+2.6  [−6.4, +9.5]</text>
+<path d="M525 459h248" stroke="#d6e1e5" stroke-width="2"/>
+<path d="M649 436v46" stroke="#839aa7" stroke-dasharray="4 3"/>
+<path d="M571.60 459H649.00" stroke="#b54c18" stroke-width="4"/>
+<path d="M571.60 452v14M649.00 452v14" stroke="#b54c18" stroke-width="2"/>
+<circle cx="612.21" cy="459" r="7" fill="#b54c18" stroke="white" stroke-width="1.5"/>
+<text x="649" y="501" font-size="18" font-weight="400" fill="#102d3d" text-anchor="middle">−3.0  [−6.2, 0]</text>
+<text x="920" y="467" font-size="21" font-weight="700" fill="#102d3d" text-anchor="middle">No calls</text>
+<text x="920" y="494" font-size="17" font-weight="400" fill="#42566a" text-anchor="middle">467 missed</text>
+<text x="28" y="553" font-size="19" font-weight="700" fill="#102d3d" text-anchor="start">Dots show the new ordinary rule minus the 2022 rule in percentage points.</text>
+<text x="28" y="581" font-size="18" font-weight="400" fill="#42566a" text-anchor="start">Lines show paired 95% intervals from resampling children within each year. Scales differ.</text>
+<text x="28" y="609" font-size="18" font-weight="400" fill="#42566a" text-anchor="start">The last column counts calls from a separate strict cutoff. Every missed wheeze still counts.</text>
+</svg>

@@ -1,0 +1,163 @@
+{
+  "acquisition_metadata_sha256": "2bd8f48f3462b7d00a1d6080b3aeb207979005abe1565d12cff5468efa38f94c",
+  "criteria": {
+    "minimum_event_logit": 2.0,
+    "minimum_grouped_fold_accuracy": 0.75,
+    "minimum_grouped_fold_recall": 0.6,
+    "minimum_mean_patient_recall": 0.6,
+    "minimum_phase_support": 0.6,
+    "minimum_pooled_accuracy": 0.78,
+    "minimum_pooled_recall": 0.8,
+    "primary_objective": "maximize the worst gain in detections or correct cycles vs transfer",
+    "steady_phase_resultant": 0.97
+  },
+  "hf_lung": {
+    "ambiguous_fit_windows_skipped": 80,
+    "fit_date_groups": 95,
+    "fit_recordings": 2777,
+    "positive_windows": 2834,
+    "reserved_date_groups": 23,
+    "reserved_recordings": 477,
+    "training_windows": 16582
+  },
+  "icbhi_cutoffs": {
+    "phase": 0.6,
+    "primary": -1.5396946646350669,
+    "transfer_high": 4.317373986020458,
+    "transfer_primary": -1.5041120887644424,
+    "transfer_strict": 7.1091381498450925
+  },
+  "icbhi_train": {
+    "cycles": 4025,
+    "patients": 77,
+    "patients_with_wheeze": 38,
+    "positive_cycles": 786,
+    "positives_from_five_largest_contributors": 410,
+    "prevalence": 0.19527950310559006,
+    "recordings": 526
+  },
+  "protocol": "docs/confirmation-plan.md",
+  "provenance": {
+    "architecture": "arm64",
+    "dataset": "ICBHI 2017 Respiratory Sound Database",
+    "device": "mps",
+    "hf_lung": {
+      "commit": "2a77d37230b1673d332645e6c6afeea29900bcf9",
+      "manifest_sha256": "7639e922b7a714c679eeb1f2354167b797db2f131cbdbb75c830c1732a7a6bc5"
+    },
+    "icbhi_event_manifest_sha256": "d960c80ebc4aecd6ffbad9c482477e13548b841f1e302d051561e0147bb7476d",
+    "inputs_sha256": {
+      "icbhi-kaggle-v2.zip": "631ff3c4a6afb3fbe2e00f7f94bfe7ec549f519a32006c83509424b99d150005",
+      "official-split.txt": "5afa11096c3988d8aaefa5164c053c873f718e730fbb286d482f516b01f05c52"
+    },
+    "packages": {
+      "numpy": "2.5.5",
+      "scikit-learn": "1.10.0",
+      "scipy": "1.18.1",
+      "torch": "2.16.0"
+    },
+    "python": "3.13.13",
+    "sprsound": {
+      "commit": "bca1e51422a42a042441010081519610ef3845d0",
+      "file_lists_sha256": {
+        "inter": "d79b4cc3cfd2bfe41cb63bc311bf0e5a5b58f5303f2070309fc620e047e32489",
+        "train": "e6cfba01a1414911ca2e03bf747895db0244dc12154e027a613a60cf117aa4a7"
+      },
+      "training_content_sha256": "b4b7d84bb2a59a18648d2a4f7ee80eec3b617ae2fb911ecb8cdcb87c804b7fb4"
+    },
+    "system": "Darwin",
+    "torch_threads": 4
+  },
+  "sources_sha256": {
+    "docs/confirmation-plan.md": "653d92f8e202d8139454aad9ce0bf0d71a36a2606f167ec6a1a9f700f5c4d382",
+    "examples/audit_sources.py": "a3ab88caa373280e46afad2444f2b8f27785c46380e966b80392845006f3d83d",
+    "examples/audit_transfer.py": "c5923be29b76748d0afd745e2492f070cfae245598118ca0a4decded310ede7e",
+    "examples/freeze_plan.py": "39b799ba9fe4407ca532f1be2b3c329c98fda00e5efadc8389f52b89c7294557",
+    "requirements.txt": "5257535cdcdeb4e1fead49d4a93231e3b645b5004ffe608bab69e1f5e5242d23",
+    "wheeze/__init__.py": "d3f55cdbf5877b6e9545b48936524e04ed95d98e4e25687ad04ff8f8c8fd1d0f",
+    "wheeze/__main__.py": "c9f870915997b0fed1368b7d414c19ea304e8d0a4eaad22e25a4faa39c7763a4",
+    "wheeze/assessment.py": "8541323ac51da4c385182eda29e7286bce5042ac5ee2c52837704d188a01d0e4",
+    "wheeze/auxiliary.py": "610e7b08fad855a47d2a9243bc3742f9d2f6797a10c673bcd4f2bf9602ad549c",
+    "wheeze/background.py": "0f748191e3f70b75bed9210988c09f524ef265dc156a0b0fbd283bf7258b5317",
+    "wheeze/calibration.py": "c6ee971dc07d926680b3c29df22631c32797b38eb573fdfece859706d46ca7a4",
+    "wheeze/cli.py": "5e7c6a68d76b398070bc91b03a6c2ea9a175f4fc1d4f4d5c70a1182b68dbfd08",
+    "wheeze/confirm.py": "03cd14183c97e9ff3370c347a67a8315955b6855b782e28e8b807186f7ed6e7e",
+    "wheeze/confirm_stress.py": "871ada2834e535e6acd6bf9b1460fbc97b28bfe186bf1755e1d7e33f92b20fa3",
+    "wheeze/confirm_validation.py": "0bc1b3d55824fbabfa933d4b67052d83db33b25e835320a4b00455bfec6a47d9",
+    "wheeze/confirmation.py": "d3264f7773a19507126fba21ab35925ff002ecb712263e8ae3389b040b7fc15c",
+    "wheeze/confirmation_figure.py": "9f436dd3ecbe4dcdb0985c78a1c0806da9bbdfb0bc16a7096885bd0941b320d9",
+    "wheeze/context.py": "149ae701eede01edcf948da3cda5fbfae4968bba7093edc8180106117c6cb758",
+    "wheeze/data.py": "316e6a3f57d6d5c77611f67ec49a1e2f661b64ad1159795b22b7fd5b6d993287",
+    "wheeze/detector.py": "7581cc223af0745286affa01a41c6102ad9a9b7cd559fb06156080e2940bf7d3",
+    "wheeze/development.py": "297b55e4505400acb0f9e521bcbc52dcfee4ec2edc0f38920a939381404b1825",
+    "wheeze/event_images.py": "0ebc20d2bc6a97b8ed8860b4bab167578e455921c7fa3f517b7cb7290eead7c1",
+    "wheeze/events.py": "181fb6f8ac92b690c5b0e1bdc4c1ffbae71c204879e1d8de0ce9c19caab4ca39",
+    "wheeze/evidence.py": "7807f379ac5ea9689842031cfb6bb2fd95c2a9430c721778cf6e85a8dd2914c4",
+    "wheeze/experiment.py": "102cc520c837f91bd21af5ba08d9e12cbba4ea170e24c6816d6572ac45f3b87a",
+    "wheeze/features.py": "bc5294b8dd446b1d7dce7ceae668401f4ff5591e2a0b6d4ec251f8425221f673",
+    "wheeze/fetch.py": "27ad100b11d4a038cd165a824895b9aa9a32fe83d4175bccc1fa3a1bd213b2d0",
+    "wheeze/fetch_hf.py": "bea6f3a7f339956206364bafc3d88b93308b2b901b1fa1837fb6295a269c97cd",
+    "wheeze/fetch_spr.py": "b2bc579d0fc99e53a8d23cca9007276ae0a001526bbe098d8cc28e5aaa80d274",
+    "wheeze/figure.py": "e9d66bb66cbebd72f9ab4d6577c7a9ee02bd5219ba87f09a65944e1d1746ac4b",
+    "wheeze/goal.py": "4819ec58ef2048189fafdf628bf163c10643f4c01598321cb63efabdf209c42a",
+    "wheeze/interference.py": "826ef5b3d1d06dbc4277a069a19a0570d37c2da4be9728ca1a02d6ed31f89e5b",
+    "wheeze/joint.py": "27d9f07c857467d4f2e774a67f7ba0dc5209d6c52d408bff3558c37d8c92ce4e",
+    "wheeze/metrics.py": "076d25ea03c300a7ea5f3dc3a56d49d9a10abb84b2875d883d11786fa3938fb9",
+    "wheeze/model.py": "b153b9228878c72f60ac169cbe38fcf1d4762259cead3023fab3e9a94107bce6",
+    "wheeze/network.py": "4d29eb27f6c1e8345a2bac677aacd13b08c8194af3fe9adbaff9d146924ebad7",
+    "wheeze/operating.py": "aca1378558b664ea0b30b49d94cdf25bd0d90fd102a8db5acc11162044a7158e",
+    "wheeze/ordering.py": "9d909e9cfbfbb6556cdd3381b9eea68418170722c60222d01e8ac972643d8c8e",
+    "wheeze/periodicity.py": "acaac38c1a25f92701514444c55d26b439d2fc113d385e2724c817b1f76b154c",
+    "wheeze/phase.py": "df867f21b5b45cce9a004b010777a8dcdad329d1227a45f6f4fa5fe7eabf9239",
+    "wheeze/protocol.py": "15460c879adc3dcc8dda80c593e3f0bd2b3f29c2fe4b69f0a9271451044d61f2",
+    "wheeze/spectrogram.py": "eb17bd43a486257c3f0e65575900fa58037a6d0f5c036b9c5cf8c7911171ec94",
+    "wheeze/spr.py": "db6ad834290541cd194c1792dd3c3af2db1043e815ab5b7e9dd4091d7ae324b3",
+    "wheeze/temporal.py": "70177123706f4aa1ee25d752647272e07b4889d9585b34f43bac4e830e9236eb",
+    "wheeze/time_validation.py": "709de142dd32d0b066ecb01b4d5097c1c1fbc1f2d345f638ad53e27fbd78217c",
+    "wheeze/timing.py": "b2a4e94d13d529eba664e10da84495b3b2e670a04137645968f51748c572bd9d",
+    "wheeze/transfer.py": "7aedfca0996feb2cc2a8c4dfca526fb4d0b0ed68ef7315f3dd10913415c0ec69",
+    "wheeze/transfer_validation.py": "b4d39bd4b7cc3a5966d1fb198d99203a58baf7bc9c5079c88ba50d6306554bc9",
+    "wheeze/validation.py": "b838aabb1c1802676d39f9685da635edc97356ef92e43e98f0f475d5ee825da4"
+  },
+  "split": {
+    "final_shared_patients": 0,
+    "original_shared_patients": 2,
+    "recordings_moved_to_test": 13,
+    "rule": "all recordings of any patient with a test recording go to test",
+    "shared_wav_size_crc32_pairs": 0,
+    "test_recordings": 394,
+    "train_recordings": 526
+  },
+  "sprsound_cutoffs": {
+    "primary": -1.18169656016044,
+    "strict": 4.546023897457831
+  },
+  "sprsound_for_icbhi_reference": {
+    "events": 5595,
+    "patients_with_events": 203,
+    "positive_events": 392
+  },
+  "sprsound_train": {
+    "events": 6656,
+    "patients_with_events": 243,
+    "patients_with_wheeze": 51,
+    "positive_events": 482,
+    "prevalence": 0.07241586538461539,
+    "recordings": 1949,
+    "recordings_with_events": 1772
+  },
+  "timing_disagreements": {
+    "crackle": {
+      "cycles_without_timing": 438,
+      "disagreements": 168,
+      "recordings_without_timing": 56
+    },
+    "wheeze": {
+      "cycles_without_timing": 310,
+      "disagreements": 140,
+      "recordings_without_timing": 41
+    }
+  },
+  "training_selection_sha256": "73c073cb059d7b36b58ebc42b16242d98b3f77caee5e9675e38401b8b452bb00",
+  "transfer_selection_sha256": "1416fa5555e0c276f069d8fb47a0d7cac24acdb8c5634e1c099651641f010443"
+}

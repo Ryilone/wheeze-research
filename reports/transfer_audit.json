@@ -1,0 +1,28 @@
+{
+  "groups": {
+    "hf_date_reserved": {
+      "recordings": 477,
+      "unique_patches": 23552
+    },
+    "hf_train": {
+      "recordings": 2777,
+      "unique_patches": 137375
+    },
+    "icbhi_test": {
+      "recordings": 394,
+      "unique_patches": 24962
+    },
+    "icbhi_train": {
+      "recordings": 526,
+      "unique_patches": 33900
+    }
+  },
+  "shared_hashes": {
+    "hf_train_vs_hf_date_reserved": 0,
+    "icbhi_test_vs_hf_date_reserved": 0,
+    "icbhi_test_vs_hf_train": 0,
+    "icbhi_train_vs_hf_date_reserved": 0,
+    "icbhi_train_vs_hf_train": 0,
+    "icbhi_train_vs_icbhi_test": 0
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "conservative": {
+    "AKGC417L": {
+      "confusion": {
+        "fn": 389,
+        "fp": 0,
+        "tn": 1962,
+        "tp": 90
+      },
+      "cycles": 2441,
+      "patients": 16,
+      "positive_cycles": 479
+    },
+    "Litt3200": {
+      "confusion": {
+        "fn": 14,
+        "fp": 0,
+        "tn": 8,
+        "tp": 6
+      },
+      "cycles": 28,
+      "patients": 1,
+      "positive_cycles": 20
+    },
+    "LittC2SE": {
+      "confusion": {
+        "fn": 109,
+        "fp": 0,
+        "tn": 424,
+        "tp": 61
+      },
+      "cycles": 594,
+      "patients": 23,
+      "positive_cycles": 170
+    },
+    "Meditron": {
+      "confusion": {
+        "fn": 79,
+        "fp": 0,
+        "tn": 845,
+        "tp": 38
+      },
+      "cycles": 962,
+      "patients": 40,
+      "positive_cycles": 117
+    }
+  },
+  "primary": {
+    "AKGC417L": {
+      "confusion": {
+        "fn": 151,
+        "fp": 98,
+        "tn": 1864,
+        "tp": 328
+      },
+      "cycles": 2441,
+      "patients": 16,
+      "positive_cycles": 479
+    },
+    "Litt3200": {
+      "confusion": {
+        "fn": 2,
+        "fp": 4,
+        "tn": 4,
+        "tp": 18
+      },
+      "cycles": 28,
+      "patients": 1,
+      "positive_cycles": 20
+    },
+    "LittC2SE": {
+      "confusion": {
+        "fn": 29,
+        "fp": 1,
+        "tn": 423,
+        "tp": 141
+      },
+      "cycles": 594,
+      "patients": 23,
+      "positive_cycles": 170
+    },
+    "Meditron": {
+      "confusion": {
+        "fn": 29,
+        "fp": 25,
+        "tn": 820,
+        "tp": 88
+      },
+      "cycles": 962,
+      "patients": 40,
+      "positive_cycles": 117
+    }
+  },
+  "strict": {
+    "AKGC417L": {
+      "confusion": {
+        "fn": 290,
+        "fp": 2,
+        "tn": 1960,
+        "tp": 189
+      },
+      "cycles": 2441,
+      "patients": 16,
+      "positive_cycles": 479
+    },
+    "Litt3200": {
+      "confusion": {
+        "fn": 6,
+        "fp": 0,
+        "tn": 8,
+        "tp": 14
+      },
+      "cycles": 28,
+      "patients": 1,
+      "positive_cycles": 20
+    },
+    "LittC2SE": {
+      "confusion": {
+        "fn": 64,
+        "fp": 0,
+        "tn": 424,
+        "tp": 106
+      },
+      "cycles": 594,
+      "patients": 23,
+      "positive_cycles": 170
+    },
+    "Meditron": {
+      "confusion": {
+        "fn": 75,
+        "fp": 1,
+        "tn": 844,
+        "tp": 42
+      },
+      "cycles": 962,
+      "patients": 40,
+      "positive_cycles": 117
+    }
+  }
+}

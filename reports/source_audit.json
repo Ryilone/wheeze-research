@@ -1,0 +1,67 @@
+{
+  "groups": {
+    "hf_train_dev": {
+      "recordings": 477,
+      "recordings_with_patches": 477,
+      "unique_patches": 23552
+    },
+    "hf_train_fit": {
+      "recordings": 2777,
+      "recordings_with_patches": 2777,
+      "unique_patches": 137375
+    },
+    "icbhi_test": {
+      "recordings": 394,
+      "recordings_with_patches": 394,
+      "unique_patches": 24962
+    },
+    "icbhi_train": {
+      "recordings": 526,
+      "recordings_with_patches": 524,
+      "unique_patches": 33900
+    },
+    "spr_inter": {
+      "recordings": 355,
+      "recordings_with_patches": 355,
+      "unique_patches": 13765
+    },
+    "spr_train_dev": {
+      "recordings": 283,
+      "recordings_with_patches": 283,
+      "unique_patches": 10106
+    },
+    "spr_train_fit": {
+      "recordings": 1666,
+      "recordings_with_patches": 1665,
+      "unique_patches": 57221
+    }
+  },
+  "icbhi_training_wav_sha256": "a08b5fb53b9a64091787002d57166120fdcd9ceb06df989e59b25a8649d5e22e",
+  "shared_across_training_patients": {
+    "icbhi": 0,
+    "spr": 0
+  },
+  "shared_hashes": {
+    "hf_train_dev_vs_icbhi_test": 0,
+    "hf_train_dev_vs_spr_inter": 0,
+    "hf_train_fit_vs_hf_train_dev": 0,
+    "hf_train_fit_vs_icbhi_test": 0,
+    "hf_train_fit_vs_spr_inter": 0,
+    "icbhi_test_vs_spr_inter": 0,
+    "icbhi_train_vs_hf_train_dev": 0,
+    "icbhi_train_vs_hf_train_fit": 0,
+    "icbhi_train_vs_icbhi_test": 0,
+    "icbhi_train_vs_spr_inter": 0,
+    "spr_train_dev_vs_hf_train_dev": 0,
+    "spr_train_dev_vs_hf_train_fit": 0,
+    "spr_train_dev_vs_icbhi_test": 0,
+    "spr_train_dev_vs_icbhi_train": 0,
+    "spr_train_dev_vs_spr_inter": 0,
+    "spr_train_fit_vs_hf_train_dev": 0,
+    "spr_train_fit_vs_hf_train_fit": 0,
+    "spr_train_fit_vs_icbhi_test": 0,
+    "spr_train_fit_vs_icbhi_train": 0,
+    "spr_train_fit_vs_spr_inter": 0,
+    "spr_train_fit_vs_spr_train_dev": 0
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "purpose": "Retrospective check only. No new predictions or decision rules.",
+  "refit_score_sha256_float64_le": {
+    "periodicity": "dc5f762801ae555d5d4e64693391046348cd939b55f2fed79a5df33c301f598f",
+    "contrast": "0776fedd07629e2877fed0c08721e403e654c07202b167d120c8d1c93ac901df",
+    "compressed": "3ec807be45a53e2ca96868340af3ba9ba03643477f076e594dcf849329085a5c",
+    "joint": "4297ce9a2306d192ddd1007121276e784e342c5c819a49309c0caf37163af79c",
+    "previous": "f9a1e3f60616b61cb441d93a5ea8813ccb24995ec835feb842f19ed92b316e0d",
+    "transfer": "dd8cc156c0242f8af1ca85f00d2f4a32b5d1bf5a81757dad59629b3c1a1df8d6"
+  },
+  "counts_at_highest_precision_with_both_improvements": {
+    "tp": 381,
+    "fp": 366,
+    "tn": 1901,
+    "fn": 225
+  },
+  "transfer_only": {
+    "views": [
+      "transfer"
+    ],
+    "positives": 606,
+    "negatives": 2267,
+    "tp_upper_bound_by_fp_budget_from_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "tp_upper_bound_at_zero_fp": 0,
+    "tp_upper_bound_at_99_percent": 0
+  },
+  "monotone_combinations": {
+    "views": [
+      "periodicity",
+      "contrast",
+      "compressed",
+      "joint",
+      "previous",
+      "transfer"
+    ],
+    "positives": 606,
+    "negatives": 2267,
+    "tp_upper_bound_by_fp_budget_from_zero": [
+      3,
+      7,
+      7,
+      7,
+      7,
+      10,
+      12
+    ],
+    "tp_upper_bound_at_zero_fp": 3,
+    "tp_upper_bound_at_99_percent": 3
+  }
+}
