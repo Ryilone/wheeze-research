@@ -225,3 +225,7 @@ cmp reports/confirmation.svg "$out/confirmation.svg"
 For a faster training check without nested refits, run `python -m wheeze.confirm --device "$device" --validation-only > "$out/training.json"` after creating the output directory. The source archive excludes recordings, individual annotations, patient identifiers, weights, the environment and local runs.
 
 [Follow-up reproduction](docs/challenge-results.md#reproduce-this-comparison) · [Data checks and recovery](docs/data.md) · [Model details](docs/confirmation.md) · [Evaluation plan](docs/confirmation-plan.md) · [Earlier results and reproduction](docs/transfer-results.md)
+
+## License
+
+The code is available under the [MIT License](LICENSE). The datasets are not included and keep [their own terms](docs/data.md#attribution-and-terms).
